@@ -1,6 +1,6 @@
 ! TechRZN - FAKE_SCIENCE
-! Stand: 28.11.2026 12:45 UTC
-! Eintraege: 10704
+! Stand: 29.11.2026 12:59 UTC
+! Eintraege: 10698
 
 ||01crypto.com^
 ||0dgwn.bemobtrcks.com^
@@ -25,7 +25,6 @@
 ||21casino-online.de^
 ||21shoesshop.com^
 ||22-trading.com^
-||222-t.com^
 ||24-fahrradladen.com^
 ||24-modellstore.com^
 ||24-pharm.com^
@@ -280,7 +279,6 @@
 ||allenbygroup.com^
 ||allergocover.care^
 ||allerhand-md.de^
-||allerleitrendshop.de^
 ||allesescooter.de^
 ||allesfurzuhause.de^
 ||allesheizung.de^
@@ -325,6 +323,7 @@
 ||aloyogasuomi.net^
 ||alpacamining.com^
 ||alpakafreunde.de^
+||alpbeat.com^
 ||alpenapothekebgl.de^
 ||alpenmode.com^
 ||alpenpellets.pro^
@@ -1255,6 +1254,7 @@
 ||bitaiapp.pro^
 ||bitcoin-pharmacy.com^
 ||bitcoin-xact.fr^
+||bitcoin360ai.com^
 ||bitcoineer.ai^
 ||bitcoinera.app^
 ||bitcoinera.com^
@@ -1782,7 +1782,6 @@
 ||chicandgo.com^
 ||chicvo.com^
 ||childeducationalshop.com^
-||chimballsas.com^
 ||chinaworldnewstoday.com^
 ||chinesecanadianvoice.ca^
 ||chippewa--boots.com^
@@ -2004,7 +2003,6 @@
 ||crustbikesco.shop^
 ||cryotoxtrade.com^
 ||crypteo.io^
-||crypto-bulot.com^
 ||crypto-institute.com^
 ||crypto-major.com^
 ||crypto-next.com^
@@ -2137,6 +2135,7 @@
 ||daunstore.com^
 ||davanu.com^
 ||davelectro.com^
+||davesbiomarkt.de^
 ||david-pauli24.de^
 ||davishop.de^
 ||dawahandel.de^
@@ -2299,6 +2298,7 @@
 ||dereplacshop.com^
 ||derfairmieter.de^
 ||derholzwurm-web.de^
+||derkaminofenhandel.de^
 ||derkatzenshop.de^
 ||derkeramikshop.de^
 ||derkundenclub.com^
@@ -2405,7 +2405,6 @@
 ||dincovurshop.com^
 ||dinosaurier.store^
 ||dinosupplies.to^
-||directepargne.com^
 ||direkt-ebike.de^
 ||direkt-fahrrad-roller.de^
 ||direkt-med.de^
@@ -2432,7 +2431,6 @@
 ||dividano.de^
 ||divine-group.io^
 ||divingshop.nl^
-||divorion.com^
 ||diy-expert-deals.shop^
 ||diybuildsupplies.com^
 ||dj-audio.com^
@@ -4709,7 +4707,6 @@
 ||ikkotrader.com^
 ||ilamparas.de^
 ||ilopax.com^
-||ilumina.center^
 ||imalent.net^
 ||imcbroker.com^
 ||imfixies.de^
@@ -5026,7 +5023,6 @@
 ||jungbauermodellbau.de^
 ||junge-dailyshop.com^
 ||juntacomercialleiloeiros.com^
-||justdance-events.nl^
 ||justrader.com^
 ||justvanilla.de^
 ||jutbhcv.shop^
@@ -5859,7 +5855,6 @@
 ||lovandi.eu^
 ||love-roses.com^
 ||lovefransk.click^
-||loveideaet.click^
 ||loveisfreedomstore.com^
 ||loveknitzab.click^
 ||lovethefleamarket.com^
@@ -6143,6 +6138,7 @@
 ||mediaeffect-ug.de^
 ||mediafritz.com^
 ||mediamarkit.de^
+||mediamarkt-gg.de^
 ||mediamigo.net^
 ||mediaplus.shop^
 ||mediaxim.com^
@@ -6222,7 +6218,6 @@
 ||meldezettel-digital.at^
 ||melis-onlinewelt.de^
 ||melis-solar.de^
-||melittaosterreich.at^
 ||mellowivor.com^
 ||melodigear.com^
 ||melrosede.com^
@@ -6320,7 +6315,6 @@
 ||miioshop.com^
 ||mikewatch2.com^
 ||milano-pizzaservice-neumarkt.de^
-||milaravibes.de^
 ||milentech.com^
 ||militaerbedarf.com^
 ||millaura.com^
@@ -6891,7 +6885,6 @@
 ||novak24.com^
 ||novambients.de^
 ||novamenstruhilfe.de^
-||novando.de^
 ||novaoutletshopcheckout.online^
 ||novaoutletshopcheckout.site^
 ||novaoutletshopcheckoutpay.site^
@@ -7332,7 +7325,6 @@
 ||paris-majeste.com^
 ||paroma.at^
 ||partfuchs.com^
-||patagoniasat.at^
 ||patrickvetter.de^
 ||patrimoine-partenaires.com^
 ||paul-joses.de^
@@ -8232,6 +8224,7 @@
 ||salesnolenslandscaping.com^
 ||salesportshoe.com^
 ||salestore-vip.shop^
+||salestores.shop^
 ||salevenum-eu.com^
 ||salewa-cz-2026.myshoplaza.com^
 ||saleworkshopequip.com^
@@ -8241,7 +8234,6 @@
 ||salomon-deutschland.de^
 ||salomondeutschlandsale.de^
 ||salomonoutletgermany.de^
-||salomonoutletireland.com^
 ||salomonoutletstoresusa.com^
 ||salomonportugal.com^
 ||salomonshoesbulgaria.com^
@@ -8733,6 +8725,7 @@
 ||solarfehlercodes.de^
 ||solarflowcrm.com^
 ||solargier-poland.click^
+||solarheim.com^
 ||solaricstore.com^
 ||solarien-berlin.de^
 ||solarinstallerscapetown.com^
@@ -9272,6 +9265,7 @@
 ||teilradln.de^
 ||teilwerkstatt.com^
 ||teknohaus.de^
+||tekstnet.com^
 ||tektronix-gmbh.com^
 ||tele-mag.de^
 ||telecarsten-shop.de^
@@ -9575,10 +9569,12 @@
 ||tradaxa.com^
 ||trade-24.com^
 ||trade-call.com^
+||trade-pro.io^
 ||trade-shop.online^
 ||trade-x.net^
 ||trade.amlin-limited.info^
 ||trade.republicgestion.cc^
+||trade.republicgestion.com^
 ||tradeavapro.com^
 ||tradecapexapp.com^
 ||tradecapital.net^
@@ -10038,7 +10034,6 @@
 ||vitafeetdeu.com^
 ||vitaldelikatesse.com^
 ||vitalhalm.com^
-||vitaminedirekt.com^
 ||vitrinaox.de^
 ||vitusia.com^
 ||vivabikes.de^
@@ -10088,7 +10083,6 @@
 ||vonngallery.com^
 ||vor-texcore365.sbs^
 ||vorase.de^
-||vorisol.com.de^
 ||vormix.vorwerk-tm7.at^
 ||vorratswerk.shop^
 ||vorsorge-karte.com^
@@ -10528,7 +10522,6 @@
 ||xxltvwtp.shop^
 ||xxqoehms.shop^
 ||xxxlutz-eu.shop^
-||xxxxlutz.shop^
 ||xycmdlau.shop^
 ||xzhkgryy.shop^
 ||yahalom.de^
@@ -10653,6 +10646,7 @@
 ||zigaretten-polen.com^
 ||zigaretten-steuerfrei-bestellen.com^
 ||zigarreshop.de^
+||zignalor.at^
 ||zinsanlageprofi.net^
 ||zinsmanager.de^
 ||zinsvergleich365.de^

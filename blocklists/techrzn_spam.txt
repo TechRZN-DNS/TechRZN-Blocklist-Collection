@@ -1,6 +1,6 @@
 ! TechRZN - SPAM
-! Stand: 28.11.2026 00:44 UTC
-! Eintraege: 174153
+! Stand: 01.12.2026 22:18 UTC
+! Eintraege: 174151
 
 ||0-2spk-us.basecamp.app^
 ||0-amfauth.firebaseapp.com^
@@ -84540,7 +84540,6 @@
 ||finnnessa.shop^
 ||finnvedensexpress.se^
 ||finocapital.io^
-||finom.co^
 ||finorapay.shop^
 ||finportal-spk-home.com^
 ||finra.org^
@@ -149546,7 +149545,6 @@
 ||suomipornoa.video^
 ||suomisyojajuo.fi^
 ||sup.animez.click^
-||supabase.co^
 ||supanet.com^
 ||supantes.com^
 ||supdt.cardinalsportal.com^

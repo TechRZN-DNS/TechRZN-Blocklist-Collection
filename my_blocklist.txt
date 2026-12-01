@@ -1,1 +1,196 @@
-requests
+<div align="center">
+
+# TechRZN-Blocklist-Collection
+
+[![Lizenz: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![Maintainer: TechRZN](https://img.shields.io/badge/Maintainer-TechRZN-green.svg)](https://github.com/TechRZN)
+[![Webseite: techrzn.com](https://img.shields.io/badge/Webseite-techrzn.com-00D2FF.svg)](https://techrzn.com)
+
+**Eine professionelle Sammlung von Blocklisten zur Verbesserung der Sicherheit und Privatsphäre in Netzwerken (DNS, Firewall, NAS).**
+
+---
+</div>
+
+<div align="center">
+
+<p align="center">
+  <a href="https://techrzn.com">
+    <img src="techrzn-banner.jpg" width="820" alt="TechRZN DNS Filter-Hub" />
+  </a>
+</p>
+
+<p align="center">
+  Sprache: 🇩🇪 <b>[Deutsch]</b> | 🇺🇸 <a href="README.en.md">[English]</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-INFRASTRUKTUR_AKTIV-00C853?style=for-the-badge&logo=statuspage&logoColor=white" />
+  <img src="https://img.shields.io/badge/DATENBANK-OPTIMIERT-FF6B6B?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/UPLINK-2.5_GBIT_BACKBONE-7957d5?style=for-the-badge&logo=wi-fi&logoColor=white" />
+</p>
+
+---
+
+## 🛰️ Mission & Vision
+> **High-Performance Blocklisten • Automatisiert aktualisiert • Bereinigt**
+
+Willkommen beim **TechRZN Filter-Hub** (`https://techrzn.com`). Dieses Repository bietet eine hocheffiziente Lösung für **AdGuard Home, Pi-hole und Technitium**. Durch automatisierte Deduplizierung, Größenlimits und eine kuratierte Whitelist sorgen wir für starken Schutz ohne unnötiges „Overblocking“.
+
+---
+
+## ❤️ Support & Community
+Wenn der **TechRZN Filter-Hub** dir hilft, dein Netzwerk sicherer zu machen, freue ich mich über deine Unterstützung auf Patreon!
+
+<p align="center">
+  <a href="https://patreon.com/TechRZN">
+    <img src="https://img.shields.io/badge/PATREON-BECOME_A_SUPPORTER-orange?style=for-the-badge&logo=patreon&logoColor=white" height="45" />
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/Status-Community_Project-orange?style=for-the-badge&logo=patreon" height="25" />
+  <img src="https://img.shields.io/github/stars/TechRZN-DNS/TechRZN-Blocklist-Collection?style=for-the-badge&logo=github&color=7957d5" height="25" />
+</p>
+
+---
+
+## 🛡️ Die TechRZN Whitelist (Empfohlen)
+> **Stabilität & Kompatibilität:** Damit wichtige Systemdienste (z. B. Windows Updates, Apple iCloud, Streaming-Logins) trotz umfangreicher Blocklisten reibungslos funktionieren, pflegen wir eine globale Whitelist (`techrzn_whitelist.txt`).
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_whitelist.txt">
+    <img src="https://img.shields.io/badge/WHITELIST-LINK_KOPIEREN-blue?style=for-the-badge&logo=github&logoColor=white" height="45" />
+  </a>
+</p>
+
+- **Funktion:** Reduziert „False Positives“ (versehentliches Blockieren legitimer Dienste).
+- **Wartung:** Wird laufend aktualisiert, um einen zuverlässigen Betrieb im Alltag zu unterstützen.
+
+---
+
+## 🚸 Jugendschutz (Optional)
+> [!WARNING]
+> **Bewusste Trennung:** Diese Liste (`techrzn_jugendschutz.txt`) wird separat angeboten, um „Overblocking“ zu vermeiden und jedem Haushalt die freie Wahl zu lassen, ob dieser Filter aktiviert werden soll.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_jugendschutz.txt">
+    <img src="https://img.shields.io/badge/TECHRZN_KIDS_SAFETY-LINK_KOPIEREN-red?style=for-the-badge&logo=familysearch&logoColor=white" height="40" />
+  </a>
+</p>
+
+- **TechRZN Kids Safety:** Filter für Familiensicherheit gegen ungeeignete und jugendgefährdende Inhalte.
+
+---
+
+## 🛠️ Alle TechRZN Listen im Ordner `blocklists/`
+*Automatisiert gepflegt & direkt abrufbar für AdGuard Home, Pi-hole und Technitium.*
+
+| Status | Liste | Fokus & Schutzwirkung | Raw-Link |
+| :---: | :--- | :--- | :---: |
+| ✅ | **Whitelist** (`techrzn_whitelist.txt`) | Verhindert False Positives bei System- & Streaming-Diensten. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_whitelist.txt) |
+| 🚸 | **Jugendschutz** (`techrzn_jugendschutz.txt`) | Optionaler Schutz vor jugendgefährdenden Inhalten. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_jugendschutz.txt) |
+| 🛡️ | **Ads** (`techrzn_ads.txt`) | Blockiert Werbenetzwerke und Ad-Server. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ads.txt) |
+| 🔓 | **Bypass** (`techrzn_bypass.txt`) | Blockiert VPN-, Proxy- und DNS-Umgehungsdienste. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_bypass.txt) |
+| 🪙 | **Crypto** (`techrzn_crypto.txt`) | Blockiert Browser-Miner und schädliche Krypto-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_crypto.txt) |
+| ❤️ | **Dating** (`techrzn_dating.txt`) | Blockiert Dating-Plattformen. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_dating.txt) |
+| 🎭 | **Domain Squatting** (`techrzn_domain_squatting.txt`) | Abwehr gefälschter Lookalike- und Typosquatting-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_domain_squatting.txt) |
+| 🧪 | **Fake Science** (`techrzn_fake_science.txt`) | Pseudowissenschaftliche und irreführende Quellen. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_fake_science.txt) |
+| 🛍️ | **Fakeshops** (`techrzn_fakeshops.txt`) | Sperrt bekannte Betrugs- und Fakeshop-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_fakeshops.txt) |
+| 🎰 | **Gambling** (`techrzn_gambling.txt`) | Sperrt Glücksspiel-, Casino- und Wettseiten. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_gambling.txt) |
+| 🚫 | **IPs** (`techrzn_ips.txt`) | Manuell gepflegte IP- und Netzwerk-Sperrliste. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ips.txt) |
+| 🦠 | **Malware** (`techrzn_malware.txt`) | Schutz vor Schadsoftware und C2-Servern. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_malware.txt) |
+| 📱 | **Native Tracker** (`techrzn_native_tracker.txt`) | Geräte- und Hersteller-/Smart-TV-Telemetrie. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_native_tracker.txt) |
+| 🆕 | **NRD** (`techrzn_nrd.txt`) | Frisch registrierte Domains (7-Tage-Fenster, max. 1,2 Mio. Einträge). | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_nrd.txt) |
+| 🎣 | **Phishing** (`techrzn_phishing.txt`) | Schutz vor gefälschten Login-Seiten und Scams. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_phishing.txt) |
+| 💥 | **Popups** (`techrzn_popups.txt`) | Blockiert störende Popup- und Layer-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_popups.txt) |
+| 📧 | **Spam** (`techrzn_spam.txt`) | Filtert bekannte Spam- und aggressive Marketing-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_spam.txt) |
+| 🛑 | **Threat Intel** (`techrzn_threat_intel.txt`) | Botnetze und aktive Bedrohungsquellen. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_threat_intel.txt) |
+| 🕵️‍♂️ | **Tracking** (`techrzn_tracking.txt`) | Telemetrie, Analytics und Tracker. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_tracking.txt) |
+
+---
+
+## 🛠️ Einrichtung & Optimierung
+
+<details>
+<summary><b>📖 Schritt-für-Schritt Installation (AdGuard & Pi-hole)</b></summary>
+<br>
+<blockquote>
+<h3>🛡️ AdGuard Home</h3>
+1. Gehe zu <b>Filter</b> ➔ <b>DNS-Sperrlisten</b>.<br>
+2. Klicke auf <b>Sperrliste hinzufügen</b> ➔ <b>Benutzerdefinierte Liste hinzufügen</b>.<br>
+3. Füge die Links der gewünschten TechRZN-Module ein.<br>
+
+<h3>🥧 Pi-hole</h3>
+1. Gehe zu <b>Adlists</b> im linken Menü.<br>
+2. Füge die Modul-URLs einzeln ein.<br>
+3. <b>Wichtig:</b> Führe ein Update unter <i>Tools</i> ➔ <i>Update Gravity</i> aus.
+</blockquote>
+</details>
+
+<details>
+<summary><b>⚙️ Empfohlene AdGuard Home Einstellungen</b></summary>
+<br>
+<blockquote>
+Bewährte Richtwerte für den Betrieb (getestet auf <b>UGREEN NAS DXP4800 Plus / 2.5 Gbit/s</b>):<br><br>
+<b>1. DNS-Cache & TTL</b><br>
+- Cache-Größe: <code>104.857.600</code> (100 MB)<br>
+- Optimistisches Caching: <b>Aktiviert</b> ✅<br>
+- TTL-Minimalwert: <code>3600</code> (1 Stunde)<br>
+- TTL-Maximalwert überschreiben: <code>84600</code> (24 Stunden) ✅<br><br>
+<b>2. Sicherheit & Filterung</b><br>
+- DNSSEC: <b>Aktiviert</b> ✅<br>
+- Blockierungsmodus: <code>Null IP</code><br>
+- Upstream-Timeout: <code>2</code> Sek ⚡<br>
+- TTL der blockierten Antwort: <code>300</code> Sek
+</blockquote>
+</details>
+
+---
+
+## 🏗️ Infrastruktur & Testumgebung
+*Getestet und betrieben auf dedizierter Heimnetz- und NAS-Hardware in Kleve, Deutschland.*
+
+<table align="center" width="100%" style="border-collapse: collapse; background-color: #0d1117; border-radius: 12px; overflow: hidden; border: 1px solid #30363d;">
+  <tr>
+    <td align="left" style="padding: 20px;">
+      <b>CORE NODE</b><br>UGREEN NAS DXP4800 Plus<br>
+      <img src="https://img.shields.io/badge/24_GB_DDR5_RAM-7957d5?style=flat-square" alt="Memory" />
+    </td>
+    <td align="left" style="padding: 20px;">
+      <b>DOCKER &amp; SYSTEM</b><br>2x Samsung 990 Pro NVMe RAID<br>
+      <img src="https://img.shields.io/badge/NVMe_RAID_DOCKER-FF6B6B?style=flat-square" alt="Storage" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left" style="padding: 20px;">
+      <b>NETZWERK</b><br>FRITZ!Box 7690 &amp; NETGEAR 2.5GbE<br>
+      <img src="https://img.shields.io/badge/2.5_GBIT_HYBRID-00D2FF?style=flat-square" alt="Networking" />
+    </td>
+    <td align="left" style="padding: 20px;">
+      <b>MASSENSPEICHER</b><br>80 TB WD Red Pro HDDs<br>
+      <img src="https://img.shields.io/badge/80_TB_STORAGE-00C853?style=flat-square" alt="Drives" />
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+---
+
+## 🛡️ Lizenz & Urheberrecht
+
+* **Build-Skripte & Blocklisten (`scripts/`, `blocklists/`):** Lizenziert unter der **GNU General Public License v3.0 (GPLv3)** – siehe [LICENSE](LICENSE).
+* **Website-Design, Branding & UI-Assets (`index.html`, Logos, Grafiken):** **Copyright &copy; 2026 Jörg Berns (TechRZN)**. Alle Rechte vorbehalten.
+
+**Standort: Kleve, Deutschland**
+
+</div>
+
+## 🙏 Credits & Quellen
+Dieses Projekt nutzt und kombiniert kuratierte Quellen und Projekte wie **HaGeZi**, **RPiList**, **AdGuard Team** und **Abuse.ch**.
+
+**Stand: Dezember 2026**
+<br>
+<img src="https://capsule-render.vercel.app/render?type=soft&color=7957d5&height=30&section=footer" width="100%" />
+
+</div>

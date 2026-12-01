@@ -1,4 +1,9 @@
 <!DOCTYPE html>
+<!--
+  TechRZN Filter-Hub (https://techrzn.com)
+  Website Design, Layout & Branding: Copyright (C) 2026 Jörg Berns (TechRZN). All Rights Reserved.
+  DNS Blocklists & Build Scripts: Licensed under GNU GPLv3 (https://github.com/TechRZN-DNS/TechRZN-Blocklist-Collection).
+-->
 <html lang="de" class="dark">
 <head>
     <meta charset="UTF-8">
@@ -9,7 +14,7 @@
     <style>
         body { font-family: 'Inter', sans-serif; background-color: #0d1117; color: #c9d1d9; }
         .mono { font-family: 'JetBrains Mono', monospace; }
-        .glass { background: rgba(22, 27, 34, 0.7); backdrop-filter: blur(12px); border: 1px solid #30363d; transition: all 0.3s ease; }
+        .glass { background: rgba(22, 27, 34, 0.75); backdrop-filter: blur(12px); border: 1px solid #30363d; transition: all 0.3s ease; }
         .glass:hover { border-color: #58a6ff; transform: translateY(-4px); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
         .status-pulse { animation: pulse 2s infinite; }
         @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .4; } }
@@ -20,91 +25,401 @@
 <body class="grid-bg min-h-screen antialiased text-sm">
 
     <nav class="sticky top-0 z-50 glass border-b border-gray-800 px-6 py-4 mb-10">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
             <h1 class="text-2xl font-black tracking-tighter text-white uppercase italic">🛰️ TechRZN <span class="text-blue-500 font-light">Filter-Hub</span></h1>
-            <div class="flex items-center gap-3 bg-green-500/10 px-4 py-2 rounded-full border border-green-500/20">
-                <span class="status-pulse h-2 w-2 rounded-full bg-green-500"></span>
-                <span class="text-[10px] font-bold text-green-500 mono uppercase tracking-widest">2.5 Gbit/s Backbone Active</span>
+            <div class="flex items-center gap-4">
+                <a href="https://github.com/TechRZN-DNS/TechRZN-Blocklist-Collection" target="_blank" rel="noopener" class="text-xs mono text-gray-400 hover:text-white transition-colors">GitHub Repo ↗</a>
+                <div class="flex items-center gap-3 bg-green-500/10 px-4 py-2 rounded-full border border-green-500/20">
+                    <span class="status-pulse h-2 w-2 rounded-full bg-green-500"></span>
+                    <span class="text-[10px] font-bold text-green-500 mono uppercase tracking-widest">2.5 Gbit/s Backbone Active</span>
+                </div>
             </div>
         </div>
     </nav>
 
     <main class="max-w-7xl mx-auto px-6 pb-20">
-        
-        <section class="mb-12 p-10 rounded-3xl bg-gradient-to-br from-gray-900 to-black border border-gray-800 shadow-2xl relative overflow-hidden">
+
+        <section class="mb-12 p-8 md:p-10 rounded-3xl bg-gradient-to-br from-gray-900 to-black border border-gray-800 shadow-2xl relative overflow-hidden">
             <div class="relative z-10">
                 <h2 class="text-3xl font-black text-white mb-2 tracking-tight italic">🛡️ High-Performance DNS Shielding</h2>
-                <p class="text-gray-400 max-w-3xl leading-relaxed mb-6">
-                    Optimierte Blocklisten für AdGuard Home & Pi-hole. Gehostet auf Bare-Metal Power in Kleve.
+                <p class="text-gray-400 max-w-3xl leading-relaxed">
+                    Kuratierte &amp; automatisiert deduplizierte Blocklisten für AdGuard Home, Pi-hole und Technitium. Gehostet auf Bare-Metal NAS-Hardware in Kleve.
                 </p>
             </div>
         </section>
 
-        <h3 class="text-white font-bold mb-6 flex items-center gap-2 italic uppercase tracking-wider">📦 Blocklisten-Katalog</h3>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mb-16">
-            
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between">
-                <div><span class="text-[10px] font-bold mono text-blue-400 bg-blue-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Security / IPS</span>
-                <h4 class="text-white font-bold mb-1">TechRZN IPs</h4><p class="text-xs text-gray-500 mb-4 text-pretty">Böswillige IPs (Marius Hosting Basis).</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ips.txt" class="w-full py-2 bg-gray-800 hover:bg-blue-600 text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+        <h3 class="text-white font-bold mb-6 flex items-center gap-2 italic uppercase tracking-wider">📦 Blocklisten-Katalog (17 Module)</h3>
+        <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 mb-16">
+
+            <!-- Whitelist -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-green-500/40 bg-green-500/5" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_whitelist.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-green-400 bg-green-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic tracking-widest">System / Empfohlen</span>
+                    <h4 class="text-white text-base font-bold mb-1 italic">TechRZN Whitelist</h4>
+                    <p class="text-xs text-gray-400 mb-4">Verhindert False Positives bei System- &amp; Streaming-Diensten.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-green-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_whitelist.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-green-600 hover:bg-green-500 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between">
-                <div><span class="text-[10px] font-bold mono text-blue-400 bg-blue-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Privacy / Ads</span>
-                <h4 class="text-white font-bold mb-1">TechRZN Ads</h4><p class="text-xs text-gray-500 mb-4">Werbe- & Tracker-Filter.</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ads.txt" class="w-full py-2 bg-gray-800 hover:bg-blue-600 text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+            <!-- Jugendschutz -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-yellow-500/30" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_jugendschutz.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-yellow-400 bg-yellow-500/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Protection / Youth</span>
+                    <h4 class="text-yellow-400 text-base font-bold mb-1 italic">TechRZN Jugendschutz</h4>
+                    <p class="text-xs text-gray-400 mb-4">Optionaler Familienschutz gegen jugendgefährdende Inhalte.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-yellow-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_jugendschutz.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-yellow-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-red-500/20">
-                <div><span class="text-[10px] font-bold mono text-red-400 bg-red-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Security / Malware</span>
-                <h4 class="text-white font-bold mb-1">TechRZN Malware</h4><p class="text-xs text-gray-500 mb-4">Schutz vor C2-Servern & Viren.</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_malware.txt" class="w-full py-2 bg-gray-800 hover:bg-red-600 text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+            <!-- NRD -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-purple-500/30" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_nrd.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-purple-400 bg-purple-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Neu / Early Threat</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN NRD</h4>
+                    <p class="text-xs text-gray-400 mb-4">Frisch registrierte Domains (7-Tage-Fenster, max. 1,2 Mio.).</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-purple-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_nrd.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-purple-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-red-500/20">
-                <div><span class="text-[10px] font-bold mono text-red-400 bg-red-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Security / Scam</span>
-                <h4 class="text-white font-bold mb-1">TechRZN Phishing</h4><p class="text-xs text-gray-500 mb-4">Fake-Webseiten & Betrugsschutz.</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_phishing.txt" class="w-full py-2 bg-gray-800 hover:bg-red-600 text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+            <!-- Domain Squatting -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-purple-500/30" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_domain_squatting.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-purple-400 bg-purple-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Neu / Lookalike</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Domain Squatting</h4>
+                    <p class="text-xs text-gray-400 mb-4">Abwehr gefälschter Lookalike- &amp; Typosquatting-Domains.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-purple-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_domain_squatting.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-purple-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-yellow-500/20">
-                <div><span class="text-[10px] font-bold mono text-yellow-500 bg-yellow-500/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Protection / Youth</span>
-                <h4 class="text-white font-bold mb-1 italic text-yellow-500">TechRZN Jugendschutz</h4><p class="text-xs text-gray-500 mb-4 italic">Blockiert jugendgefährdende Inhalte.</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_jugendschutz.txt" class="w-full py-2 bg-gray-800 hover:bg-yellow-600 text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+            <!-- IPs -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ips.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-blue-400 bg-blue-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Security / IPs</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN IPs</h4>
+                    <p class="text-xs text-gray-400 mb-4">Manuell kuratierte IP-Sperrliste für Firewall &amp; DNS.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ips.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-orange-500/20">
-                <div><span class="text-[10px] font-bold mono text-orange-400 bg-orange-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Adult / Gambling</span>
-                <h4 class="text-white font-bold mb-1">TechRZN Gambling</h4><p class="text-xs text-gray-500 mb-4">Casinos & Wettanbieter.</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_gambling.txt" class="w-full py-2 bg-gray-800 hover:bg-orange-600 text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+            <!-- Ads -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ads.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-blue-400 bg-blue-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Privacy / Ads</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Ads</h4>
+                    <p class="text-xs text-gray-400 mb-4">Werbenetzwerke und Ad-Server blockieren.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ads.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-orange-500/20">
-                <div><span class="text-[10px] font-bold mono text-orange-400 bg-orange-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Adult / Porn</span>
-                <h4 class="text-white font-bold mb-1">TechRZN Porn</h4><p class="text-xs text-gray-500 mb-4">Explizite & Erotik-Inhalte.</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_porn.txt" class="w-full py-2 bg-gray-800 hover:bg-orange-600 text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+            <!-- Tracking -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_tracking.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-blue-400 bg-blue-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Privacy / Telemetry</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Tracking</h4>
+                    <p class="text-xs text-gray-400 mb-4">Telemetrie, Analytics und Tracker unterbinden.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_tracking.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between">
-                <div><span class="text-[10px] font-bold mono text-gray-400 bg-gray-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Media / Social</span>
-                <h4 class="text-white font-bold mb-1">TechRZN Social</h4><p class="text-xs text-gray-500 mb-4">TikTok, Facebook, Insta & Co.</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_social.txt" class="w-full py-2 bg-gray-800 hover:bg-white hover:text-black text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+            <!-- Malware -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-red-500/20" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_malware.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-red-400 bg-red-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Security / Malware</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Malware</h4>
+                    <p class="text-xs text-gray-400 mb-4">Schutz vor Schadsoftware und C2-Servern.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-red-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_malware.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-red-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
-            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-green-500/30 bg-green-500/5">
-                <div><span class="text-[10px] font-bold mono text-green-400 bg-green-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic tracking-widest">System</span>
-                <h4 class="text-white font-bold mb-1 italic">TechRZN Whitelist</h4><p class="text-xs text-gray-500 mb-4">Stability & Compatibility.</p></div>
-                <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/whitelist/techrzn_whitelist.txt" class="w-full py-2 bg-green-600 hover:bg-green-500 text-white text-[10px] font-bold mono text-center rounded transition-all uppercase italic">Get Raw</a>
+            <!-- Phishing -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-red-500/20" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_phishing.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-red-400 bg-red-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Security / Phishing</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Phishing</h4>
+                    <p class="text-xs text-gray-400 mb-4">Schutz vor gefälschten Login-Seiten &amp; Scams.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-red-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_phishing.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-red-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Threat Intel -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-red-500/20" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_threat_intel.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-red-400 bg-red-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Security / Threat Intel</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Threat Intel</h4>
+                    <p class="text-xs text-gray-400 mb-4">Botnetze und aktive Bedrohungsquellen abwehren.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-red-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_threat_intel.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-red-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fakeshops -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-orange-500/20" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_fakeshops.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-orange-400 bg-orange-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Fraud / Shopping</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Fakeshops</h4>
+                    <p class="text-xs text-gray-400 mb-4">Sperrt bekannte Betrugs- und Fakeshop-Domains.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-orange-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_fakeshops.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-orange-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gambling -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-orange-500/20" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_gambling.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-orange-400 bg-orange-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Filter / Gambling</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Gambling</h4>
+                    <p class="text-xs text-gray-400 mb-4">Sperrt Online-Casinos, Wetten &amp; Glücksspiel.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-orange-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_gambling.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-orange-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crypto -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between border-orange-500/20" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_crypto.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-orange-400 bg-orange-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Neu / Crypto</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Crypto</h4>
+                    <p class="text-xs text-gray-400 mb-4">Stoppt Browser-Miner &amp; schädliche Krypto-Domains.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-orange-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_crypto.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-orange-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dating -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_dating.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-gray-400 bg-gray-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Filter / Dating</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Dating</h4>
+                    <p class="text-xs text-gray-400 mb-4">Zugang zu Dating-Plattformen im Netzwerk sperren.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_dating.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spam -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_spam.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-gray-400 bg-gray-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Filter / Spam</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Spam</h4>
+                    <p class="text-xs text-gray-400 mb-4">Filtert bekannte Spam- &amp; aggressive Marketing-Domains.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_spam.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fake Science -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_fake_science.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-gray-400 bg-gray-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Filter / Fake Science</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Fake Science</h4>
+                    <p class="text-xs text-gray-400 mb-4">Pseudowissenschaftliche &amp; irreführende Quellen.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_fake_science.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bypass -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_bypass.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-gray-400 bg-gray-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Control / Bypass</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Bypass</h4>
+                    <p class="text-xs text-gray-400 mb-4">Sperrt VPN-, Proxy- &amp; DNS-Umgehungsdienste.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_bypass.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Native Tracker -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_native_tracker.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-gray-400 bg-gray-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Privacy / Native</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Native</h4>
+                    <p class="text-xs text-gray-400 mb-4">Geräte- &amp; Smart-TV-Telemetrie blockieren.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_native_tracker.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Popups -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between" data-url="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_popups.txt">
+                <div>
+                    <span class="text-[10px] font-bold mono text-gray-400 bg-gray-400/10 px-2 py-0.5 rounded uppercase mb-3 inline-block italic">Privacy / Popups</span>
+                    <h4 class="text-white text-base font-bold mb-1">TechRZN Popups</h4>
+                    <p class="text-xs text-gray-400 mb-4">Blockiert störende Popup- und Layer-Domains.</p>
+                </div>
+                <div>
+                    <div class="mb-4 pt-3 border-t border-gray-800/80 space-y-1">
+                        <p class="text-sm font-bold text-white mono">Einträge: <span class="entry-count text-blue-400">Lädt…</span></p>
+                        <p class="text-xs font-semibold text-gray-300 mono">Update: <span class="last-updated text-gray-200">Prüfe…</span></p>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_popups.txt" target="_blank" rel="noopener" class="flex-1 py-2.5 bg-gray-800 hover:bg-blue-600 text-white text-xs font-bold mono text-center rounded-lg transition-all uppercase italic">Get Raw</a>
+                        <button onclick="copyUrl(this)" class="px-3 py-2.5 bg-gray-800 hover:bg-gray-700 text-white text-xs font-bold mono rounded-lg transition-all" title="URL kopieren">Copy</button>
+                    </div>
+                </div>
             </div>
 
         </div>
 
-        <h3 class="text-white font-bold mb-6 flex items-center gap-2 italic uppercase tracking-wider">⚙️ Optimale AdGuard Home Einstellungen</h3>
+        <h3 class="text-white font-bold mb-6 flex items-center gap-2 italic uppercase tracking-wider">⚙️ Empfohlene AdGuard Home Einstellungen</h3>
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
             <div class="glass p-8 rounded-3xl config-box relative">
-                <h4 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">DNS Server & Upstream</h4>
+                <h4 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">DNS Server &amp; Upstream</h4>
                 <div class="mono text-[11px] space-y-2 bg-black/40 p-4 rounded-xl text-blue-300">
-                    <p>// Empfohlene Upstreams für maximale Geschwindigkeit</p>
+                    <p>// Empfohlene Upstreams (DoH / DoQ)</p>
                     <p>https://dns.quad9.net/dns-query</p>
                     <p>https://dns.cloudflare.com/dns-query</p>
                     <div class="h-px bg-gray-800 my-2"></div>
@@ -112,11 +427,11 @@
                 </div>
             </div>
             <div class="glass p-8 rounded-3xl config-box relative border-l-green-500">
-                <h4 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Cache & Performance</h4>
+                <h4 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Cache &amp; Performance</h4>
                 <ul class="space-y-2 text-xs italic">
                     <li class="flex justify-between border-b border-gray-800 pb-1"><span>Optimistic Caching:</span> <span class="text-green-500">Aktiviert</span></li>
-                    <li class="flex justify-between border-b border-gray-800 pb-1"><span>DNS Cache Größe:</span> <span class="text-white">4.294.967.296 (4 GB)</span></li>
-                    <li class="flex justify-between"><span>TTL Minimum:</span> <span class="text-white">3600s (1h)</span></li>
+                    <li class="flex justify-between border-b border-gray-800 pb-1"><span>DNS Cache Größe:</span> <span class="text-white">104.857.600 (100 MB)</span></li>
+                    <li class="flex justify-between"><span>TTL Minimum / Max:</span> <span class="text-white">3600s / 84600s</span></li>
                 </ul>
             </div>
         </div>
@@ -127,25 +442,83 @@
                 <h4 class="text-white font-bold mb-4 italic">🖥️ Hardware Layer</h4>
                 <ul class="space-y-4 text-xs mono">
                     <li class="flex justify-between border-b border-gray-800 pb-2"><span class="text-gray-500">Core:</span> <span class="text-blue-400 italic">UGREEN NAS DXP4800 Plus</span></li>
-                    <li class="flex justify-between border-b border-gray-800 pb-2"><span class="text-gray-500">RAM:</span> <span>64 GB DDR5</span></li>
-                    <li class="flex justify-between"><span class="text-gray-500">RAID:</span> <span>80 TB WD Red Pro</span></li>
+                    <li class="flex justify-between border-b border-gray-800 pb-2"><span class="text-gray-500">RAM &amp; NVMe:</span> <span>24 GB DDR5 / 2x Samsung 990 Pro</span></li>
+                    <li class="flex justify-between"><span class="text-gray-500">Storage:</span> <span>80 TB WD Red Pro</span></li>
                 </ul>
             </div>
             <div class="glass p-8 rounded-3xl">
                 <h4 class="text-white font-bold mb-4 italic">⚡ Connectivity Layer</h4>
                 <ul class="space-y-4 text-xs mono">
-                    <li class="flex justify-between border-b border-gray-800 pb-2"><span class="text-gray-500">ISP:</span> <span class="text-green-400">250M Hybrid Fiber</span></li>
-                    <li class="flex justify-between border-b border-gray-800 pb-2"><span class="text-gray-500">LAN:</span> <span>2.5 Gbit/s Backbone</span></li>
-                    <li class="flex justify-between"><span class="text-gray-500">Security:</span> <span>IPv6/CGNAT + Cloudflare WAF</span></li>
+                    <li class="flex justify-between border-b border-gray-800 pb-2"><span class="text-gray-500">ISP:</span> <span class="text-green-400">250 Mbit/s Hybrid (DSL + 5G)</span></li>
+                    <li class="flex justify-between border-b border-gray-800 pb-2"><span class="text-gray-500">LAN:</span> <span>2.5 Gbit/s Backbone (IPv4-Only)</span></li>
+                    <li class="flex justify-between"><span class="text-gray-500">Security:</span> <span>DNSSEC + Cloudflare Tunnel / WAF</span></li>
                 </ul>
             </div>
         </div>
 
     </main>
 
-    <footer class="border-t border-gray-800 py-10 text-center opacity-40">
-        <p class="text-[9px] mono tracking-[1em] uppercase italic">Managed by TechRZN-DNS | Kleve, DE</p>
+    <footer class="border-t border-gray-800 py-10 px-6 text-center text-gray-500 space-y-2">
+        <p class="text-[11px] mono tracking-widest uppercase">
+            &copy; 2026 <strong class="text-gray-300">TechRZN</strong> (Jörg Berns) &middot; Kleve, DE &middot; Design &amp; Branding: Alle Rechte vorbehalten
+        </p>
+        <p class="text-[11px] mono">
+            Blocklisten &amp; Skripte: <a href="https://github.com/TechRZN-DNS/TechRZN-Blocklist-Collection/blob/main/LICENSE" target="_blank" rel="noopener" class="text-blue-400 hover:underline">GNU GPLv3</a>
+            &middot; Kontakt: <a href="mailto:info@techrzn.de" class="text-gray-400 hover:text-white">info@techrzn.de</a>
+        </p>
     </footer>
+
+    <script>
+        function copyUrl(btn) {
+            const card = btn.closest('[data-url]');
+            const url = card.getAttribute('data-url');
+            navigator.clipboard.writeText(url).then(() => {
+                const orig = btn.textContent;
+                btn.textContent = 'OK!';
+                setTimeout(() => btn.textContent = orig, 1500);
+            });
+        }
+
+        async function loadStats() {
+            const cards = document.querySelectorAll('#catalog-grid [data-url]');
+            for (const card of cards) {
+                const url = card.getAttribute('data-url');
+                const countEl = card.querySelector('.entry-count');
+                const dateEl = card.querySelector('.last-updated');
+                try {
+                    const res = await fetch(url);
+                    if (!res.ok) throw new Error('HTTP ' + res.status);
+                    const text = await res.text();
+                    const lines = text.split('\n');
+                    let entries = 0;
+                    let headerDate = '';
+                    for (const line of lines) {
+                        const trimmed = line.trim();
+                        if (!trimmed) continue;
+                        if (trimmed.startsWith('#') || trimmed.startsWith('!')) {
+                            const match = trimmed.match(/(\d{4}-\d{2}-\d{2}|\d{2}\.\d{2}\.\d{4})/);
+                            if (match && !headerDate) headerDate = match[1];
+                        } else {
+                            entries++;
+                        }
+                    }
+                    countEl.textContent = entries.toLocaleString('de-DE');
+                    const lastMod = res.headers.get('Last-Modified');
+                    if (headerDate) {
+                        dateEl.textContent = headerDate;
+                    } else if (lastMod) {
+                        dateEl.textContent = new Date(lastMod).toLocaleDateString('de-DE');
+                    } else {
+                        dateEl.textContent = 'Aktuell';
+                    }
+                } catch (e) {
+                    countEl.textContent = 'n/a';
+                    dateEl.textContent = 'Offline';
+                }
+            }
+        }
+        loadStats();
+    </script>
 
 </body>
 </html>

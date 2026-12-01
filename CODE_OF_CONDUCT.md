@@ -1,13 +1,80 @@
-# Contributor Covenant Code of Conduct
+# Verhaltenskodex (Code of Conduct) / Contributor Covenant Code of Conduct
+
+[Deutsch] | [English below]
+
+---
+
+## 🇩🇪 Deutsche Fassung
+
+### Unser Versprechen
+Wir als Mitglieder, Mitwirkende und Projektverantwortliche verpflichten uns, die Teilnahme an unserer Community rund um **TechRZN** (`https://techrzn.com` und `TechRZN-Blocklist-Collection`) für alle Menschen frei von Belästigung zu gestalten – unabhängig von Alter, Körpergröße, sichtbaren oder unsichtbaren Behinderungen, Ethnie, Geschlechtsmerkmalen, Geschlechtsidentität und -ausdruck, Erfahrungsstand, Bildung, sozioökonomischem Status, Nationalität, äußerem Erscheinungsbild, Hautfarbe, Religion oder sexueller Identität und Orientierung.
+
+Wir verpflichten uns, so zu handeln und zu kommunizieren, dass eine offene, einladende, vielfältige, inklusive und gesunde Community entsteht.
+
+### Unsere Standards
+Beispiele für Verhalten, das zu einem positiven Umfeld in unserer Community beiträgt:
+- Empathie und Freundlichkeit gegenüber anderen Menschen zeigen
+- Respektvoller Umgang mit unterschiedlichen Meinungen, Sichtweisen und Erfahrungen
+- Konstruktives Feedback geben und souverän annehmen
+- Verantwortung für eigene Fehler übernehmen, sich bei Betroffenen entschuldigen und aus der Erfahrung lernen
+- Den Nutzen für die gesamte Community über individuelle Interessen stellen
+
+Beispiele für inakzeptables Verhalten:
+- Verwendung sexualisierter Sprache oder Bilder sowie sexuelle Annäherungsversuche jeglicher Art
+- Trolling, beleidigende oder abwertende Kommentare sowie persönliche oder politische Angriffe
+- Öffentliche oder private Belästigung
+- Veröffentlichung privater Daten anderer Personen (wie Wohnadresse oder E-Mail-Adresse) ohne deren ausdrückliche Zustimmung
+- Jedes andere Verhalten, das in einem professionellen Umfeld als unangemessen angesehen werden kann
+
+### Verantwortlichkeiten bei der Durchsetzung
+Die Projektverantwortlichen sind dafür zuständig, die Standards für akzeptables Verhalten klarzustellen und durchzusetzen, und ergreifen bei unangemessenem, bedrohlichem, beleidigendem oder schädlichem Verhalten faire und angemessene Maßnahmen.
+
+Die Projektverantwortlichen haben das Recht und die Pflicht, Kommentare, Commits, Code, Wiki-Bearbeitungen, Issues und sonstige Beiträge, die diesem Verhaltenskodex widersprechen, zu entfernen, zu bearbeiten oder abzulehnen und Moderationentscheidungen bei Bedarf zu begründen.
+
+### Geltungsbereich
+Dieser Verhaltenskodex gilt in allen Räumen der Community (z. B. GitHub Issues, Pull Requests, Discussions und verbundenen Kanälen) sowie immer dann, wenn eine Person die Community öffentlich vertritt – etwa durch die Nutzung einer offiziellen E-Mail-Adresse, Beiträge über offizielle Social-Media-Kanäle oder als benannte Vertretung bei Online- oder Präsenzveranstaltungen.
+
+### Meldung & Durchsetzung
+Vorfälle mit missbräuchlichem, belästigendem oder anderweitig inakzeptablem Verhalten können an die zuständigen Projektverantwortlichen unter **info@techrzn.de** gemeldet werden. Alle Meldungen werden zeitnah, vertraulich und fair geprüft und untersucht.
+
+Alle Projektverantwortlichen sind verpflichtet, die Privatsphäre und Sicherheit der meldenden Person zu wahren.
+
+### Durchsetzungsrichtlinien
+Bei Verstößen gegen diesen Verhaltenskodex orientieren sich die Projektverantwortlichen an folgenden Richtlinien:
+
+#### 1. Korrektur
+- **Auswirkung auf die Community:** Verwendung unangemessener Sprache oder sonstiges Verhalten, das in der Community als unprofessionell oder unwillkommen gilt.
+- **Konsequenz:** Eine private, schriftliche Verwarnung durch die Projektverantwortlichen mit klarer Erläuterung des Verstoßes und warum das Verhalten unangemessen war. Eine öffentliche Entschuldigung kann erbeten werden.
+
+#### 2. Verwarnung
+- **Auswirkung auf die Community:** Ein Verstoß durch einen einzelnen Vorfall oder eine Reihe von Handlungen.
+- **Konsequenz:** Eine Verwarnung mit Folgen bei fortgesetztem Verhalten. Keine Interaktion mit den beteiligten Personen – einschließlich unaufgeforderter Kontaktaufnahme mit den für die Durchsetzung Zuständigen – für einen festgelegten Zeitraum (sowohl in Community-Räumen als auch auf externen Kanälen wie Social Media). Ein Verstoß gegen diese Bedingungen kann zu einer befristeten oder dauerhaften Sperre führen.
+
+#### 3. Befristete Sperre
+- **Auswirkung auf die Community:** Ein schwerwiegender Verstoß gegen Community-Standards, einschließlich anhaltend unangemessenen Verhaltens.
+- **Konsequenz:** Eine befristete Sperre für jede Art von Interaktion oder öffentlicher Kommunikation mit der Community für einen festgelegten Zeitraum. Öffentliche oder private Interaktionen mit den beteiligten Personen sind in dieser Zeit untersagt. Verstöße können zu einer dauerhaften Sperre führen.
+
+#### 4. Dauerhafte Sperre
+- **Auswirkung auf die Community:** Ein Muster von Verstößen gegen Community-Standards, einschließlich anhaltend unangemessenen Verhaltens, Belästigung einzelner Personen oder Aggression bzw. Herabwürdigung von Personengruppen.
+- **Konsequenz:** Eine dauerhafte Sperre für jede Form öffentlicher Interaktion innerhalb der Community.
+
+### Quellenangabe
+Dieser Verhaltenskodex basiert auf dem [Contributor Covenant][homepage], Version 2.0, verfügbar unter https://www.contributor-covenant.org/version/2/0/code_of_conduct.html.
+
+Die Durchsetzungsrichtlinien wurden von [Mozilla's Code of Conduct Enforcement Ladder](https://github.com/mozilla/diversity) inspiriert.
+
+---
+
+## 🇺🇸 English Version
 
 ## Our Pledge
 
 We as members, contributors, and leaders pledge to make participation in our
-community a harassment-free experience for everyone, regardless of age, body
-size, visible or invisible disability, ethnicity, sex characteristics, gender
-identity and expression, level of experience, education, socio-economic status,
-nationality, personal appearance, race, religion, or sexual identity
-and orientation.
+community around **TechRZN** (`https://techrzn.com` and `TechRZN-Blocklist-Collection`)
+a harassment-free experience for everyone, regardless of age, body size, visible
+or invisible disability, ethnicity, sex characteristics, gender identity and
+expression, level of experience, education, socio-economic status, nationality,
+personal appearance, race, religion, or sexual identity and orientation.
 
 We pledge to act and interact in ways that contribute to an open, welcoming,
 diverse, inclusive, and healthy community.
@@ -17,23 +84,23 @@ diverse, inclusive, and healthy community.
 Examples of behavior that contributes to a positive environment for our
 community include:
 
-* Demonstrating empathy and kindness toward other people
-* Being respectful of differing opinions, viewpoints, and experiences
-* Giving and gracefully accepting constructive feedback
-* Accepting responsibility and apologizing to those affected by our mistakes,
+- Demonstrating empathy and kindness toward other people
+- Being respectful of differing opinions, viewpoints, and experiences
+- Giving and gracefully accepting constructive feedback
+- Accepting responsibility and apologizing to those affected by our mistakes,
   and learning from the experience
-* Focusing on what is best not just for us as individuals, but for the
+- Focusing on what is best not just for us as individuals, but for the
   overall community
 
 Examples of unacceptable behavior include:
 
-* The use of sexualized language or imagery, and sexual attention or
+- The use of sexualized language or imagery, and sexual attention or
   advances of any kind
-* Trolling, insulting or derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or email
+- Trolling, insulting or derogatory comments, and personal or political attacks
+- Public or private harassment
+- Publishing others' private information, such as a physical or email
   address, without their explicit permission
-* Other conduct which could reasonably be considered inappropriate in a
+- Other conduct which could reasonably be considered inappropriate in a
   professional setting
 
 ## Enforcement Responsibilities
@@ -106,7 +173,7 @@ Violating these terms may lead to a permanent ban.
 ### 4. Permanent Ban
 
 **Community Impact**: Demonstrating a pattern of violation of community
-standards, including sustained inappropriate behavior,  harassment of an
+standards, including sustained inappropriate behavior, harassment of an
 individual, or aggression toward or disparagement of classes of individuals.
 
 **Consequence**: A permanent ban from any sort of public interaction within

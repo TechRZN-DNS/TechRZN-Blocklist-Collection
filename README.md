@@ -4,6 +4,7 @@
 
 [![Lizenz: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Maintainer: TechRZN](https://img.shields.io/badge/Maintainer-TechRZN-green.svg)](https://github.com/TechRZN)
+[![Webseite: techrzn.com](https://img.shields.io/badge/Webseite-techrzn.com-00D2FF.svg)](https://techrzn.com)
 
 **Eine professionelle Sammlung von Blocklisten zur Verbesserung der Sicherheit und Privatsphäre in Netzwerken (DNS, Firewall, NAS).**
 
@@ -12,10 +13,10 @@
 
 <div align="center">
 
-<br>
-
 <p align="center">
-  <img src="techrzn.png" width="650" alt="TechRZN DNS Filter-Hub" />
+  <a href="https://techrzn.com">
+    <img src="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-DNS/main/techrzn-banner.jpg" width="820" alt="TechRZN DNS Filter-Hub" />
+  </a>
 </p>
 
 <p align="center">
@@ -136,4 +137,58 @@ Bewährte Richtwerte für den Betrieb (getestet auf <b>UGREEN NAS DXP4800 Plus /
 - DNSSEC: <b>Aktiviert</b> ✅<br>
 - Blockierungsmodus: <code>Null IP</code><br>
 - Upstream-Timeout: <code>2</code> Sek ⚡<br>
-- TTL der blockierten Antwort:
+- TTL der blockierten Antwort: <code>300</code> Sek
+</blockquote>
+</details>
+
+---
+
+## 🏗️ Infrastruktur & Testumgebung
+*Getestet und betrieben auf dedizierter Heimnetz- und NAS-Hardware in Kleve, Deutschland.*
+
+<table align="center" width="100%" style="border-collapse: collapse; background-color: #0d1117; border-radius: 12px; overflow: hidden; border: 1px solid #30363d;">
+  <tr>
+    <td align="left" style="padding: 20px;">
+      <b>CORE NODE</b><br>UGREEN NAS DXP4800 Plus<br>
+      <img src="https://img.shields.io/badge/24_GB_DDR5_RAM-7957d5?style=flat-square" alt="Memory" />
+    </td>
+    <td align="left" style="padding: 20px;">
+      <b>DOCKER &amp; SYSTEM</b><br>2x Samsung 990 Pro NVMe RAID<br>
+      <img src="https://img.shields.io/badge/NVMe_RAID_DOCKER-FF6B6B?style=flat-square" alt="Storage" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left" style="padding: 20px;">
+      <b>NETZWERK</b><br>FRITZ!Box 7690 &amp; NETGEAR 2.5GbE<br>
+      <img src="https://img.shields.io/badge/2.5_GBIT_HYBRID-00D2FF?style=flat-square" alt="Networking" />
+    </td>
+    <td align="left" style="padding: 20px;">
+      <b>MASSENSPEICHER</b><br>80 TB WD Red Pro HDDs<br>
+      <img src="https://img.shields.io/badge/80_TB_STORAGE-00C853?style=flat-square" alt="Drives" />
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+---
+
+## 🛡️ Lizenz & Urheberrecht
+
+* **Build-Skripte & Blocklisten (`scripts/`, `blocklists/`):** Lizenziert unter der **GNU General Public License v3.0 (GPLv3)** – siehe [LICENSE](LICENSE).
+* **Website-Design, Branding & UI-Assets (`index.html`, Logos, Grafiken):** **Copyright &copy; 2026 Jörg Berns (TechRZN)**. Alle Rechte vorbehalten.
+
+**Standort: Kleve, Deutschland**
+
+</div>
+
+## 🙏 Credits & Quellen
+Dieses Projekt nutzt und kombiniert kuratierte Quellen und Projekte wie **HaGeZi**, **RPiList**, **AdGuard Team** und **Abuse.ch**.
+
+**Stand: Dezember 2026**
+<br>
+<img src="https://capsule-render.vercel.app/render?type=soft&color=7957d5&height=30&section=footer" width="100%" />
+
+</div>

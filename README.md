@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://techrzn.com">
-    <img src="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-DNS/main/techrzn-banner.jpg" width="820" alt="TechRZN DNS Filter-Hub" />
+    <img src="techrzn-banner.jpg" width="820" alt="TechRZN DNS Filter-Hub" />
   </a>
 </p>
 

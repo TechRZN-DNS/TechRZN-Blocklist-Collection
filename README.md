@@ -68,7 +68,7 @@ Wenn der **TechRZN Filter-Hub** dir hilft, dein Netzwerk sicherer zu machen, fre
 
 ## 🚸 Jugendschutz & NSFW (Optional)
 > [!WARNING]
-> **Bewusste Trennung:** Diese Listen werden separat angeboten, um „Overblocking“ zu vermeiden und jedem Haushalt die freie Wahl zu lassen, ob diese Filter aktiviert werden sollen.
+> **Bewusste Trennung:** Diese Listen werden separat angeboten, um „Overblocking“ zu vermeiden und jedem Haushalt die freie Wahl zu lassen, ob dieser Filter aktiviert werden soll.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_jugendschutz.txt">
@@ -157,21 +157,39 @@ Bewährte Richtwerte für den Betrieb (getestet auf <b>UGREEN NAS DXP4800 Plus /
       <img src="https://img.shields.io/badge/24_GB_DDR5_RAM-7957d5?style=flat-square" alt="Memory" />
     </td>
     <td align="left" style="padding: 20px;">
-      <b>DOCKER &amp; SYSTEM</b><br>2x Samsung 990 Pro NVMe RAID<br>
-      <img src="https://img.shields.io/badge/NVMe_RAID_DOCKER-FF6B6B?style=flat-square" alt="Storage" />
+      <b>DOCKER &amp; SYSTEM</b><br>2x Samsung 990 Pro NVMe + 1 TB System NVMe<br>
+      <img src="https://img.shields.io/badge/NVMe_DOCKER_%26_CACHE-FF6B6B?style=flat-square" alt="Storage" />
     </td>
   </tr>
   <tr>
     <td align="left" style="padding: 20px;">
-      <b>NETZWERK</b><br>FRITZ!Box 7690 &amp; NETGEAR 2.5GbE<br>
-      <img src="https://img.shields.io/badge/2.5_GBIT_HYBRID-00D2FF?style=flat-square" alt="Networking" />
+      <b>NETZWERK</b><br>Netgear &amp; Zyxel 2,5 Gbit Full-Managed (LACP)<br>
+      <img src="https://img.shields.io/badge/HYBRID_DSL_%2B_5G-00D2FF?style=flat-square" alt="Networking" />
     </td>
     <td align="left" style="padding: 20px;">
-      <b>MASSENSPEICHER</b><br>80 TB WD Red Pro HDDs<br>
-      <img src="https://img.shields.io/badge/80_TB_STORAGE-00C853?style=flat-square" alt="Drives" />
+      <b>MASSENSPEICHER</b><br>80 TB WD Red Pro Gesamtspeicher<br>
+      <img src="https://img.shields.io/badge/80_TB_WD_RED_PRO-00C853?style=flat-square" alt="Drives" />
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>🖥️ Detaillierte System- &amp; Netzwerk-Spezifikationen</b></summary>
+<br>
+
+#### Compute &amp; Storage-Architektur
+- **Core Server / NAS:** UGREEN DXP4800 Plus
+- **System-M.2 SSD (erneuert):** 1 TB Samsung 990 Pro NVMe M.2
+- **Docker &amp; Cache SSDs:** 2x Samsung 990 Pro NVMe
+- **HDD Storage Array:** 80 TB WD Red Pro Gesamtspeicher
+
+#### Switching, Uplink &amp; Verkabelung
+- **WAN / Internet-Anbindung:** Hybrid DSL + 5G Fast Speed
+- **Server-Anbindung:** Full-Duplex 2.5 Gbit LACP
+- **Core- &amp; Verteilungs-Switches:** Netgear &amp; Zyxel 2,5 Gbit Full-Managed (VLAN, LACP, QoS)
+- **Strukturierte Verkabelung:** 100 % Cat 8 Patch- &amp; Verlegekabel
+
+</details>
 
 ---
 

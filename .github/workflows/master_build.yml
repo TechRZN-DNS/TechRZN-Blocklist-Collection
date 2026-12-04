@@ -49,10 +49,12 @@ jobs:
         run: python scripts/build.py
 
       - name: 💾 Änderungen speichern (Commit & Push)
+        id: commit
         run: |
           git add -A blocklists/ Whitelists/ 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Keine Änderungen zum Committen vorhanden."
+            echo "released=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -74,3 +76,21 @@ jobs:
           git commit -m "$COMMIT_MSG"
           git pull --rebase origin main
           git push origin main
+
+          echo "released=true" >> "$GITHUB_OUTPUT"
+          echo "commit_msg=$COMMIT_MSG" >> "$GITHUB_OUTPUT"
+
+      - name: 🏷️ GitHub Release bei Änderungen erstellen
+        if: steps.commit.outputs.released == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMMIT_MSG: ${{ steps.commit.outputs.commit_msg }}
+        run: |
+          TAG="v$(date -u +%Y.%m.%d)"
+          TITLE="TechRZN Blocklists – $(date -u +%Y-%m-%d)"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --title "$TITLE" --notes "$COMMIT_MSG"
+          else
+            gh release create "$TAG" --title "$TITLE" --notes "$COMMIT_MSG"
+          fi

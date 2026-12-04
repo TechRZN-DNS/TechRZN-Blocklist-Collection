@@ -5,7 +5,6 @@
 ## Anbieter & Verantwortlicher
 
 * **Name / Projekt:** Jörg Berns (TechRZN)
-* **Anschrift:** Jülicher Straße 8, 47533 Kleve, Deutschland
 * **E-Mail:** info@techrzn.de
 * **Webseite:** https://techrzn.com
 * **Repository:** https://github.com/TechRZN-DNS/TechRZN-Blocklist-Collection

@@ -383,3 +383,81 @@ def main() -> None:
             with ThreadPoolExecutor(max_workers=min(MAX_WORKERS, len(urls))) as executor:
                 futures = [
                     executor.submit(
+                        fetch_source,
+                        session,
+                        url,
+                        whitelist,
+                        MAX_ENTRIES_PER_LIST,
+                        cat_name,
+                        failed_sources,
+                    )
+                    for url in urls
+                ]
+                for future in as_completed(futures):
+                    try:
+                        domains = future.result()
+                        if not domains:
+                            continue
+                        remaining = MAX_ENTRIES_PER_LIST - len(category_domains)
+                        if remaining <= 0:
+                            break
+                        for d in domains:
+                            category_domains.add(d)
+                            if len(category_domains) >= MAX_ENTRIES_PER_LIST:
+                                break
+                    except Exception as e:
+                        print(f"❌ Fehler bei Quellen-Task in {cat_name}: {e}")
+
+            if category_domains:
+                cat_dups = len(category_domains & seen_domains)
+                if cat_dups > 0:
+                    cross_category_duplicates += cat_dups
+                    print(f"🔁 {cat_name}: {cat_dups} Domain(s) bereits in anderen Kategorien vorhanden.")
+
+                if DEDUPLICATE_ACROSS_CATEGORIES:
+                    category_domains -= seen_domains
+
+                seen_domains.update(category_domains)
+
+                if not category_domains:
+                    print(f"⚠️ {cat_name}: Nach Deduplizierung keine Domains mehr uebrig.")
+                    summary_stats.append((cat_name, 0, "Leer nach Deduplizierung"))
+                    continue
+
+                output_path = os.path.join(OUTPUT_DIR, f"techrzn_{cat_name}.txt")
+                sorted_domains = sorted(category_domains)
+
+                if existing_domains_match(output_path, sorted_domains):
+                    print(f"⏭️ {cat_name}: Keine Aenderungen ({len(sorted_domains)} Domains).")
+                    summary_stats.append((cat_name, len(sorted_domains), "Unveraendert"))
+                    continue
+
+                try:
+                    with open(output_path, "w", encoding="utf-8") as f:
+                        f.write(f"! TechRZN - {cat_name.upper()}\n")
+                        f.write(f"! Stand: {timestamp}\n")
+                        f.write(f"! Eintraege: {len(sorted_domains)}\n\n")
+                        for d in sorted_domains:
+                            f.write(f"||{d}^\n")
+                    print(f"✅ {cat_name}: {len(sorted_domains)} Domains -> {output_path}")
+                    summary_stats.append((cat_name, len(sorted_domains), "Geschrieben"))
+                except Exception as e:
+                    print(f"❌ Fehler beim Schreiben von {output_path}: {e}")
+                    summary_stats.append((cat_name, len(sorted_domains), "Schreibfehler"))
+            else:
+                summary_stats.append((cat_name, 0, "Keine Domains"))
+    finally:
+        session.close()
+
+    print_summary(summary_stats)
+    print_failed_sources(failed_sources)
+    elapsed = time.monotonic() - started_at
+    print(
+        f"🏁 Fertig in {elapsed:.1f}s | "
+        f"Einzigartige Domains gesamt: {len(seen_domains)} | "
+        f"Kategorie-Ueberschneidungen: {cross_category_duplicates}"
+    )
+
+
+if __name__ == "__main__":
+    main()

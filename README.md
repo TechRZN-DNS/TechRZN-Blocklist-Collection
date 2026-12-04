@@ -34,7 +34,7 @@
 ## 🛰️ Mission & Vision
 > **High-Performance Blocklisten • Automatisiert aktualisiert • Bereinigt**
 
-Willkommen beim **TechRZN Filter-Hub** (`https://techrzn.com`). Dieses Repository bietet eine hocheffiziente Lösung für **AdGuard Home, Pi-hole und Technitium**. Durch automatisierte Deduplizierung, Größenlimits und eine kuratierte Whitelist sorgen wir für starken Schutz ohne unnötiges „Overblocking“.
+Willkommen beim **TechRZN Filter-Hub** (`https://techrzn.com`). Dieses Repository bietet eine hocheffiziente Lösung für **AdGuard Home, Pi-hole und Technitium**. Durch automatisierte Deduplizierung, Längenfilter (max. 80 Zeichen), Größenlimits (max. 1,2 Mio. Einträge pro Liste) und eine kuratierte Whitelist sorgen wir für starken Schutz ohne unnötiges „Overblocking“.
 
 ---
 
@@ -53,7 +53,7 @@ Wenn der **TechRZN Filter-Hub** dir hilft, dein Netzwerk sicherer zu machen, fre
 ---
 
 ## 🛡️ Die TechRZN Whitelist (Empfohlen)
-> **Stabilität & Kompatibilität:** Damit wichtige Systemdienste (z. B. Windows Updates, Apple iCloud, Streaming-Logins) trotz umfangreicher Blocklisten reibungslos funktionieren, pflegen wir eine globale Whitelist.
+> **Stabilität & Kompatibilität:** Damit wichtige Systemdienste (z. B. Windows Updates, Apple iCloud, Streaming-Logins) trotz umfangreicher Blocklisten reibungslos funktionieren, pflegen wir eine globale Whitelist (`sources/whitelist.raw` + Remote-Quellen).
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_whitelist.txt">
@@ -66,9 +66,9 @@ Wenn der **TechRZN Filter-Hub** dir hilft, dein Netzwerk sicherer zu machen, fre
 
 ---
 
-## 🚸 Jugendschutz (Optional)
+## 🚸 Jugendschutz & NSFW (Optional)
 > [!WARNING]
-> **Bewusste Trennung:** Diese Liste wird separat angeboten, um „Overblocking“ zu vermeiden und jedem Haushalt die freie Wahl zu lassen, ob dieser Filter aktiviert werden soll.
+> **Bewusste Trennung:** Diese Listen werden separat angeboten, um „Overblocking“ zu vermeiden und jedem Haushalt die freie Wahl zu lassen, ob diese Filter aktiviert werden sollen.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_jugendschutz.txt">
@@ -77,31 +77,35 @@ Wenn der **TechRZN Filter-Hub** dir hilft, dein Netzwerk sicherer zu machen, fre
 </p>
 
 - **TechRZN Kids Safety:** Filter für Familiensicherheit gegen ungeeignete und jugendgefährdende Inhalte.
+- **TechRZN NSFW:** Separater Filter für explizite Erwachsenen-Inhalte (`techrzn_nsfw.txt`).
 
 ---
 
-## 🛠️ Eigene TechRZN Spezial-Module
+## 🛠️ TechRZN Spezial-Module (20 Kategorien)
 *Kuratiert und automatisiert gepflegt für maximale Praxistauglichkeit in Heim- und Produktivnetzwerken.*
 
 | Status | Modul | Fokus & Schutzwirkung | Link |
 | :---: | :--- | :--- | :---: |
-| 🚫 | **TechRZN IPs** | **IP-Sperrliste:** Manuell gepflegte IP- und Netzwerk-Sperrliste. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ips.txt) |
 | 🛡️ | **TechRZN Ads** | **Werbe-Schild:** Werbenetzwerke und Ad-Server. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_ads.txt) |
 | 🕵️‍♂️ | **TechRZN Tracking** | **Tracking:** Telemetrie, Analytics und Tracker. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_tracking.txt) |
 | 🦠 | **TechRZN Malware** | **Virenschutz:** Blockiert Malware- und C2-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_malware.txt) |
 | 🎣 | **TechRZN Phishing** | **Betrugsschutz:** Schutz vor Phishing-Seiten und Scams. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_phishing.txt) |
-| 🆕 | **TechRZN NRD** | **Newly Registered Domains:** Frisch registrierte Domains (7-Tage-Fenster, max. 1,2 Mio. Einträge). | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_nrd.txt) |
-| 🎭 | **TechRZN Domain Squatting** | **Lookalike-Schutz:** Domains mit Tippfehlern und Domain-Squatting. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_domain_squatting.txt) |
 | 🛑 | **TechRZN Threat Intel** | **Gefahrenabwehr:** Botnetze und aktive Bedrohungsquellen. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_threat_intel.txt) |
 | 🛍️ | **TechRZN Fakeshops** | **Einkaufsschutz:** Sperrt bekannte Betrugs- und Fakeshop-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_fakeshops.txt) |
 | 🎰 | **TechRZN Gambling** | **Spielerschutz:** Sperrt Glücksspiel-, Casino- und Wettseiten. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_gambling.txt) |
 | 🪙 | **TechRZN Crypto** | **Krypto-Schild:** Blockiert Krypto-Miner und schädliche Krypto-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_crypto.txt) |
 | ❤️ | **TechRZN Dating** | **Dating-Filter:** Blockiert Dating-Plattformen. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_dating.txt) |
 | 📧 | **TechRZN Spam** | **Spam-Schutz:** Filtert bekannte Spam- und aggressive Marketing-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_spam.txt) |
+| 🌐 | **TechRZN Spam TLDs** | **Spam-TLDs:** Auffällige/missbrauchte Top-Level-Domains aus der Adblock-Rohquelle. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_spam_tlds.txt) |
 | 🧪 | **TechRZN Fake Science** | **Faktencheck:** Pseudowissenschaftliche und irreführende Quellen. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_fake_science.txt) |
 | 🔓 | **TechRZN Bypass** | **Tunnel-Block:** Umgehungs- und Proxy-/Tunnel-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_bypass.txt) |
 | 📱 | **TechRZN Native** | **Geräte-Check:** Geräte- und Hersteller-Telemetrie. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_native_tracker.txt) |
 | 💥 | **TechRZN Popups** | **Popup-Sperre:** Blockiert störende Popup- und Werbe-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_popups.txt) |
+| 🎭 | **TechRZN Domain Squatting** | **Lookalike-Schutz:** Domains mit Tippfehlern und Domain-Squatting. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_domain_squatting.txt) |
+| 🚸 | **TechRZN Kids Safety** | **Jugendschutz:** Filter gegen jugendgefährdende Inhalte. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_jugendschutz.txt) |
+| 🆕 | **TechRZN NRD** | **Newly Registered Domains:** Frisch registrierte Domains (max. 1,2 Mio. Einträge). | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_nrd.txt) |
+| 🔞 | **TechRZN NSFW** | **Erwachseneninhalte:** Separater Filter für explizite NSFW-Domains. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_nsfw.txt) |
+| 🛡️ | **TechRZN DNSBunker** | **Sicherheits-Feed:** Ergänzende Blocklist-Einträge aus DNSBunker. | [🔗](https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-Blocklist-Collection/main/blocklists/techrzn_dnsbunker.txt) |
 
 ---
 
@@ -177,15 +181,15 @@ Bewährte Richtwerte für den Betrieb (getestet auf <b>UGREEN NAS DXP4800 Plus /
 
 ## 🛡️ Lizenz & Urheberrecht
 
-* **Build-Skripte & Blocklisten (`scripts/`, `blocklists/`):** Lizenziert unter der **GNU General Public License v3.0 (GPLv3)** – siehe [LICENSE](LICENSE).
-* **Website-Design, Branding & UI-Assets (`index.html`, Logos, Grafiken):** **Copyright &copy; 2026 Jörg Berns (TechRZN)**. Alle Rechte vorbehalten.
+- **Build-Skripte & Blocklisten (`scripts/`, `blocklists/`):** Lizenziert unter der **GNU General Public License v3.0 (GPLv3)** – siehe [LICENSE](LICENSE).
+- **Website-Design, Branding & UI-Assets (`index.html`, Logos, Grafiken):** **Copyright &copy; 2026 Jörg Berns (TechRZN)**. Alle Rechte vorbehalten.
 
 **Standort: Kleve, Deutschland**
 
 </div>
 
 ## 🙏 Credits & Quellen
-Dieses Projekt nutzt und kombiniert kuratierte Quellen und Projekte wie **HaGeZi**, **RPiList**, **AdGuard Team** und **Abuse.ch**.
+Dieses Projekt nutzt und kombiniert kuratierte Quellen und Projekte wie **HaGeZi**, **RPList**, **AdGuard Team** und **Abuse.ch**. Details findest du in [SOURCES.md](SOURCES.md).
 
 **Stand: Dezember 2026**
 <br>

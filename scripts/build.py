@@ -28,6 +28,7 @@ CATEGORIES = {
     "jugendschutz": "sources/jugendschutz.raw",
     "nrd": "sources/newly_registered_domains.raw",
     "nsfw": "sources/nsfw.raw",
+    "dnsbunker": "sources/dnsbunker.raw",
 }
 
 OUTPUT_DIR = "blocklists"

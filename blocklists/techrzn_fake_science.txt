@@ -1,6 +1,6 @@
 ! TechRZN - FAKE_SCIENCE
-! Stand: 06.12.2026 12:57 UTC
-! Eintraege: 10496
+! Stand: 06.12.2026 19:13 UTC
+! Eintraege: 10500
 
 ||01crypto.com^
 ||0dgwn.bemobtrcks.com^
@@ -552,6 +552,7 @@
 ||arkalogistic.top^
 ||arkamgym.com^
 ||arketrabatt.de^
+||arlequinfinance.com^
 ||arlequininvest.io^
 ||armodafinil.cz^
 ||armodamunchen.de^
@@ -2002,6 +2003,7 @@
 ||csbsts.site^
 ||cschwindt24.de^
 ||csschwindt.de^
+||ct-broker.com^
 ||ctbike.pl^
 ||cterfilk.monster^
 ||ctoption.com^
@@ -2983,6 +2985,7 @@
 ||excitingmarkets.com^
 ||exclusive-keys.de^
 ||exclusiveskis.com^
+||exfinances.com^
 ||exklusiv-online.de^
 ||exklusivendesign.com^
 ||exklusivrad.de^
@@ -5271,6 +5274,7 @@
 ||klonl.shop^
 ||km-baumarkt.de^
 ||kmgr-shop.com^
+||kmgr.store^
 ||kmotorrad.de^
 ||kna-99.buzz^
 ||knast-papier.com^
@@ -6458,6 +6462,7 @@
 ||mountainbike-hotel-harz.de^
 ||mountainbikerabatt.com^
 ||mountainebikeprices.com^
+||moveislar.com^
 ||movementkoeln.de^
 ||mowaconcept.com^
 ||moxonline.de^
@@ -7686,7 +7691,6 @@
 ||radselect.de^
 ||radsport-viernheim.de^
 ||radteiledeal.com^
-||radtrikotoutlet.de^
 ||radtrikottourdefrance.de^
 ||radverkauf.com^
 ||radzeit.com^

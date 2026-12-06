@@ -1,6 +1,6 @@
 ! TechRZN - BYPASS
-! Stand: 06.12.2026 12:57 UTC
-! Eintraege: 16427
+! Stand: 06.12.2026 19:13 UTC
+! Eintraege: 16421
 
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
@@ -512,7 +512,6 @@
 ||205.209.125.106.traefik.me^
 ||21.computerne.com^
 ||21.mmd1.meli-n12.info^
-||212.108.98.99.best-domain.ir^
 ||2178164b.vpn.obed.eu.cc^
 ||22044.vip^
 ||22044.xyz^
@@ -798,7 +797,10 @@
 ||81i5s2ct.com^
 ||81xyz.brudnowski.eu^
 ||82y9uyip.com^
+||85.133.194.17.prowa.ir^
 ||85.133.194.18.prowa.ir^
+||85.133.194.19.prowa.ir^
+||85.133.194.20.prowa.ir^
 ||852zsghr.com^
 ||85la.com^
 ||867732738.xyz^
@@ -1482,6 +1484,7 @@
 ||africadns1.liquidtelecom.net^
 ||africadns2.liquidtelecom.net^
 ||africaproxies.com^
+||afusbansdkfi.info^
 ||ag.apollohct.com^
 ||ag.brianlee.fun^
 ||ag.coco-tama-hoiku.com^
@@ -1783,6 +1786,7 @@
 ||anyproxy.site^
 ||anything.mathhomework.abrdns.com^
 ||aoboesd.com^
+||aoshachsyah.info^
 ||aox666.com^
 ||aox777.xyz^
 ||aoxblog.com^
@@ -1916,6 +1920,7 @@
 ||armm.duckdns.org^
 ||armorrush.eu.org^
 ||armouryvpn.xyz^
+||arnavisacutiepatootie.princess.cool^
 ||arnsvr.site^
 ||aroeuyo.dns64.de^
 ||arrakis.korolyzer.com.br^
@@ -1929,6 +1934,7 @@
 ||artiom.made.this.h0stname.net^
 ||arts.field.8tb.net^
 ||arts.sage.thehitechhouse.com^
+||artzxcb1000.info^
 ||as-1.tyo.jp.a.443.mx^
 ||as-stats.com^
 ||as.mkim.click^
@@ -2002,7 +2008,6 @@
 ||au-syd-w-f-1.nashkan.net^
 ||au-syd-w-p-1.nashkan.net^
 ||au.rslvr.eu^
-||au.telechatgram.in^
 ||audiobooks.netlibrary.click^
 ||auraclient.com^
 ||auraphatom.com^
@@ -2184,6 +2189,7 @@
 ||beansandchips.com^
 ||beanweb.qzz.io.cdn.cloudflare.net^
 ||beapasswpn.com^
+||bearencrypt.co^
 ||bearshare.app^
 ||bearvpn.com^
 ||bearvps.mom^
@@ -2664,7 +2670,6 @@
 ||bmqan2static.b-cdn.net^
 ||bn0dghrx.com^
 ||bnj0d3r2.com^
-||bo0ji.co.uk^
 ||bobr.netphoenix.ru^
 ||bobra.bid^
 ||bobrikdobrik.duckdns.org^
@@ -3012,7 +3017,6 @@
 ||ccadguard.dynu.net^
 ||ccave.com^
 ||ccavea.com^
-||ccc.horizon555.co.uk^
 ||ccdns.services^
 ||ccyykk.top^
 ||cdiiceyn.com^
@@ -3082,7 +3086,6 @@
 ||cdnpaopaogou.top^
 ||cdnpaopaoyun.top^
 ||cdnshandian.top^
-||cdnsurf.org^
 ||cdntanz.top^
 ||cdnxiaochai.top^
 ||cdnxingxing.top^
@@ -3469,7 +3472,6 @@
 ||cristianocosta.me^
 ||crm.techsphere.ru^
 ||croceate.mywire.org^
-||crocus.ostrogoth.pediment.pinoyteleseryeonline.com^
 ||crossorigin.me^
 ||crosswall.cc^
 ||crownproxy.com^
@@ -6583,7 +6585,6 @@
 ||fanscloud.net^
 ||fantagia.net^
 ||fantasyhollow.com^
-||faq.slamawna.info^
 ||faradns.net^
 ||faradns2.net^
 ||fargos2.dns.army^
@@ -7639,6 +7640,7 @@
 ||graef.in^
 ||graf.mywire.org^
 ||graltexo.com^
+||gram.blog^
 ||gramercy.luminiferous.abrdns.com^
 ||grammarhelpers.com^
 ||grandcinemachat.org^
@@ -8747,9 +8749,7 @@
 ||ir-immortals.sponsorafuture.co.uk^
 ||ir-landofgods.fourie.co.uk^
 ||ir-ourmainland.fourie.co.uk^
-||ir.closcloud.co.uk^
 ||ir.gta.cx^
-||ir.tovel.cl^
 ||irckyb7t9a.com^
 ||ire.danielfreyr.com^
 ||irgrdns.nullapp.xyz^
@@ -10049,7 +10049,6 @@
 ||man.info.north-kazakhstan.su.cdn.cloudflare.net^
 ||manchaland.clubskunk.com^
 ||mandarin.chinapoem.org^
-||manginess.northwestern.pimple.teleseryestv.com^
 ||mangojiasu.com^
 ||mangshe.org^
 ||maning.pro^
@@ -10131,6 +10130,7 @@
 ||mathwonders.xyz^
 ||matorian.pro^
 ||matrixvpn.net^
+||matrixxx.vip^
 ||mavalleenumerique.hopto.org^
 ||max.kimt.click^
 ||maxfong.cc^
@@ -10421,7 +10421,6 @@
 ||monsterproxy.online^
 ||monthlyssh.net^
 ||monvpn.com^
-||moon.fanzon.co.uk^
 ||moon.heronglade.space^
 ||moonlight.sparks.ddns-ip.net^
 ||moph.go.th^
@@ -10469,7 +10468,6 @@
 ||mtagprox.com^
 ||mtpro.xyz^
 ||mtproxy.mom^
-||mtproxygram.lol^
 ||mtviewbaptist.org^
 ||mtyrqg.com^
 ||muchproxy.com^
@@ -11563,7 +11561,6 @@
 ||pihole3.hoerli.net^
 ||pihole4.hoerli.net^
 ||pilor.net^
-||pine.heronglade.space^
 ||pineappled.org^
 ||pingbeehive.com^
 ||pingbi.xyz^
@@ -12146,6 +12143,7 @@
 ||publicdnsserver.com^
 ||pubproxy.com^
 ||puhr.top^
+||puliren.xyz^
 ||pulsarloom.com^
 ||pulyavpn.app^
 ||pulyavpn.blog^
@@ -12644,7 +12642,6 @@
 ||ropavaporopav.cyou^
 ||roriva.com^
 ||roskomnadzor.dev^
-||roto.sincevidaokthen.co.uk^
 ||rotvpn.com^
 ||roucious.dyndns-remote.com^
 ||roundproxies.com^
@@ -12713,7 +12710,6 @@
 ||ryonosuke.xyz^
 ||rztlku.com^
 ||s-haihu-bynyanko.easterndns.com^
-||s-vpn.org^
 ||s.hd440.de^
 ||s.idsam.com^
 ||s.info.north-kazakhstan.su.cdn.cloudflare.net^
@@ -12789,11 +12785,11 @@
 ||salad.io^
 ||saltskys.com^
 ||salvadoserver.duckdns.org^
+||samecore.sincevidaokthen.co.uk^
 ||samex-10.ipv64.net^
 ||sammyspawnedhotspot.keriss.co.id^
 ||sampledemo.b4a.app^
 ||sams.adg.siudzinski.net^
-||samsung.com.mur-mur.cv^
 ||samual.twilightparadox.com^
 ||samuel-and-toes.ignorelist.com^
 ||samuel-is-your-leader.jumpingcrab.com^
@@ -13167,6 +13163,7 @@
 ||singy.smartq.dev^
 ||sink.nolo.ltd^
 ||sinkdns.nihatkalfazade.com^
+||sinos.gharbii.ir^
 ||sinovpn.com^
 ||sipidwnt.com^
 ||sir90hl.com^
@@ -13415,7 +13412,6 @@
 ||sradg.eastus.cloudapp.azure.com^
 ||srfshrk.net^
 ||srlvptke.com^
-||srv-bvyoik.smbiran.shop^
 ||srv-kmgybb.sixlimp.shop^
 ||srv-kxxfsa.sitadel.shop^
 ||srv-npmhgf.fxarzna.shop^
@@ -13554,7 +13550,6 @@
 ||strassmair.org^
 ||stratus.bugz.fr^
 ||stream-as.jp-osa-1.linodeobjects.com^
-||stream.lovely.lat^
 ||streamixvpn.com^
 ||streamlined.delivery^
 ||streamlineddata.pro^
@@ -14546,6 +14541,7 @@
 ||urbanechodeb.online^
 ||urbanshieldvpn-api.com^
 ||urbanshieldvpn.com^
+||urbexvpn.com^
 ||ure.best^
 ||urgencymile.com^
 ||urial.karrozzin.cloud-ip.cc^
@@ -14920,7 +14916,6 @@
 ||vortexgasket.com^
 ||vortexvpn.me^
 ||vortexwolf.com^
-||vothernyasobachka.duckdns.org^
 ||vova.loan^
 ||vovale.px.i81.ru^
 ||vovbap.com^
@@ -15482,6 +15477,7 @@
 ||web-letsvpn.org^
 ||web-proxy.site^
 ||web.artweb.website.cdn.cloudflare.net^
+||web.meyntbal.my^
 ||web.unstop.cloudns.ch^
 ||web3jsq.com^
 ||web3jsq.pro^
@@ -15620,7 +15616,6 @@
 ||windscribe.com^
 ||windscribe.net^
 ||winnie.cloud^
-||winter.lavazem2.co.uk^
 ||winxray.org^
 ||wiougong.space^
 ||wipter.com^
@@ -16028,7 +16023,6 @@
 ||yaftt.net^
 ||yafzz.net^
 ||yag.karrozzin.cloud-ip.cc^
-||yaghoub.leys.safari.ir.igakwvwa.info^
 ||yagopick.com^
 ||yahagi.vip^
 ||yahoo-search-s.easterndns.com^

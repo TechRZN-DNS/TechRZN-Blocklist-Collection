@@ -1,6 +1,6 @@
 ! TechRZN - FAKE_SCIENCE
-! Stand: 06.12.2026 19:13 UTC
-! Eintraege: 10500
+! Stand: 07.12.2026 14:47 UTC
+! Eintraege: 10501
 
 ||01crypto.com^
 ||0dgwn.bemobtrcks.com^
@@ -188,6 +188,7 @@
 ||agrialfinanzen.de^
 ||agriandindusupply.com^
 ||agricolaindustrial.com^
+||agrigrovemart.com^
 ||agriservice640.com^
 ||agritechcenter.de^
 ||agroelementgmbh.de^
@@ -246,6 +247,7 @@
 ||alex-deals.com^
 ||alexisggpools.com^
 ||alfa-aesar.fr^
+||alfcasino1.com^
 ||alfiag.cfd^
 ||alfinags.work^
 ||alfonsa.de^
@@ -386,6 +388,7 @@
 ||amouravienna.com^
 ||amp-finance.com^
 ||amprisiaenergies.com^
+||amsglobalhub.com^
 ||amsterdam-nl.com^
 ||amsterdamout.store^
 ||amundi-france.com^
@@ -462,6 +465,7 @@
 ||antobi-shop.de^
 ||antrag-pflegegrad.de^
 ||antriebdiscount.de^
+||antriebprode.com^
 ||anuchka.store^
 ||anuraclo.com^
 ||anwalt-sirrenberg.com^
@@ -1296,7 +1300,6 @@
 ||bluttestzuhause.com^
 ||bmgebaeudereinigung.de^
 ||bmn-online.de^
-||bms-promaschinen.com^
 ||bmwadvent.com^
 ||bmwmt2026online.com^
 ||bnp-otc.com^
@@ -1772,7 +1775,6 @@
 ||cinzpflanzenhof.com^
 ||circlefraktionspanel.de^
 ||circularsales.de^
-||cirkuldeutschland.de^
 ||cirtadistribution.com^
 ||citmarkets.com^
 ||citrades.com^
@@ -2129,6 +2131,7 @@
 ||dbpass.de^
 ||dbw-handel.de^
 ||dc-germania.com^
+||dc-versand.de^
 ||dcjdkqrf.shop^
 ||de-angebot.site^
 ||de-bike.com^
@@ -2474,6 +2477,7 @@
 ||dreamsleepz.de^
 ||dreamwardrobe.online^
 ||drechselbanke.com^
+||drechselwebshop.com^
 ||drehmoment-shop.com^
 ||dreihundertpunkt.de^
 ||drelkuvizen-at.net^
@@ -3075,6 +3079,7 @@
 ||fahrtechnikteile.com^
 ||fahrzeugcamp.com^
 ||fahrzeugkomfort.de^
+||fahrzeugteile-shop.com^
 ||fainki.com^
 ||fair-praesente.de^
 ||fairvesta.de^
@@ -3325,7 +3330,6 @@
 ||formalot.com^
 ||formeri.shop^
 ||fornialegnaaccessori.com^
-||foronhausgeraete.de^
 ||forsaleinthebahamas.com^
 ||forstbetriebstarkholz.de^
 ||forstbrennholz.de^
@@ -4117,6 +4121,7 @@
 ||haus-apotheke.eu^
 ||haus-elektro.de^
 ||haus-kaufen-istrien.de^
+||hausaura.de^
 ||hausdampf.com^
 ||hausgeek.com^
 ||hausgerat.com^
@@ -4173,6 +4178,7 @@
 ||heatingonsale.com^
 ||heatsy-hamburg.de^
 ||hebero.de^
+||hechtkloth-brennholz.com^
 ||heckmeist.shop^
 ||hederich-co.de^
 ||heidel-heizoel.de^
@@ -4222,7 +4228,6 @@
 ||heizhandel.de^
 ||heizholz-express.com^
 ||heizholzbrikett.de^
-||heizholzkonig.de^
 ||heizio.de^
 ||heiziva.de^
 ||heizix.de^
@@ -4382,7 +4387,6 @@
 ||hjmyfzzw.com^
 ||hjullagerdrivaxlar.com^
 ||hjz-handel.de^
-||hk2.hjkgghjj.com^
 ||hkp-biofuels.com^
 ||hlene.com^
 ||hlihdawi.shop^
@@ -4490,6 +4494,7 @@
 ||homeoffice--jobs.de^
 ||homeofficekarriere.de^
 ||homeofficeradar.de^
+||homersport.de^
 ||homestorex.com^
 ||homesupplybest.com^
 ||homesupplymarket.com^
@@ -4548,6 +4553,7 @@
 ||hubbodenpoolservice.de^
 ||hubertkotschnig.at^
 ||hubneme.eu^
+||hubwerkshop24.com^
 ||huffingtonposttoday.com^
 ||huismeubilair.com^
 ||hunde-katzen.at^
@@ -4883,6 +4889,7 @@
 ||jivligcm.shop^
 ||jjmorganonline.com^
 ||jk-treuhand.de^
+||jlxdiffusion.com^
 ||jmautopecas.com^
 ||jmbe-finances.com^
 ||jmierrmensshirts.com^
@@ -5836,6 +5843,7 @@
 ||luxushangematten.com^
 ||luxusleuchten.com^
 ||luxydiamonds.com^
+||luzuna.com^
 ||lvm-capital.com^
 ||lxxwpcvd.shop^
 ||lydevmkt.shop^
@@ -5874,7 +5882,6 @@
 ||magiluxe-store.com^
 ||magischepfoten.de^
 ||magischesparfum.de^
-||magiskzip.com^
 ||magtechnik.de^
 ||mahershop24.com^
 ||mahertech24.com^
@@ -5946,6 +5953,7 @@
 ||marien-apotheke-elstra.de^
 ||marievonmallwitzverlag.de^
 ||marinepartde.com^
+||marinepartdepots.com^
 ||marinerproworks.com^
 ||marinesafetygear.com^
 ||marioholzofenpizza.de^
@@ -6025,6 +6033,7 @@
 ||maxpotenz.de^
 ||mbh-container.de^
 ||mbike-jena.de^
+||mc-brennholz.com^
 ||mcafinances.com^
 ||mcbrennholzgifhorn.com^
 ||mccoyn.com^
@@ -6259,7 +6268,6 @@
 ||misterhaushalt.de^
 ||mitarbeiiterangebote.de^
 ||mitchellandness-de.com^
-||mitsubishiautopartsshop.com^
 ||mivrex.com^
 ||mixenruhren.de^
 ||mixerie.de^
@@ -6618,7 +6626,6 @@
 ||natuuroutlet.com^
 ||nauticalpartsstore.com^
 ||nauticaukwebsite.com^
-||nauticwerk.com^
 ||navantepharmaceuticals.com^
 ||navaru.de^
 ||navessaa.com^
@@ -7185,6 +7192,7 @@
 ||pandora-at.at^
 ||pandora-deutschland.de^
 ||pandora-outlet.de^
+||pandorade.de^
 ||pandoras-outlet.com^
 ||panelaeki.de^
 ||pankratiusgarten.de^
@@ -7508,7 +7516,6 @@
 ||prima-sport.de^
 ||primada.de^
 ||primalekarna.com^
-||primavo24.de^
 ||prime-analytics.de^
 ||prime-deutschland.com^
 ||prime-smog.com^
@@ -7526,6 +7533,7 @@
 ||printtestpageonline.com^
 ||privaninvestment.com^
 ||private-wine.com^
+||pro-binary.com^
 ||pro-containers.de^
 ||pro-hubei-online.com^
 ||pro-radler.de^
@@ -8070,7 +8078,6 @@
 ||saleemrizwan.com^
 ||salegermaniatools.com^
 ||salehasafdarglobalconsulting.com^
-||salehokasports.com^
 ||salejcb.de^
 ||salelcov.click^
 ||salemeds24.com^
@@ -8233,6 +8240,7 @@
 ||scoutandspark.shop^
 ||scpieurope.com^
 ||screenacy.co^
+||screenfreedays.com^
 ||screenwithenvy.de^
 ||sdjiy.shop^
 ||se-sthqntm-64.com^
@@ -8262,6 +8270,7 @@
 ||select-football.com^
 ||selectedmedsonline.com^
 ||sellano.de^
+||sellhqvs.best^
 ||selorentiva.com^
 ||selvorinai.net^
 ||selwynmelis.com^
@@ -8420,7 +8429,6 @@
 ||shuttleockstore.com^
 ||shuuykj.com^
 ||sicama.eu^
-||sideinstaller.com^
 ||sidiaustria.com^
 ||sieker-versand.de^
 ||sieundihn.de^
@@ -8776,7 +8784,6 @@
 ||standesamturkunde.de^
 ||standpellet.de^
 ||standprofi.com^
-||stanley1913.com^
 ||stanleycup.com.de^
 ||stanleycupthailand.com^
 ||stanleydeutschlandshop.de^
@@ -9043,7 +9050,6 @@
 ||talvurieks.org^
 ||tamarisdanmark.com^
 ||tangobonn.de^
-||tanner-shoes.com^
 ||tapetenweltde.com^
 ||tapex-tapes.de^
 ||tara-energy.de^
@@ -9190,7 +9196,6 @@
 ||thegoels.net^
 ||thehealthyrituals.shop^
 ||theheraldnewstoday.com^
-||thehickorygolfer.com^
 ||theindependentnewstoday.com^
 ||theirishtimestoday.com^
 ||thejbweld.com^
@@ -9659,7 +9664,6 @@
 ||unterwaeschede.de^
 ||unzerfinanzpro.de^
 ||up2sales.de^
-||upap-papu.post^
 ||upysztxb.shop^
 ||uqhpcgsq.shop^
 ||urban-rituals.shop^
@@ -9687,7 +9691,6 @@
 ||ustennisaccessories.com^
 ||uswestnews.com^
 ||utilitech-anhaenger.com^
-||uttpforum.st^
 ||utubechannelsforsale.com^
 ||uvives.de^
 ||uwb-beratung.com^
@@ -9959,7 +9962,6 @@
 ||waerme-pumpen24.de^
 ||waermepumpe-solar.de^
 ||waermewelt.com^
-||waffenlager.com^
 ||wagner-baumaschinen.com^
 ||wahlgartenalltag.com^
 ||wakato-online.net^
@@ -10360,7 +10362,6 @@
 ||yeti-southafrica.co.za^
 ||yeti.com.de^
 ||yguxodod.shop^
-||yinga-vital.de^
 ||yinzmkt-sales.com^
 ||yiqixiuba.com^
 ||yiyang-solar.com^

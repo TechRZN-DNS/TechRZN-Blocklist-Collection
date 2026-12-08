@@ -1,5 +1,5 @@
 ! TechRZN - TRACKING
-! Stand: 07.12.2026 14:47 UTC
+! Stand: 08.12.2026 15:14 UTC
 ! Eintraege: 134454
 
 ||000.bar^
@@ -22260,7 +22260,6 @@
 ||bs.yandex.ru^
 ||bsbho.randco.com^
 ||bsd.brandschutzdozenten.de^
-||bsg.brave.com^
 ||bsgnw.astoria-activewear.com^
 ||bshlk.boutiquebb.co^
 ||bshntrk.com^
@@ -129780,6 +129779,7 @@
 ||umami.futurearchi.io^
 ||umami.gafner.swiss^
 ||umami.galaxybot.app^
+||umami.galgamebox.top^
 ||umami.gaohangip.com^
 ||umami.gbsl.website^
 ||umami.gcc.lennons.xyz^

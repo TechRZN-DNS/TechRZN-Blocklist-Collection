@@ -1,6 +1,6 @@
 ! TechRZN - NATIVE_TRACKER
-! Stand: 05.12.2026 13:00 UTC
-! Eintraege: 3554
+! Stand: 08.12.2026 15:14 UTC
+! Eintraege: 3533
 
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -993,27 +993,6 @@
 ||conf-in-dc.heytapmobile.com^
 ||conf-sg-dc.heytapdl.com^
 ||confiant.msn.com^
-||conn-service-cn-03.allawntech.com^
-||conn-service-cn-04.allawntech.com^
-||conn-service-cn-05.allawntech.com^
-||conn-service-cn-07.allawntech.com^
-||conn-service-cn-08.allawntech.com^
-||conn-service-eu-03.allawnos.com^
-||conn-service-eu-04.allawnos.com^
-||conn-service-eu-05.allawnos.com^
-||conn-service-eu-07.allawnos.com^
-||conn-service-eu-08.allawnos.com^
-||conn-service-gl-01.allawntech.com^
-||conn-service-in-03.allawnos.com^
-||conn-service-in-04.allawnos.com^
-||conn-service-in-05.allawnos.com^
-||conn-service-in-07.allawnos.com^
-||conn-service-in-08.allawnos.com^
-||conn-service-us-03.allawnos.com^
-||conn-service-us-04.allawnos.com^
-||conn-service-us-05.allawnos.com^
-||conn-service-us-07.allawnos.com^
-||conn-service-us-08.allawnos.com^
 ||conn1.coloros.com^
 ||conn2.coloros.com^
 ||conn3.coloros.com^

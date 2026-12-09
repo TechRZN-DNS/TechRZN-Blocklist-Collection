@@ -10,32 +10,37 @@ from urllib3.util.retry import Retry
 # --- KONFIGURATION ---
 # Die Keys bestimmen den Dateinamen "blocklists/techrzn_<KEY>.txt"
 # und sind 1:1 auf deine index.htm abgestimmt!
+# Reihenfolge bestimmt bei DEDUPLICATE_ACROSS_CATEGORIES = True die Prioritaet:
+# 1. Kritische Sicherheit & Bedrohungen
+# 2. Betrug, Täuschung & Missbrauch
+# 3. Werbung, Tracking & Telemetrie
+# 4. Inhalts-, Netzwerk- & TLD-Filter
 CATEGORIES = {
-    "ads": "sources/ads.raw",
-    "tracking": "sources/tracking.raw",
     "malware": "sources/malware.raw",
     "phishing": "sources/phishing.raw",
     "ransomware": "sources/ransomware.raw",
     "threat_intel": "sources/threat_intel.raw",
-    "fraud": "sources/fakeshops.raw",               # erzeugt blocklists/techrzn_fraud.txt
-    "gambling": "sources/gambling.raw",
-    "crypto": "sources/techrzn-crypto.raw",
-    "dating": "sources/dating.raw",                  # erzeugt blocklists/techrzn_dating.txt
-    "spam": "sources/spam.raw",
-    "spam_tlds": "sources/spam-tlds-adblock.raw",
-    "fake_science": "sources/fake_science.raw",
-    "bypass": "sources/bypass.raw",
-    "native_tracking": "sources/native_tracker.raw", # erzeugt blocklists/techrzn_native_tracking.txt
-    "popups": "sources/popups.raw",
-    "squatting": "sources/domain_squatting.raw",     # erzeugt blocklists/techrzn_squatting.txt
-    "jugendschutz": "sources/jugendschutz.raw",
-    "nrd": "sources/newly_registered_domains.raw",
-    "nsfw": "sources/nsfw.raw",
     "dnsbunker": "sources/dnsbunker.raw",
-    "piracy": ["sources/piracy.raw", "sources/anti.piracy.raw"],
+    "nrd": "sources/newly_registered_domains.raw",
     "dyn_dns": "sources/dyndns.raw",
-    "social": "sources/social.raw",
+    "fraud": "sources/fakeshops.raw",               # erzeugt blocklists/techrzn_fraud.txt
+    "squatting": "sources/domain_squatting.raw",     # erzeugt blocklists/techrzn_squatting.txt
+    "crypto": "sources/techrzn-crypto.raw",
+    "fake_science": "sources/fake_science.raw",
+    "spam": "sources/spam.raw",
+    "tracking": "sources/tracking.raw",
+    "native_tracking": "sources/native_tracker.raw", # erzeugt blocklists/techrzn_native_tracking.txt
     "affiliate": "sources/affiliate.raw",
+    "ads": "sources/ads.raw",
+    "popups": "sources/popups.raw",
+    "bypass": "sources/bypass.raw",
+    "piracy": ["sources/piracy.raw", "sources/anti.piracy.raw"],
+    "gambling": "sources/gambling.raw",
+    "nsfw": "sources/nsfw.raw",
+    "jugendschutz": "sources/jugendschutz.raw",
+    "dating": "sources/dating.raw",                  # erzeugt blocklists/techrzn_dating.txt
+    "social": "sources/social.raw",
+    "spam_tlds": "sources/spam-tlds-adblock.raw",
 }
 
 # IP-Listen werden ebenfalls unter blocklists/ als reine IP-/CIDR-Listen gespeichert

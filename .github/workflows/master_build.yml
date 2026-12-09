@@ -1,4 +1,4 @@
-name: "🚀 TechRZN Master Build"
+name: TechRZN Master Build
 
 on: push: branches: - main paths: - "sources/" - "manual_sources/" - "scripts/**" - "build.py" - "requirements.txt" - "scripts/requirements.txt" - ".github/workflows/master_build.yml" schedule: - cron: "30 3 * * *" workflow_dispatch:
 
@@ -7,18 +7,18 @@ concurrency: group: master-build-${{ github.ref }} cancel-in-progress: false
 jobs: build: runs-on: ubuntu-latest permissions: contents: write
 
 steps:
-  - name: 🛰️ Repository auschecken
+  - name: Checkout repository
     uses: actions/checkout@v4
     with:
       ref: main
       fetch-depth: 0
 
-  - name: 🐍 Python einrichten
+  - name: Set up Python
     uses: actions/setup-python@v5
     with:
       python-version: "3.12"
 
-  - name: 📦 Abhängigkeiten installieren
+  - name: Install dependencies
     run: |
       python -m pip install --upgrade pip
       if [ -f scripts/requirements.txt ]; then
@@ -29,67 +29,27 @@ steps:
         pip install requests urllib3
       fi
 
-  - name: 🛠️ TechRZN Blocklisten bauen
+  - name: Build TechRZN blocklists
     run: |
       if [ -f scripts/build.py ]; then
         python scripts/build.py
       elif [ -f build.py ]; then
         python build.py
       else
-        echo "❌ Weder scripts/build.py noch build.py gefunden!"
+        echo "build.py not found"
         exit 1
       fi
 
-  - name: 📊 stats.json für schnelles Frontend generieren
-    run: |
-      python - <<'EOF'
-      import glob
-      import json
-      import os
-      import re
+  - name: Generate stats.json
+    run: python -c "import glob, json, os; stats = {os.path.basename(p): {'entries': sum(1 for l in open(p, encoding='utf-8', errors='replace') if l.strip() and not l.lstrip().startswith(('#', '!'))), 'updated': 'Täglich'} for p in sorted(glob.glob('blocklists/*.txt'))}; open('stats.json', 'w', encoding='utf-8').write(json.dumps(stats, ensure_ascii=False, separators=(',', ':')))"
 
-      stats = {}
-      for path in sorted(glob.glob("blocklists/*.txt")):
-          filename = os.path.basename(path)
-          entries = 0
-          updated = "Täglich"
-
-          with open(path, "r", encoding="utf-8", errors="replace") as handle:
-              for idx, raw_line in enumerate(handle):
-                  line = raw_line.strip()
-                  if not line:
-                      continue
-                  if line.startswith(("#", "!")):
-                      if idx < 35 and updated == "Täglich":
-                          match = re.search(
-                              r"(?:Last modified|Updated|Date|Stand|Generated|Build)[:\s]+([0-9T:\-\.\sZ+]+)",
-                              line,
-                              re.IGNORECASE,
-                          )
-                          if match:
-                              updated = match.group(1).strip()
-                      continue
-                  entries += 1
-
-          stats[filename] = {
-              "entries": entries,
-              "updated": updated,
-          }
-
-      with open("stats.json", "w", encoding="utf-8") as out_file:
-          json.dump(stats, out_file, ensure_ascii=False, separators=(",", ":"))
-
-      print(f"✅ stats.json mit {len(stats)} Einträgen erstellt.")
-      EOF
-
-  - name: 💾 Änderungen speichern (Commit & Push)
+  - name: Commit and push changes
     id: commit
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     run: |
       git add -A blocklists/ stats.json 2>/dev/null || true
       if git diff --cached --quiet; then
-        echo "Keine Änderungen zum Committen vorhanden."
         echo "released=false" >> "$GITHUB_OUTPUT"
         exit 0
       fi
@@ -115,21 +75,20 @@ steps:
         if git push origin main; then
           break
         fi
-        echo "Push kollidierte, starte Rebase-Versuch $attempt..."
         git pull --rebase --autostash origin main
       done
 
       echo "released=true" >> "$GITHUB_OUTPUT"
       echo "commit_msg=$COMMIT_MSG" >> "$GITHUB_OUTPUT"
 
-  - name: 🏷️ GitHub Release bei Änderungen erstellen
+  - name: Create or update GitHub Release
     if: steps.commit.outputs.released == 'true'
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       COMMIT_MSG: ${{ steps.commit.outputs.commit_msg }}
     run: |
       TAG="v$(date -u +%Y.%m.%d)"
-      TITLE="TechRZN Blocklists – $(date -u +%Y-%m-%d)"
+      TITLE="TechRZN Blocklists - $(date -u +%Y-%m-%d)"
 
       if gh release view "$TAG" >/dev/null 2>&1; then
         gh release edit "$TAG" --title "$TITLE" --notes "$COMMIT_MSG"

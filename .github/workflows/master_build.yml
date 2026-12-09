@@ -42,8 +42,11 @@ steps:
 
   - name: 📊 stats.json für schnelles Frontend generieren
     run: |
-      python -c '
-      import glob, json, os, re
+      python - <<'EOF'
+      import glob
+      import json
+      import os
+      import re
 
       stats = {}
       for path in sorted(glob.glob("blocklists/*.txt")):
@@ -77,7 +80,7 @@ steps:
           json.dump(stats, out_file, ensure_ascii=False, separators=(",", ":"))
 
       print(f"✅ stats.json mit {len(stats)} Einträgen erstellt.")
-      '
+      EOF
 
   - name: 💾 Änderungen speichern (Commit & Push)
     id: commit

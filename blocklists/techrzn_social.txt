@@ -1,6 +1,6 @@
 ! TechRZN - SOCIAL
-! Stand: 09.12.2026 18:13 UTC
-! Eintraege: 8015
+! Stand: 09.12.2026 19:07 UTC
+! Eintraege: 8128
 
 ||0.0n.ee^
 ||00wd00.com^
@@ -9,6 +9,7 @@
 ||0x15lab.net^
 ||0x3c.pl^
 ||0xdd.org.ru^
+||101010.pl^
 ||10base2.dev^
 ||1132don.com^
 ||1234.as^
@@ -22,6 +23,7 @@
 ||22x22.ru^
 ||23.illuminati.org^
 ||23.social^
+||2ch.org^
 ||2nd.uchiskey.com^
 ||316room.com^
 ||333thats33s.cc^
@@ -37,6 +39,7 @@
 ||45sukey.com^
 ||4bear.com^
 ||4cdn.org^
+||4chan.org^
 ||4channel.org^
 ||4d2.social^
 ||4erd.ac^
@@ -83,6 +86,7 @@
 ||accessfacebookfromschool.com^
 ||accountkit.com^
 ||acebooik.com^
+||acebook.com^
 ||acg.mn^
 ||achat-followers-instagram.com^
 ||acheter-followers-instagram.com^
@@ -93,6 +97,7 @@
 ||addlive.io^
 ||adforward.org^
 ||adrianrguez.net^
+||ads-twitter.com^
 ||adtech.life^
 ||adultspace.social^
 ||adultswim.fan^
@@ -268,6 +273,7 @@
 ||async.social^
 ||atdmt2.com^
 ||atera.ddns.net^
+||atlasdmt.com^
 ||atlasonepoint.com^
 ||atlbbs.com^
 ||atscaleconference.com^
@@ -423,11 +429,13 @@
 ||bitbang.social^
 ||bitlyfool.us^
 ||bits.social^
+||bizographics.com^
 ||bla.calut.fr^
 ||black.len-q-phantom.stream^
 ||blackqueer.life^
 ||blackshuck.net^
 ||blacktwitter.io^
+||blahaj.love^
 ||blahaj.social^
 ||blahaj.zone^
 ||blasmusik.social^
@@ -773,6 +781,7 @@
 ||claristdon.link^
 ||class.lunanova.dev^
 ||classe.iro.umontreal.ca^
+||click-url.com^
 ||climatejustice.global^
 ||climatejustice.social^
 ||clip.place^
@@ -889,6 +898,7 @@
 ||crypto-only.org^
 ||csictv.csic.es^
 ||csidnet.world^
+||cubhub.social^
 ||cubnuuy.net^
 ||cuddly.pics^
 ||cuddly.space^
@@ -922,6 +932,7 @@
 ||d3f4ult.space^
 ||d3stodon.com^
 ||daan.social^
+||dacebook.com^
 ||daedal.io^
 ||daepi.so^
 ||dair-community.social^
@@ -1024,6 +1035,7 @@
 ||discord.dev^
 ||discord.gg^
 ||discord.gift^
+||discord.gifts^
 ||discord.media^
 ||discord.new^
 ||discord.store^
@@ -1078,6 +1090,7 @@
 ||don.paltee.net^
 ||don.wsoft.ws^
 ||donotban.com^
+||donotsta.re^
 ||donphan.social^
 ||dook.business^
 ||dordrecht.social^
@@ -1179,6 +1192,7 @@
 ||egl-community.com^
 ||egomemei.com^
 ||eicker.news^
+||eientei.org^
 ||eigadon.net^
 ||eimsbuettel.social^
 ||einbeck.social^
@@ -1189,6 +1203,7 @@
 ||eldritch.cafe^
 ||elefant.social^
 ||elefanti.co^
+||elekk.xyz^
 ||elephantelephantelephant.com^
 ||eletusk.club^
 ||elevenjpnxi.hostdon.ne.jp^
@@ -1270,6 +1285,7 @@
 ||f.starshard.space^
 ||f8.com^
 ||faacebok.com^
+||faacebook.com^
 ||faasbook.com^
 ||fablab.social^
 ||fabler.su^
@@ -1278,30 +1294,51 @@
 ||facbebook.com^
 ||facbeok.com^
 ||facboo.com^
+||facbook.com^
 ||facbool.com^
 ||facboox.com^
+||faccebook.com^
 ||faccebookk.com^
+||facdbook.com^
+||facdebook.com^
+||face-book.com^
 ||faceabook.com^
 ||facebboc.com^
+||facebbook.com^
 ||facebboook.com^
 ||facebcook.com^
 ||facebdok.com^
+||facebgook.com^
+||facebhook.com^
 ||facebkkk.com^
+||facebo-ok.com^
+||faceboak.com^
 ||facebock.com^
 ||facebocke.com^
 ||facebof.com^
+||faceboik.com^
+||facebok.com^
 ||facebokbook.com^
 ||facebokc.com^
+||facebokk.com^
+||facebokok.com^
 ||faceboks.com^
 ||facebol.com^
+||facebolk.com^
 ||facebomok.com^
+||faceboo.com^
 ||facebooa.com^
+||faceboob.com^
 ||faceboobok.com^
+||facebooc.com^
 ||faceboock.com^
 ||facebood.com^
 ||facebooe.com^
 ||faceboof.com^
+||facebooi.com^
+||facebooik.com^
 ||facebooik.org^
+||facebooj.com^
 ||facebook-corp.com^
 ||facebook-ebook.com^
 ||facebook-forum.com^
@@ -1338,6 +1375,7 @@
 ||facebook30.net^
 ||facebook30.org^
 ||facebook4business.com^
+||facebookads.com^
 ||facebookadvertisingsecrets.com^
 ||facebookappcenter.info^
 ||facebookappcenter.net^
@@ -1347,10 +1385,12 @@
 ||facebookblueprint.net^
 ||facebookbrand.com^
 ||facebookbrand.net^
+||facebookcanadianelectionintegrityinitiative.com^
 ||facebookcareer.com^
 ||facebookcheats.com^
 ||facebookck.com^
 ||facebookclub.com^
+||facebookcom.com^
 ||facebookconnect.com^
 ||facebookconsultant.org^
 ||facebookcovers.org^
@@ -1372,6 +1412,7 @@
 ||facebookhome.com^
 ||facebookhome.info^
 ||facebookhub.com^
+||facebooki.com^
 ||facebookinc.com^
 ||facebookland.com^
 ||facebooklikeexchange.com^
@@ -1382,10 +1423,12 @@
 ||facebooklogin.info^
 ||facebookloginhelp.net^
 ||facebooklogs.com^
+||facebookmail.com^
 ||facebookmail.tv^
 ||facebookmanager.info^
 ||facebookmarketing.info^
 ||facebookmarketingpartner.com^
+||facebookmarketingpartners.com^
 ||facebookmobile.com^
 ||facebookmsn.com^
 ||facebooknews.com^
@@ -1407,6 +1450,7 @@
 ||facebookporn.org^
 ||facebookporno.net^
 ||facebookportal.com^
+||facebooks.com^
 ||facebooksafety.com^
 ||facebooksecurity.net^
 ||facebookshop.com^
@@ -1424,39 +1468,62 @@
 ||facebooktv.net^
 ||facebooktv.org^
 ||facebookvacation.com^
+||facebookw.com^
 ||facebookwork.com^
 ||facebookworld.com^
+||facebool.com^
 ||facebool.info^
 ||facebooll.com^
+||faceboom.com^
 ||faceboon.com^
 ||faceboonk.com^
 ||faceboooik.com^
+||faceboook.com^
 ||faceboop.com^
 ||faceboot.com^
 ||faceboox.com^
+||facebopk.com^
+||facebpook.com^
 ||facebuk.com^
+||facebuok.com^
+||facebvook.com^
 ||facebyook.com^
 ||facebzook.com^
 ||facecbgook.com^
 ||facecbook.com^
 ||facecbook.org^
+||facecook.com^
 ||facecook.org^
+||facedbook.com^
 ||faceebok.com^
+||faceebook.com^
 ||faceebot.com^
 ||facegbok.com^
+||facegbook.com^
 ||faceobk.com^
+||faceobok.com^
 ||faceobook.com^
+||faceook.com^
 ||facerbooik.com^
+||facerbook.com^
 ||facesbooc.com^
 ||facesounds.com^
 ||facetook.com^
+||facevbook.com^
 ||facewbook.co^
 ||facewook.com^
 ||facfacebook.com^
+||facfebook.com^
 ||faciometrics.com^
 ||fackebook.com^
 ||facnbook.com^
+||facrbook.com^
+||facvebook.com^
+||facwebook.com^
+||facxebook.com^
+||fadebook.com^
 ||faebok.com^
+||faebook.com^
 ||faebookc.com^
 ||faeboook.com^
 ||faecebok.com^
@@ -1491,11 +1558,13 @@
 ||fantastic.earth^
 ||farts.social^
 ||fasebokk.com^
+||fasebook.com^
 ||faseboox.com^
 ||fasheng.ing^
 ||fashionsocial.host^
 ||fastcompany.social^
 ||fasttext.cc^
+||favebook.com^
 ||faycbok.com^
 ||fb.careers^
 ||fb.com^
@@ -1522,11 +1591,14 @@
 ||fbrell.com^
 ||fbsbx.com^
 ||fbsbx.net^
+||fbthirdpartypixel.com^
 ||fbthirdpartypixel.org^
 ||fburl.com^
 ||fbwat.ch^
 ||fbworkmail.com^
 ||fcacebook.com^
+||fcaebook.com^
+||fcebook.com^
 ||fcebookk.com^
 ||fcfacebook.com^
 ||fdacebook.info^
@@ -1632,6 +1704,7 @@
 ||fedimonster.de^
 ||fedimovie.com^
 ||fedinet.waltuh.cyou^
+||fedinsfw.app^
 ||fediscience.org^
 ||fedisnap.com^
 ||fedisocial.de^
@@ -1668,6 +1741,7 @@
 ||festiverse.de^
 ||ff.rainy.kr^
 ||ffa.fyi^
+||ffacebook.com^
 ||fff.fo.am^
 ||ffxiv-mastodon.com^
 ||fgacebook.com^
@@ -1779,6 +1853,7 @@
 ||fpacebook.com^
 ||fpl.social^
 ||fpv.social^
+||fqcebook.com^
 ||fr.osm.social^
 ||fracebook.com^
 ||fractalego.social^
@@ -1854,6 +1929,7 @@
 ||fru.bar^
 ||frulink.kr^
 ||fsacebok.com^
+||fscebook.com^
 ||fsk.im^
 ||fsmi.social^
 ||fstab.sh^
@@ -1894,6 +1970,7 @@
 ||g00n.cloud^
 ||g0v.social^
 ||gabbaskey.com^
+||gacebook.com^
 ||gade.o-k-i.net^
 ||galacticsocial.network^
 ||gamedev.lgbt^
@@ -1961,6 +2038,7 @@
 ||gioia.news^
 ||gioia.social^
 ||girlboss.ing^
+||girlcock.club^
 ||girldick.gay^
 ||girls-band.sskey.jp^
 ||glaceon.social^
@@ -2113,6 +2191,7 @@
 ||helvede.net^
 ||heretic.social^
 ||hessen.social^
+||hetzner.lol^
 ||hex.st^
 ||hexadon.net^
 ||hexagon.space^
@@ -2266,6 +2345,7 @@
 ||ig.ferencak.net^
 ||ig.me^
 ||ignifi.social^
+||igsonar.com^
 ||ihan.outo.la^
 ||ijug.social^
 ||ika.queloud.net^
@@ -2289,6 +2369,7 @@
 ||impreg.net^
 ||impromptu.games^
 ||imsim.dev^
+||imstagram.com^
 ||imtagram.com^
 ||in.coffin.rip^
 ||in.unover.se^
@@ -2349,12 +2430,21 @@
 ||instagramizlenme.com^
 ||instagramkusu.com^
 ||instagramlogin.com^
+||instagramm.com^
+||instagramn.com^
+||instagrampartners.com^
 ||instagramphoto.com^
+||instagramq.com^
 ||instagramsepeti.com^
 ||instagramtakipcisatinal.net^
 ||instagramtakiphilesi.com^
 ||instagramtips.com^
 ||instagramtr.com^
+||instagran.com^
+||instagranm.com^
+||instagrem.com^
+||instagrm.com^
+||instagtram.com^
 ||instagy.com^
 ||instakilo.acronet.work^
 ||instamgram.com^
@@ -2366,6 +2456,8 @@
 ||instaplayer.net^
 ||instaschnack.de^
 ||instastyle.tv^
+||instgram.com^
+||intagram.com^
 ||intagrm.com^
 ||intahnet.co.uk^
 ||intelligentia.tv^
@@ -2447,6 +2539,7 @@
 ||journal.infinitenegativeutility.com^
 ||journal.librarianofalexandria.com^
 ||journodon.com^
+||joyreactor.cc^
 ||js.meowingwo.men^
 ||jsemholkacz.todon.de^
 ||jubi.life^
@@ -2529,6 +2622,7 @@
 ||kishkush.net^
 ||kitch.win^
 ||kitsun.gay^
+||kitsune.moe^
 ||kitsunet.net^
 ||kittie.gay^
 ||kitty.haus^
@@ -2859,6 +2953,7 @@
 ||lemmy.pixelpassport.studio^
 ||lemmy.pleasestopfaxing.social^
 ||lemmy.pootis.network^
+||lemmy.porn^
 ||lemmy.pt^
 ||lemmy.quadlaser.org^
 ||lemmy.radio^
@@ -2976,6 +3071,7 @@
 ||ligma.pro^
 ||like-video.com^
 ||like.video^
+||likee.video^
 ||likeevideo.com^
 ||likeimo.tech^
 ||liketech.tech^
@@ -3033,6 +3129,7 @@
 ||live.solari.com^
 ||livellosegreto.it^
 ||liveplatform.ca^
+||liverail.com^
 ||liverail.tv^
 ||livers.jp^
 ||livho.uber.space^
@@ -3192,6 +3289,7 @@
 ||mallegolhansen.com^
 ||malu.today^
 ||maly.io^
+||mamba.ru^
 ||mammut.cyou^
 ||mammut.gogreenit.net^
 ||mamoswine.pkmn.cloud^
@@ -4245,6 +4343,7 @@
 ||misskey00.moirai.dev^
 ||misskey6.subaseka.net^
 ||misskeymint.net^
+||misskeytsf.love^
 ||misskirara.net^
 ||missocial.de^
 ||mistodon.cloud^
@@ -4799,6 +4898,7 @@
 ||nwt.social^
 ||nya.coffee^
 ||nya.lemonade.moe^
+||nya.one^
 ||nyan.lol^
 ||nyan.network^
 ||nyanpuppu.moe^
@@ -4874,6 +4974,7 @@
 ||onlineinstagram.com^
 ||onlyarts.social^
 ||onlycasino.legal^
+||onlyfans.com^
 ||ooe.social^
 ||oomfie.city^
 ||oomfie.world^
@@ -5269,6 +5370,7 @@
 ||pinterest.nl^
 ||pinterest.nz^
 ||pinterest.pe^
+||pinterest.ph^
 ||pinterest.pt^
 ||pinterest.ru^
 ||pinterest.se^
@@ -5678,6 +5780,7 @@
 ||react.com^
 ||reactjs.com^
 ||reactjs.org^
+||reactor.cc^
 ||read.post-self.ink^
 ||read.yjmbo.net^
 ||real-escape.jp^
@@ -5849,6 +5952,7 @@
 ||sc-gw.com^
 ||sc-jpl.com^
 ||sc-prod.net^
+||sc-static.net^
 ||sc07.tv^
 ||scalie.business^
 ||scalie.club^
@@ -6054,6 +6158,7 @@
 ||snake.club^
 ||snake.cool^
 ||snap-dev.net^
+||snapads.com^
 ||snapchat.com^
 ||snapkit.co^
 ||snapkit.com^
@@ -6115,6 +6220,7 @@
 ||social.akk.moe^
 ||social.amichan.de^
 ||social.amsterdam.nl^
+||social.anaproy.nl^
 ||social.anartist.org^
 ||social.anjara.eu^
 ||social.annacon.be^
@@ -6518,6 +6624,7 @@
 ||social.rivne.dcomm.net.ua^
 ||social.rjp.is^
 ||social.rkowl.com^
+||social.roadfm.fr^
 ||social.rooty.fr^
 ||social.row-social.de^
 ||social.ruytaro.net^
@@ -6722,6 +6829,7 @@
 ||spicy.social^
 ||spicycrust.pizza^
 ||spikyhair.club^
+||spinster.xyz^
 ||splat00n.ink^
 ||splodge.fluff.org^
 ||spoilertv.social^
@@ -6923,6 +7031,7 @@
 ||telefant.net^
 ||televisie.planb.coop^
 ||telex.disinfo.zone^
+||tellapart.com^
 ||temeritas.site^
 ||tempest.dev^
 ||tenforward.social^
@@ -7000,6 +7109,7 @@
 ||thoralf.familie-will.at^
 ||thoughtbot.social^
 ||threads.com^
+||threads.net^
 ||threads.social^
 ||thu.closed.social^
 ||thueringen.social^
@@ -7704,6 +7814,7 @@
 ||vklive.app^
 ||vkmessenger.app^
 ||vkmessenger.com^
+||vkontakte.ru^
 ||vkuser.net^
 ||vkuseraudio.com^
 ||vkuseraudio.net^
@@ -7717,6 +7828,7 @@
 ||vocalounge.cafe^
 ||vods.juni.tube^
 ||vods.moonbunny.cafe^
+||void.lgbt^
 ||voidposter.club^
 ||vonhaller.social^
 ||voskey.icalo.net^
@@ -7792,6 +7904,7 @@
 ||whyfacebook.com^
 ||wi2-fediverse.win.kit.edu^
 ||wibes.ru^
+||widemus.de^
 ||wien.rocks^
 ||wiesbaden.social^
 ||wiggle.website^

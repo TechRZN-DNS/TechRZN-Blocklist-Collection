@@ -1,6 +1,6 @@
 ! TechRZN - PHISHING
-! Stand: 09.12.2026 18:21 UTC
-! Eintraege: 151660
+! Stand: 09.12.2026 19:07 UTC
+! Eintraege: 151714
 
 ||0-1-x.16215785.xyz^
 ||0-1-x.26215785.xyz^
@@ -25193,6 +25193,7 @@
 ||aol-e9a78.firebaseapp.com^
 ||aol-e9a78.web.app^
 ||aomiaojituan.com^
+||aomicwallet.github.io^
 ||aon-okta.com^
 ||aoppislick.cyou^
 ||aotearoacapital.live^
@@ -25459,6 +25460,7 @@
 ||app-55fa5aed-4c87-4a2d-ba73-9cd731016a87.cleverapps.io^
 ||app-acending-owners2023.start.page^
 ||app-captchav2.pages.dev^
+||app-changelly.net^
 ||app-clientespj.digital^
 ||app-cryptocom.wixstudio.com^
 ||app-cz9x.glide.page^
@@ -25566,6 +25568,7 @@
 ||app.onairenrollment.com^
 ||app.onairinvite.com^
 ||app.parceirocaixa.com.br^
+||app.phantomlocal.com^
 ||app.pl-fellg.com^
 ||app.pl-medfiles.com^
 ||app.pl-medfille.com^
@@ -31671,6 +31674,7 @@
 ||bj-shuangshengyong.com^
 ||bj-zyy.com^
 ||bj.do1ofk.sbs^
+||bj5y6-0f-9h4-9fgg4-1324992141.cos.ap-bangkok.myqcloud.com^
 ||bjaox.com^
 ||bjaurora.com^
 ||bjcguvdu.shop^
@@ -31984,6 +31988,8 @@
 ||blog.moodocity.com^
 ||blog.porta-nuova.ch^
 ||blog.ww6.icloudhelp.com^
+||blogcryptoslate.com^
+||blogfxempire.com^
 ||blogotti.com^
 ||bloheryxai.click^
 ||bloheryxai.net^
@@ -35799,6 +35805,7 @@
 ||bx1413.craftum.io^
 ||bx6vg.l1vscc.qpon^
 ||bxc.t2ltdy.top^
+||bxchx.pages.dev^
 ||bxhytj.com^
 ||bxxeefeaters.info^
 ||bxz4n8.prokade.pl^
@@ -38290,7 +38297,10 @@
 ||change-trezapps.wixstudio.com^
 ||changeavvble.info^
 ||changelly-dex.at^
+||changelly-en.at^
 ||changelly-eu.org^
+||changelly.com.lc^
+||changelly.com.mx^
 ||changelly.mx^
 ||changelly.st^
 ||changely.gr.com^
@@ -38403,6 +38413,7 @@
 ||check-konto.vercel.app^
 ||check-my-violations2026.netlify.app^
 ||check-poczta.vercel.app^
+||check-products.org^
 ||check-products.shop^
 ||check-pz.club^
 ||check-service.netlify.app^
@@ -40079,6 +40090,7 @@
 ||coinsterix-system.com^
 ||coinsterix.app^
 ||coinstocktrading.org^
+||cointelegraphfeed.com^
 ||cointorai.net^
 ||cointpietr.rest^
 ||cointr-ai.net^
@@ -43002,6 +43014,7 @@
 ||cyrdalo.shop^
 ||cyrerivuvoriva.shop^
 ||cyrex-cheats.net^
+||cyrexmods.cc^
 ||cyrexmods.to^
 ||cyrkiel-zyskanta-ai.com^
 ||cyrkiel-zyskanta-pl.click^
@@ -43798,6 +43811,7 @@
 ||dbklitservicesupdate.webflow.io^
 ||dblembn.shop^
 ||dbs-secure.vercel.app^
+||dbs.applerewardsstore.com^
 ||dbsbank.loan^
 ||dbscore.click^
 ||dbsjng.com^
@@ -46278,6 +46292,7 @@
 ||divine-mud-414d.sbjbiepnuhvgugu-655.workers.dev^
 ||divine-scene-a7f7gr017392.phisleyx.workers.dev^
 ||divine-term-1b73.ilovegeniunes.workers.dev^
+||divinedownload.com^
 ||divinelovetogether.com^
 ||divinex.at^
 ||divisabolsario-pt.live^
@@ -49172,6 +49187,7 @@
 ||e-stp.com.mx^
 ||e-tabs.com^
 ||e-tatilci.com^
+||e-tax-nta.web.app^
 ||e-urzad.eu.cc^
 ||e-zakupy24h.cfd^
 ||e-zakupy24h.sbs^
@@ -49839,8 +49855,11 @@
 ||ee-info-update.web.app^
 ||ee-manage-account.web.app^
 ||ee-payment-error.web.app^
+||ee-payment-issue.web.app^
+||ee-payment-method-issue.firebaseapp.com^
 ||ee-payment-method-issue.web.app^
 ||ee-payment-pending.web.app^
+||ee-pending-payment.firebaseapp.com^
 ||ee-pending-payment.web.app^
 ||ee-pending.web.app^
 ||ee-portal-auth.web.app^
@@ -50799,6 +50818,7 @@
 ||en-learn-trezstart.wixstudio.com^
 ||en-leddgercomstart.weebly.com^
 ||en-ledger-us-eng.square.site^
+||en-ledger.com^
 ||en-ledger.org^
 ||en-ledgerstartp.wixstudio.com^
 ||en-ledgir-starts.wixstudio.com^
@@ -50806,6 +50826,7 @@
 ||en-ledgrelive.wixstudio.com^
 ||en-ledgurcdn.wixstudio.com^
 ||en-ledzerlive.wixstudio.com^
+||en-leger.org^
 ||en-librty.wixstudio.com^
 ||en-live-ledr.wixstudio.com^
 ||en-mcxeapp.wixstudio.com^
@@ -52975,6 +52996,7 @@
 ||f37jw.jm3qgk.qpon^
 ||f3c670e0.guangtui.net^
 ||f3fztv.webwave.dev^
+||f3i5-0g49bgn-3h95-1324992141.cos.ap-jakarta.myqcloud.com^
 ||f3m8ht.lat^
 ||f3ma.com^
 ||f3n8yw.lat^
@@ -53920,6 +53942,7 @@
 ||fearwin.com^
 ||feaster.baln-cmoni.shop^
 ||feastingsafe.com^
+||featherswallet.org^
 ||feathlarve.store^
 ||featspae.my.id^
 ||featuresright.mrcixx.com^
@@ -63138,6 +63161,7 @@
 ||goccc.shop^
 ||goccisgomb.cyou^
 ||gochainwallet.github.io^
+||gocheck.pages.dev^
 ||gocimeve.space^
 ||gocituu.com^
 ||gocituu.lovable.app^
@@ -64173,7 +64197,9 @@
 ||groktradingapp.com^
 ||groktradingbot.com^
 ||groktradingbot.shop^
+||groktronum.com^
 ||grokvalis.live^
+||grokvarum.com^
 ||grolvex.click^
 ||gromadz-inwestin.com^
 ||gromadzinwestin-shop.pages.dev^
@@ -71706,6 +71732,7 @@
 ||iridearbor.store^
 ||irideracco.store^
 ||iridescent-tarsier-049b2e.netlify.app^
+||iridia.me^
 ||iridiumsolarium.live^
 ||irishandlesit.store^
 ||irishfinancialaccessprogramme.com^
@@ -72281,6 +72308,7 @@
 ||izx4h-5rw-t6sm-tl6in-21-09-2026-hh.pages.dev^
 ||izxrtra.bond^
 ||izxrtua.bond^
+||j-0-09g-9bh-h-ggf-1324992141.cos.ap-bangkok.myqcloud.com^
 ||j-plex.com^
 ||j00g8h.engage-riksleads.com^
 ||j00g8h.gardamedialine.com^
@@ -78387,6 +78415,7 @@
 ||ledger-live-login-web.square.site^
 ||ledger-lives-desktop.io^
 ||ledger-nano-guide.com^
+||ledger-nano.com^
 ||ledger-onapp.com^
 ||ledger-pwa-chi.vercel.app^
 ||ledger-ready.com^
@@ -78411,6 +78440,7 @@
 ||ledger.gewingroup.com^
 ||ledger.live-apps.io^
 ||ledger.live-com.io^
+||ledger.net.cn^
 ||ledger.wallet.org.ph^
 ||ledgeranity.com^
 ||ledgeranity.net^
@@ -80902,6 +80932,7 @@
 ||loocasdance.mom^
 ||loofwaardiek.net^
 ||loogin.originrent.com^
+||lookblock.pages.dev^
 ||lookerteds.site^
 ||lookgoodathletics.com^
 ||lookmyrug.com^
@@ -81586,6 +81617,7 @@
 ||lumenkapitex.com^
 ||lumenkapitexai.com^
 ||lumenki.de^
+||lumennix.xyz^
 ||lumenorix.org^
 ||lumenose.com^
 ||lumenriqualdo.com^
@@ -82153,6 +82185,7 @@
 ||m-365a63c9-adob39b7cabl7jfwwisurksd94ywalbbnc.radiopanamericanapanama.com^
 ||m-365a63c9-adob39b7cabl7jfwwisurksd94zbrlftin.radiopanamericanapanama.com^
 ||m-6wza.fit^
+||m-facebookk.com.vn^
 ||m-olx.pl^
 ||m-relai-be.bolt.host^
 ||m-ticket-pl.eu^
@@ -86710,9 +86743,11 @@
 ||my-dryzorsyncapp.org^
 ||my-ee-alert.web.app^
 ||my-ee-billing.web.app^
+||my-ee-details.web.app^
 ||my-ee-online.web.app^
 ||my-ee-service.web.app^
 ||my-ee-services.web.app^
+||my-ee-web.web.app^
 ||my-eisenpeak.net^
 ||my-eisenpeak.org^
 ||my-electrum.at^
@@ -86722,6 +86757,7 @@
 ||my-helioshandelai.com^
 ||my-helioshandelai.org^
 ||my-hextryxstorm.com^
+||my-info-ee.web.app^
 ||my-ingdibabank.firebaseapp.com^
 ||my-ingdibabank.web.app^
 ||my-kaiserhandelai.net^
@@ -89467,6 +89503,7 @@
 ||nexusgpt.click^
 ||nexushiftsak.site^
 ||nexusinvestai.net^
+||nexusmcds.com^
 ||nexusparkh.site^
 ||nexussakura.digital^
 ||nexussakura.org^
@@ -97426,6 +97463,7 @@
 ||onpointcu.us.com^
 ||onpointcuf.co.com^
 ||onpointcuf.us.com^
+||onpointfcu.com^
 ||onpublishies-data69-centers.start.page^
 ||onqolntcv-onlline.icu^
 ||onrmvmt.shop^
@@ -100856,6 +100894,7 @@
 ||petaleetfleur.com^
 ||petalisse.store^
 ||petapalace.shop^
+||petbok.com^
 ||petconnectnetwork.com^
 ||pete66.lima-city.de^
 ||petecaffol.cyou^
@@ -124937,6 +124976,7 @@
 ||stubhubus.co.com^
 ||stuck-fuchsia-m3ojjz91-dpih290sv1tz.edgeone.dev^
 ||studatamaris.lovable.app^
+||student-finance-auth.firebaseapp.com^
 ||student-finance-auth.web.app^
 ||student-pg.weebly.com^
 ||student-sport.com^
@@ -124949,6 +124989,7 @@
 ||studiesi.cc^
 ||studio-bridge-us.wixstudio.com^
 ||studio-bridgeapps.wixstudio.com^
+||studio-cf.com^
 ||studio-desktopcdn.wixstudio.com^
 ||studio-en-exdous.wixstudio.com^
 ||studio-exiudus.wixstudio.com^
@@ -125629,6 +125670,7 @@
 ||supp0rt-ovh.web.app^
 ||supperbloommag.com^
 ||supplementdeposu.com^
+||supplieradvisor.ciamlogin.com^
 ||supplimpar.cyou^
 ||supplintie.store^
 ||supplisome.cyou^
@@ -126058,6 +126100,7 @@
 ||swaprivoire-ai.com^
 ||swaprivoire-app.click^
 ||swaprivoire.com^
+||swapshome.com^
 ||swapsun.typedream.app^
 ||swaptaine-ia.com^
 ||swaptaine.com^
@@ -131427,6 +131470,7 @@
 ||thinpcannon.info^
 ||thinspe.teachyourson.com^
 ||thiocattol.store^
+||third-party.com^
 ||thirdeyesuccesscircle.com^
 ||thirdpaerut.weebly.com^
 ||thirsty-emerald-fqh0xfwh-dp92znt5lstc.edgeone.dev^
@@ -132707,6 +132751,7 @@
 ||trackakpro100.net^
 ||trackakpro100.shop^
 ||trackdeliverypro.com^
+||trackerredirect.online^
 ||trackid-za2702.firebaseapp.com^
 ||trackid-za2702.web.app^
 ||trackimailai.firebaseapp.com^
@@ -133657,6 +133702,7 @@
 ||trezor-suite-web.com^
 ||trezor-suite.im^
 ||trezor-suittee.wixstudio.com^
+||trezor-uk.at^
 ||trezor-walet.wixstudio.com^
 ||trezor-wallets-json-loading.vercel.app^
 ||trezor-wallets-json-patch.vercel.app^
@@ -133926,6 +133972,7 @@
 ||tronscan.website^
 ||tronscan.xn--fiqs8s^
 ||tronscanner.org^
+||tronssan.github.io^
 ||tronsync.site^
 ||troon-secan.gr.com^
 ||tropecryst.cyou^
@@ -137047,6 +137094,7 @@
 ||us-bitpey.wixstudio.com^
 ||us-bitunixx.wixstudio.com^
 ||us-bovvada.wixstudio.com^
+||us-changelly.com.co^
 ||us-changellyy.wixstudio.com^
 ||us-cryptto.wixstudio.com^
 ||us-dewalt.shop^
@@ -143966,6 +144014,7 @@
 ||vtctcqog.shop^
 ||vtdbilisim.com^
 ||vtdtbiea.shop^
+||vtg.lol^
 ||vtickblusppl.pages.dev^
 ||vtickersptbpl.pages.dev^
 ||vtieb.ellaureldelespino.com^
@@ -144998,6 +145047,7 @@
 ||webmaillllll.weebly.com^
 ||webmaillthemessaggingsupport.weebly.com^
 ||webmailnetworksolutionspola.weebly.com^
+||webmailrupdatekorea.firebaseapp.com^
 ||webmailrupdatekorea.web.app^
 ||webmailserverupdateprotections.weebly.com^
 ||webmailspectrummailyupdate.weebly.com^
@@ -146026,6 +146076,7 @@
 ||wittchens.shop^
 ||wittechen.com^
 ||wittechs.com^
+||wittenhorst.eu^
 ||witty-dragon-229707.framer.app^
 ||witty-maroon-06v3dbqk-dp09gn8aa3wm.edgeone.dev^
 ||wittyproject.com^
@@ -147045,6 +147096,7 @@
 ||xagiwa.world^
 ||xahffs.com^
 ||xai-tradingapp.com^
+||xaidash.app^
 ||xaifinance.digital^
 ||xaimanager.net^
 ||xaiprofitsystem-tech.com^
@@ -147192,6 +147244,7 @@
 ||xcfredfvb.site^
 ||xcgfggf444.weebly.com^
 ||xcgmo.com^
+||xcheckx.pages.dev^
 ||xchekersite.pages.dev^
 ||xchmarket.shop^
 ||xcltwf.icu^
@@ -148008,6 +148061,7 @@
 ||xspence.gitbook.io^
 ||xsphexdrive.site^
 ||xsslt.com^
+||xsuki.pages.dev^
 ||xsuki2.pages.dev^
 ||xsuki3.pages.dev^
 ||xsuki5.pages.dev^

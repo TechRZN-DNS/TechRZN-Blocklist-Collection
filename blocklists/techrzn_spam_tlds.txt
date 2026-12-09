@@ -1,6 +1,6 @@
 ! TechRZN - SPAM_TLDS
-! Stand: 09.12.2026 18:21 UTC
-! Eintraege: 441
+! Stand: 09.12.2026 19:07 UTC
+! Eintraege: 446
 
 ||actor^
 ||africa^
@@ -38,6 +38,7 @@
 ||cash^
 ||casino^
 ||cc^
+||cc.cd^
 ||center^
 ||ceo^
 ||cf^
@@ -77,7 +78,9 @@
 ||diy^
 ||dog^
 ||download^
+||dpdns.org^
 ||eco^
+||edu.eu^
 ||energy^
 ||engineer^
 ||enterprises^
@@ -225,6 +228,7 @@
 ||rip^
 ||rodeo^
 ||ryukyu^
+||sa.com^
 ||sale^
 ||sbs^
 ||science^
@@ -442,4 +446,5 @@
 ||yachts^
 ||yoga^
 ||you^
+||za.com^
 ||zip^

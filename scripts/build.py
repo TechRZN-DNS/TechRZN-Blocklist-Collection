@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from datetime import datetime, timezone
 import ipaddress
 import os
@@ -9,13 +11,13 @@ from urllib3.util.retry import Retry
 
 # --- KONFIGURATION ---
 # Die Keys bestimmen den Dateinamen "blocklists/techrzn_<KEY>.txt"
-# und sind 1:1 auf deine index.htm abgestimmt!
+# und sind 1:1 auf deine index.htm abgestimmt.
 # Reihenfolge bestimmt bei DEDUPLICATE_ACROSS_CATEGORIES = True die Prioritaet:
 # 1. Kritische Sicherheit & Bedrohungen
-# 2. Betrug, Täuschung & Missbrauch
+# 2. Betrug, Taeuschung & Missbrauch
 # 3. Werbung, Tracking & Telemetrie
 # 4. Inhalts-, Netzwerk- & TLD-Filter
-CATEGORIES = {
+CATEGORIES: dict[str, str | list[str]] = {
     "malware": "sources/malware.raw",
     "phishing": "sources/phishing.raw",
     "ransomware": "sources/ransomware.raw",
@@ -44,7 +46,7 @@ CATEGORIES = {
 }
 
 # IP-Listen werden ebenfalls unter blocklists/ als reine IP-/CIDR-Listen gespeichert
-IP_CATEGORIES = {
+IP_CATEGORIES: dict[str, str] = {
     "ips": "sources/ips.raw",           # erzeugt blocklists/techrzn_ips.txt
     "doh_ips": "sources/doh-ips.raw",   # erzeugt blocklists/techrzn_doh_ips.txt
 }
@@ -54,10 +56,10 @@ IP_OUTPUT_DIR = "blocklists"
 WL_DIR = "blocklists"
 LOCAL_WHITELIST = "sources/whitelist.raw"
 WHITELIST_OUTPUT_FILE = os.path.join(WL_DIR, "techrzn_whitelist.txt")
-REMOTE_WHITELIST_URLS = [
+REMOTE_WHITELIST_URLS: list[str] = [
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/whitelist-referral.txt",
 ]
-HEADERS = {"User-Agent": "Mozilla/5.0 TechRZN-Bot/1.6"}
+HEADERS = {"User-Agent": "Mozilla/5.0 TechRZN-Bot/1.7"}
 
 # False = nur melden/zaehlen, wenn Domains in mehreren Kategorien auftauchen
 # True  = jede Domain nur in der ersten passenden Kategorie behalten
@@ -84,7 +86,7 @@ BLOCKED_TLDS = {
     "onion",
 }
 
-# Haeufige Tippfehler bei bekannten Top-Level-Domains (.com, .de, .org, .net, .co, .io)
+# Haeufige Tippfehler bei bekannten Top-Level-Domains (.com, .de, .org, .net)
 TYPO_TLDS = {
     "con",
     "cmo",
@@ -100,9 +102,6 @@ TYPO_TLDS = {
     "orgg",
     "nett",
     "nte",
-    "ent",
-    "coo",
-    "oi",
 }
 
 # TLD: entweder klassisch (2-24 Buchstaben) oder Punycode (xn--...)
@@ -117,6 +116,7 @@ TLD_ONLY_RE = re.compile(r"^(?:xn--[a-z0-9-]{2,59}|[a-z]{2,24})$")
 
 
 def create_session() -> requests.Session:
+    """Erstellt eine HTTP-Session mit Retry-Logik fuer transiente Netzwerk- und Serverfehler."""
     session = requests.Session()
     session.headers.update(HEADERS)
 
@@ -134,11 +134,12 @@ def create_session() -> requests.Session:
 
 
 def normalize_url(url: str) -> str:
-    # jsDelivr (@latest, @main, @master, Tags) sowie GitHub raw URLs werden direkt verwendet
+    """Bereinigt fuehrende/nachfolgende Leerzeichen einer Quell-URL."""
     return url.strip()
 
 
 def clean_domain(line: str, allow_tld: bool = False) -> str | None:
+    """Normalisiert Hosts-, Adblock- und Domain-Zeilen und validiert Domains sowie optional TLDs."""
     line = line.strip().lower()
     if not line or line.startswith(("#", "!", "[")):
         return None
@@ -218,6 +219,7 @@ def clean_domain(line: str, allow_tld: bool = False) -> str | None:
 
 
 def clean_ip_or_cidr(line: str) -> str | None:
+    """Validiert globale IPv4-/IPv6-Adressen und CIDR-Blöcke."""
     line = line.strip()
     if not line or line.startswith(("#", "!", "[")):
         return None
@@ -242,12 +244,30 @@ def clean_ip_or_cidr(line: str) -> str | None:
         return None
 
 
+def read_source_urls(path: str) -> tuple[list[str], str | None]:
+    """Liest gueltige Quell-URLs aus einer .raw-Datei ein."""
+    if not os.path.exists(path):
+        return [], "Quelle fehlt"
+    try:
+        with open(path, "r", encoding="utf-8", errors="replace") as f:
+            urls = [
+                line.strip()
+                for line in f
+                if line.strip() and not line.strip().startswith("#")
+            ]
+        return urls, None
+    except Exception as e:
+        print(f"❌ Fehler beim Lesen von {path}: {e}")
+        return [], "Lesefehler"
+
+
 def fetch_remote_whitelist(
     session: requests.Session,
     url: str,
     failed_sources: list[tuple[str, str, str]],
 ) -> set[str]:
-    found = set()
+    """Laedt eine externe Whitelist und extrahiert bereinigte Domains."""
+    found: set[str] = set()
     fetch_url = normalize_url(url)
     try:
         with session.get(fetch_url, timeout=REQUEST_TIMEOUT, stream=True) as r:
@@ -270,7 +290,8 @@ def load_whitelist(
     remote_urls: list[str] | None = None,
     failed_sources: list[tuple[str, str, str]] | None = None,
 ) -> set[str]:
-    wl = set()
+    """Kombiniert lokale und entfernte Whitelist-Eintraege zu einem deduplizierten Set."""
+    wl: set[str] = set()
     errors = failed_sources if failed_sources is not None else []
     if os.path.exists(path):
         try:
@@ -298,7 +319,8 @@ def fetch_source(
     failed_sources: list[tuple[str, str, str]],
     allow_tld: bool = False,
 ) -> set[str]:
-    found = set()
+    """Laedt eine Domain-/Adblock-Quelle im Streaming-Modus und filtert Whitelist-Eintraege heraus."""
+    found: set[str] = set()
     fetch_url = normalize_url(url)
     try:
         with session.get(fetch_url, timeout=REQUEST_TIMEOUT, stream=True) as r:
@@ -324,7 +346,8 @@ def fetch_ip_source(
     category: str,
     failed_sources: list[tuple[str, str, str]],
 ) -> set[str]:
-    found = set()
+    """Laedt eine IP-/CIDR-Quelle im Streaming-Modus und validiert Adressbereiche."""
+    found: set[str] = set()
     fetch_url = normalize_url(url)
     try:
         with session.get(fetch_url, timeout=REQUEST_TIMEOUT, stream=True) as r:
@@ -344,11 +367,12 @@ def fetch_ip_source(
 
 
 def existing_domains_match(output_path: str, sorted_domains: list[str]) -> bool:
+    """Prueft, ob die vorhandene Zieldatei bereits exakt dieselben Adblock-Eintraege enthaelt."""
     if not os.path.exists(output_path):
         return False
 
     try:
-        current_domains = []
+        current_domains: list[str] = []
         with open(output_path, "r", encoding="utf-8", errors="replace") as f:
             for line in f:
                 s = line.strip()
@@ -362,11 +386,12 @@ def existing_domains_match(output_path: str, sorted_domains: list[str]) -> bool:
 
 
 def existing_lines_match(output_path: str, sorted_entries: list[str]) -> bool:
+    """Prueft, ob eine vorhandene IP-/Zeilenliste bereits identisch sortiert vorliegt."""
     if not os.path.exists(output_path):
         return False
 
     try:
-        current = []
+        current: list[str] = []
         with open(output_path, "r", encoding="utf-8", errors="replace") as f:
             for line in f:
                 s = line.strip()
@@ -378,6 +403,7 @@ def existing_lines_match(output_path: str, sorted_entries: list[str]) -> bool:
 
 
 def write_whitelist_file(whitelist: set[str], timestamp: str) -> None:
+    """Schreibt die bereinigte Whitelist im Adblock-Format, falls Eintraege vorhanden sind."""
     if not whitelist:
         return
 
@@ -399,6 +425,7 @@ def write_whitelist_file(whitelist: set[str], timestamp: str) -> None:
 
 
 def print_summary(stats: list[tuple[str, int, str]]) -> None:
+    """Gibt eine tabellarische Zusammenfassung aller verarbeiteten Kategorien aus."""
     if not stats:
         return
     print("\n📊 Kategorie-Zusammenfassung:")
@@ -410,6 +437,7 @@ def print_summary(stats: list[tuple[str, int, str]]) -> None:
 
 
 def print_failed_sources(failed_sources: list[tuple[str, str, str]]) -> None:
+    """Listet alle Quellen-URLs auf, bei denen beim Abruf ein Fehler auftrat."""
     if not failed_sources:
         print("\n✅ Keine fehlgeschlagenen Quellen-URLs.")
         return
@@ -420,11 +448,13 @@ def print_failed_sources(failed_sources: list[tuple[str, str, str]]) -> None:
 
 
 def main() -> None:
+    """Hauptablauf: Laedt Whitelist, verarbeitet Domain- und IP-Kategorien und schreibt Zieldateien."""
     started_at = time.monotonic()
     timestamp = datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M UTC")
     print(f"🚀 TechRZN Update gestartet: {timestamp}")
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
+    os.makedirs(IP_OUTPUT_DIR, exist_ok=True)
     os.makedirs(WL_DIR, exist_ok=True)
 
     failed_sources: list[tuple[str, str, str]] = []
@@ -446,29 +476,26 @@ def main() -> None:
         # 1. Domain-Blocklisten
         for cat_name, src_paths in CATEGORIES.items():
             paths = [src_paths] if isinstance(src_paths, str) else src_paths
-            urls = []
+            urls: list[str] = []
+            read_err: str | None = None
+
             for sp in paths:
-                if not os.path.exists(sp):
+                part_urls, err = read_source_urls(sp)
+                if err == "Quelle fehlt":
                     print(f"⚠️ Quelle nicht gefunden: {sp}")
-                    continue
-                try:
-                    with open(sp, "r", encoding="utf-8", errors="replace") as f:
-                        urls.extend(
-                            line.strip()
-                            for line in f
-                            if line.strip() and not line.strip().startswith("#")
-                        )
-                except Exception as e:
-                    print(f"❌ Fehler beim Lesen von {sp}: {e}")
+                elif err:
+                    read_err = err
+                urls.extend(part_urls)
 
             if not urls:
-                print(f"⚠️ Überspringe {cat_name} (keine gültigen URLs in {paths})")
-                summary_stats.append((cat_name, 0, "Keine URLs"))
+                status = read_err or "Keine URLs"
+                print(f"⚠️ Überspringe {cat_name} ({status.lower()} in {paths})")
+                summary_stats.append((cat_name, 0, status))
                 continue
 
             print(f"📦 Verarbeite Kategorie: {cat_name} ({len(urls)} Quellen)")
-            category_domains = set()
-            allow_tld = (cat_name == "spam_tlds")
+            category_domains: set[str] = set()
+            allow_tld = cat_name == "spam_tlds"
 
             for url in urls:
                 remaining = MAX_ENTRIES_PER_LIST - len(category_domains)
@@ -527,29 +554,20 @@ def main() -> None:
 
         # 2. IP-Firewall-Listen (blocklists/techrzn_ips.txt & blocklists/techrzn_doh_ips.txt)
         for ip_cat, src_path in IP_CATEGORIES.items():
-            if not os.path.exists(src_path):
+            urls, read_err = read_source_urls(src_path)
+            if read_err == "Quelle fehlt":
                 print(f"⚠️ Überspringe IP-Liste {ip_cat} ({src_path} fehlt)")
                 summary_stats.append((ip_cat, 0, "Quelle fehlt"))
                 continue
-
-            try:
-                with open(src_path, "r", encoding="utf-8", errors="replace") as f:
-                    urls = [
-                        line.strip()
-                        for line in f
-                        if line.strip() and not line.strip().startswith("#")
-                    ]
-            except Exception as e:
-                print(f"❌ Fehler beim Lesen von {src_path}: {e}")
-                summary_stats.append((ip_cat, 0, "Lesefehler"))
+            if read_err:
+                summary_stats.append((ip_cat, 0, read_err))
                 continue
-
             if not urls:
                 summary_stats.append((ip_cat, 0, "Keine URLs"))
                 continue
 
             print(f"🧱 Verarbeite IP-Liste: {ip_cat} ({len(urls)} Quellen)")
-            ip_entries = set()
+            ip_entries: set[str] = set()
 
             for url in urls:
                 remaining = MAX_ENTRIES_PER_LIST - len(ip_entries)
@@ -573,14 +591,18 @@ def main() -> None:
                     summary_stats.append((ip_cat, len(sorted_ips), "Unveraendert"))
                     continue
 
-                with open(output_path, "w", encoding="utf-8") as f:
-                    f.write(f"# TechRZN - {ip_cat.upper()}\n")
-                    f.write(f"# Stand: {timestamp}\n")
-                    f.write(f"# Eintraege: {len(sorted_ips)}\n\n")
-                    for ip in sorted_ips:
-                        f.write(f"{ip}\n")
-                print(f"✅ {ip_cat}: {len(sorted_ips)} IPs -> {output_path}")
-                summary_stats.append((ip_cat, len(sorted_ips), "Geschrieben"))
+                try:
+                    with open(output_path, "w", encoding="utf-8") as f:
+                        f.write(f"# TechRZN - {ip_cat.upper()}\n")
+                        f.write(f"# Stand: {timestamp}\n")
+                        f.write(f"# Eintraege: {len(sorted_ips)}\n\n")
+                        for ip in sorted_ips:
+                            f.write(f"{ip}\n")
+                    print(f"✅ {ip_cat}: {len(sorted_ips)} IPs -> {output_path}")
+                    summary_stats.append((ip_cat, len(sorted_ips), "Geschrieben"))
+                except Exception as e:
+                    print(f"❌ Fehler beim Schreiben von {output_path}: {e}")
+                    summary_stats.append((ip_cat, len(sorted_ips), "Schreibfehler"))
             else:
                 summary_stats.append((ip_cat, 0, "Keine IPs"))
     finally:

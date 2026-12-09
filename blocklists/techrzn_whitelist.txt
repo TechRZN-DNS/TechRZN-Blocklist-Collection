@@ -1,6 +1,6 @@
 ! TechRZN - WHITELIST
-! Stand: 28.11.2026 01:08 UTC
-! Eintraege: 927
+! Stand: 09.12.2026 15:31 UTC
+! Eintraege: 945
 
 ||1-aclk.net^
 ||1aurl.io^
@@ -724,6 +724,24 @@
 ||solution.weborama.fr^
 ||sp-trk.com^
 ||spgo.io^
+||sponsored-ads.amazon.ae^
+||sponsored-ads.amazon.ca^
+||sponsored-ads.amazon.co.jp^
+||sponsored-ads.amazon.co.uk^
+||sponsored-ads.amazon.co.za^
+||sponsored-ads.amazon.com^
+||sponsored-ads.amazon.com.au^
+||sponsored-ads.amazon.com.br^
+||sponsored-ads.amazon.com.mx^
+||sponsored-ads.amazon.com.tr^
+||sponsored-ads.amazon.de^
+||sponsored-ads.amazon.eg^
+||sponsored-ads.amazon.es^
+||sponsored-ads.amazon.fr^
+||sponsored-ads.amazon.in^
+||sponsored-ads.amazon.it^
+||sponsored-ads.amazon.sa^
+||sponsored-ads.amazon.sg^
 ||spxl.ink^
 ||srvto.com^
 ||ssl.hurra.com^

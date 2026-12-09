@@ -1,10 +1,6 @@
 name: "🚀 TechRZN Master Build"
 
-on: push: branches: - main paths: - "sources/" - "manual_sources/" - "scripts/**" - "build.py" - "requirements.txt" - ".github/workflows/master_build.yml"
-
-schedule: # Täglich um 03:30 UTC (04:30 CET / 05:30 CEST) - cron: "30 3 * * *"
-
-workflow_dispatch:
+on: push: branches: - main paths: - "sources/" - "manual_sources/" - "scripts/**" - "build.py" - "requirements.txt" - "scripts/requirements.txt" - ".github/workflows/master_build.yml" schedule: # Täglich um 03:30 UTC (04:30 CET / 05:30 CEST) - cron: "30 3 * * *" workflow_dispatch:
 
 concurrency: group: master-build-${{ github.ref }} cancel-in-progress: false
 
@@ -21,12 +17,13 @@ steps:
     uses: actions/setup-python@v5
     with:
       python-version: "3.12"
-      cache: "pip"
 
   - name: 📦 Abhängigkeiten installieren
     run: |
       python -m pip install --upgrade pip
-      if [ -f requirements.txt ]; then
+      if [ -f scripts/requirements.txt ]; then
+        pip install -r scripts/requirements.txt
+      elif [ -f requirements.txt ]; then
         pip install -r requirements.txt
       else
         pip install requests urllib3
@@ -45,11 +42,8 @@ steps:
 
   - name: 📊 stats.json für schnelles Frontend generieren
     run: |
-      python - <<'EOF'
-      import glob
-      import json
-      import os
-      import re
+      python -c '
+      import glob, json, os, re
 
       stats = {}
       for path in sorted(glob.glob("blocklists/*.txt")):
@@ -83,7 +77,7 @@ steps:
           json.dump(stats, out_file, ensure_ascii=False, separators=(",", ":"))
 
       print(f"✅ stats.json mit {len(stats)} Einträgen erstellt.")
-      EOF
+      '
 
   - name: 💾 Änderungen speichern (Commit & Push)
     id: commit

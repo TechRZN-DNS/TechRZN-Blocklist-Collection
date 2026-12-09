@@ -1,97 +1,117 @@
 name: TechRZN Master Build
 
-on: push: branches: - main paths: - "sources/" - "manual_sources/" - "scripts/**" - "build.py" - "requirements.txt" - "scripts/requirements.txt" - ".github/workflows/master_build.yml" schedule: - cron: "30 3 * * *" workflow_dispatch:
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "sources/**"
+      - "manual_sources/**"
+      - "scripts/**"
+      - "build.py"
+      - "requirements.txt"
+      - "scripts/requirements.txt"
+      - ".github/workflows/master_build.yml"
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
 
-concurrency: group: master-build-${{ github.ref }} cancel-in-progress: false
+concurrency:
+  group: master-build-${{ github.ref }}
+  cancel-in-progress: false
 
-jobs: build: runs-on: ubuntu-latest permissions: contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
-steps:
-  - name: Checkout repository
-    uses: actions/checkout@v4
-    with:
-      ref: main
-      fetch-depth: 0
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
-  - name: Set up Python
-    uses: actions/setup-python@v5
-    with:
-      python-version: "3.12"
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-  - name: Install dependencies
-    run: |
-      python -m pip install --upgrade pip
-      if [ -f scripts/requirements.txt ]; then
-        pip install -r scripts/requirements.txt
-      elif [ -f requirements.txt ]; then
-        pip install -r requirements.txt
-      else
-        pip install requests urllib3
-      fi
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f scripts/requirements.txt ]; then
+            pip install -r scripts/requirements.txt
+          elif [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          else
+            pip install requests urllib3
+          fi
 
-  - name: Build TechRZN blocklists
-    run: |
-      if [ -f scripts/build.py ]; then
-        python scripts/build.py
-      elif [ -f build.py ]; then
-        python build.py
-      else
-        echo "build.py not found"
-        exit 1
-      fi
+      - name: Build TechRZN blocklists
+        run: |
+          if [ -f scripts/build.py ]; then
+            python scripts/build.py
+          elif [ -f build.py ]; then
+            python build.py
+          else
+            echo "build.py not found"
+            exit 1
+          fi
 
-  - name: Generate stats.json
-    run: python -c "import glob, json, os; stats = {os.path.basename(p): {'entries': sum(1 for l in open(p, encoding='utf-8', errors='replace') if l.strip() and not l.lstrip().startswith(('#', '!'))), 'updated': 'Täglich'} for p in sorted(glob.glob('blocklists/*.txt'))}; open('stats.json', 'w', encoding='utf-8').write(json.dumps(stats, ensure_ascii=False, separators=(',', ':')))"
+      - name: Generate stats.json
+        run: python -c "import glob, json, os; stats = {os.path.basename(p): {'entries': sum(1 for l in open(p, encoding='utf-8', errors='replace') if l.strip() and not l.lstrip().startswith(('#', '!'))), 'updated': 'Täglich'} for p in sorted(glob.glob('blocklists/*.txt'))}; open('stats.json', 'w', encoding='utf-8').write(json.dumps(stats, ensure_ascii=False, separators=(',', ':')))"
 
-  - name: Commit and push changes
-    id: commit
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    run: |
-      git add -A blocklists/ stats.json 2>/dev/null || true
-      if git diff --cached --quiet; then
-        echo "released=false" >> "$GITHUB_OUTPUT"
-        exit 0
-      fi
+      - name: Commit and push changes
+        id: commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git add -A blocklists/ stats.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "released=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
 
-      CHANGED_FILES=$(git diff --cached --name-only -- "blocklists/*.txt" | wc -l | tr -d " ")
-      ADDED_DOMAINS=$(git diff --cached -U0 -- "blocklists/*.txt" | grep -E "^\+\|\|.*\^$" | wc -l | tr -d " ")
-      REMOVED_DOMAINS=$(git diff --cached -U0 -- "blocklists/*.txt" | grep -E "^-\|\|.*\^$" | wc -l | tr -d " ")
-      NET_DOMAINS=$((ADDED_DOMAINS - REMOVED_DOMAINS))
+          CHANGED_FILES=$(git diff --cached --name-only -- "blocklists/*.txt" | wc -l | tr -d " ")
+          ADDED_DOMAINS=$(git diff --cached -U0 -- "blocklists/*.txt" | grep -E "^\+\|\|.*\^$" | wc -l | tr -d " ")
+          REMOVED_DOMAINS=$(git diff --cached -U0 -- "blocklists/*.txt" | grep -E "^-\|\|.*\^$" | wc -l | tr -d " ")
+          NET_DOMAINS=$((ADDED_DOMAINS - REMOVED_DOMAINS))
 
-      if [ "$NET_DOMAINS" -ge 0 ]; then
-        NET_LABEL="+${NET_DOMAINS}"
-      else
-        NET_LABEL="${NET_DOMAINS}"
-      fi
+          if [ "$NET_DOMAINS" -ge 0 ]; then
+            NET_LABEL="+${NET_DOMAINS}"
+          else
+            NET_LABEL="${NET_DOMAINS}"
+          fi
 
-      COMMIT_MSG="build: ${CHANGED_FILES} Listen geändert (${NET_LABEL} Domains, +${ADDED_DOMAINS}/-${REMOVED_DOMAINS}) [bot]"
+          COMMIT_MSG="build: ${CHANGED_FILES} Listen geändert (${NET_LABEL} Domains, +${ADDED_DOMAINS}/-${REMOVED_DOMAINS}) [bot]"
 
-      git config user.name "github-actions[bot]"
-      git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      git commit -m "$COMMIT_MSG"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "$COMMIT_MSG"
 
-      for attempt in 1 2 3; do
-        if git push origin main; then
-          break
-        fi
-        git pull --rebase --autostash origin main
-      done
+          for attempt in 1 2 3; do
+            if git push origin main; then
+              break
+            fi
+            git pull --rebase --autostash origin main
+          done
 
-      echo "released=true" >> "$GITHUB_OUTPUT"
-      echo "commit_msg=$COMMIT_MSG" >> "$GITHUB_OUTPUT"
+          echo "released=true" >> "$GITHUB_OUTPUT"
+          echo "commit_msg=$COMMIT_MSG" >> "$GITHUB_OUTPUT"
 
-  - name: Create or update GitHub Release
-    if: steps.commit.outputs.released == 'true'
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      COMMIT_MSG: ${{ steps.commit.outputs.commit_msg }}
-    run: |
-      TAG="v$(date -u +%Y.%m.%d)"
-      TITLE="TechRZN Blocklists - $(date -u +%Y-%m-%d)"
+      - name: Create or update GitHub Release
+        if: steps.commit.outputs.released == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMMIT_MSG: ${{ steps.commit.outputs.commit_msg }}
+        run: |
+          TAG="v$(date -u +%Y.%m.%d)"
+          TITLE="TechRZN Blocklists - $(date -u +%Y-%m-%d)"
 
-      if gh release view "$TAG" >/dev/null 2>&1; then
-        gh release edit "$TAG" --title "$TITLE" --notes "$COMMIT_MSG"
-      else
-        gh release create "$TAG" --title "$TITLE" --notes "$COMMIT_MSG"
-      fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --title "$TITLE" --notes "$COMMIT_MSG"
+          else
+            gh release create "$TAG" --title "$TITLE" --notes "$COMMIT_MSG"
+          fi

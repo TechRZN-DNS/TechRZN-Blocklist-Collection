@@ -11,7 +11,7 @@ from urllib3.util.retry import Retry
 
 # --- KONFIGURATION ---
 # Die Keys bestimmen den Dateinamen "blocklists/techrzn_<KEY>.txt"
-# und sind 1:1 auf deine index.htm abgestimmt.
+# und sind 1:1 auf deine index.html abgestimmt.
 CATEGORIES: dict[str, str | list[str]] = {
     "malware": "sources/malware.raw",
     "phishing": "sources/phishing.raw",
@@ -61,7 +61,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 TechRZN-Bot/1.8"}
 DEDUPLICATE_ACROSS_CATEGORIES = False
 
 MAX_DOMAIN_LEN = 253
-MAX_ENTRIES_PER_LIST = 1_500_000
+MAX_ENTRIES_PER_LIST = 1_200_000
 REQUEST_TIMEOUT = (5, 60)
 
 # Offensichtlich lokale, reservierte oder im DNS-Blocklisting unerwuenschte TLDs

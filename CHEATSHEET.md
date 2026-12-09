@@ -25,11 +25,11 @@ Die **TechRZN Blocklist Collection** ist konsequent modular aufgebaut. Statt ein
 | Gewünschtes Schutzziel | Empfohlene TechRZN-Kombination |
 |:-----------------------|:---------------------------------|
 | **Alltags- & Basis-Schutz** (geringer Pflegeaufwand, ideal für jeden Haushalt) | `techrzn_ads.txt` + `techrzn_tracking.txt` + `techrzn_malware.txt` + `techrzn_phishing.txt` + **Whitelist** (`techrzn_whitelist.txt`) |
-| **Erweiterter Sicherheits- & Betrugsschutz** (für anspruchsvolle Heimnetze) | **Basis-Schutz** + `techrzn_threat_intel.txt` + `techrzn_domain_squatting.txt` + `techrzn_nrd.txt` + `techrzn_fakeshops.txt` + `techrzn_crypto.txt` + `techrzn_spam.txt` + `techrzn_spam_tlds.txt` + `techrzn_popups.txt` + `techrzn_dnsbunker.txt` |
-| **Smart-TV-, Smartphone- & Geräte-Schutz** (weniger Hersteller-Telemetrie) | **Basis-Schutz** + `techrzn_native_tracker.txt` |
+| **Erweiterter Sicherheits- & Betrugsschutz** (für anspruchsvolle Heimnetze) | **Basis-Schutz** + `techrzn_ransomware.txt` + `techrzn_threat_intel.txt` + `techrzn_squatting.txt` + `techrzn_nrd.txt` + `techrzn_fraud.txt` + `techrzn_crypto.txt` + `techrzn_spam.txt` + `techrzn_spam_tlds.txt` + `techrzn_popups.txt` + `techrzn_dnsbunker.txt` |
+| **Smart-TV-, Smartphone- & Geräte-Schutz** (weniger Hersteller-Telemetrie) | **Basis-Schutz** + `techrzn_native_tracking.txt` |
 | **Familien- & Kinder-Netzwerk** (strikter Schutz & Anti-Umgehung) | **Basis-Schutz** + `techrzn_jugendschutz.txt` + `techrzn_nsfw.txt` + `techrzn_gambling.txt` + `techrzn_dating.txt` + `techrzn_bypass.txt` |
-| **Maximale Absicherung & Bedrohungsabwehr** (Admin im Netzwerk vorhanden) | Alle 20 DNS-Module aus `blocklists/techrzn_*.txt` (ohne `techrzn_ips.txt`) + **Whitelist** (`techrzn_whitelist.txt`) |
-| **Ergänzung zu einer bestehenden Multi-Liste** (z. B. neben *HaGeZi Pro*) | `techrzn_fakeshops.txt` + `techrzn_native_tracker.txt` + `techrzn_jugendschutz.txt` (optional) + **Whitelist** (`techrzn_whitelist.txt`) |
+| **Maximale Absicherung & Bedrohungsabwehr** (Admin im Netzwerk vorhanden) | Alle 26 DNS-Blocklisten aus `blocklists/techrzn_*.txt` + **Whitelist** (`techrzn_whitelist.txt`) |
+| **Ergänzung zu einer bestehenden Multi-Liste** (z. B. neben *HaGeZi Pro*) | `techrzn_fraud.txt` + `techrzn_native_tracking.txt` + `techrzn_jugendschutz.txt` (optional) + **Whitelist** (`techrzn_whitelist.txt`) |
 | **Schutz auf Firewall-Ebene** (OPNsense, pfSense, Router-/NAS-Firewall) | `techrzn_ips.txt` *(ausschließlich in der Firewall einbinden, nicht als DNS-Sperrliste)* |
 
 > **Wichtig zur Whitelist:** Trage `techrzn_whitelist.txt` in AdGuard Home immer unter **Filter ➔ DNS-Allowlists** und in Pi-hole unter **Group Management ➔ Lists (Typ: Allow)** ein – niemals als Sperrliste.
@@ -42,8 +42,8 @@ Die **TechRZN Blocklist Collection** ist konsequent modular aufgebaut. Statt ein
 
 ## 🧩 Kombinations- & Kompatibilitätsregeln <a name="kombinationsregeln"></a>
 
-- **Keine versteckten Verschachtelungen:** Jedes der 20 TechRZN-Module deckt ein klar abgegrenztes Themengebiet ab. Du musst keine Überschneidungs-Tabellen prüfen, sondern aktivierst einfach die gewünschten Module nebeneinander.
-- **Automatische Deduplizierung & Limits:** Sowohl unsere tägliche Build-Pipeline (inkl. max. 80 Zeichen Domainlänge und Hard-Limit von 1.200.000 Einträgen pro Liste) als auch DNS-Server wie AdGuard Home und Pi-hole bereinigen doppelte Einträge beim Einlesen automatisch.
+- **Modulare Struktur:** Jedes der 26 DNS-Blocklisten-Module (plus Whitelist = 27 Hauptlisten) deckt ein klar abgegrenztes Themengebiet ab. Du musst keine komplexen Überschneidungs-Tabellen pflegen, sondern aktivierst einfach die gewünschten Module nebeneinander.
+- **Automatische Deduplizierung & Limits:** Sowohl unsere tägliche Build-Pipeline (max. 253 Zeichen Domainlänge, IDNA-Normalisierung, Filterung ungültiger/lokaler TLDs sowie Hard-Limit von **1.200.000 Einträgen** pro Liste) als auch DNS-Server wie AdGuard Home und Pi-hole bereinigen doppelte Einträge beim Einlesen automatisch.
 - **Kombination mit Drittlisten:** Alle TechRZN-Module lassen sich problemlos parallel zu externen Sammlungen (wie *HaGeZi* oder *AdGuard DNS Filter*) betreiben. Vermeide lediglich, dieselbe Datei mehrfach unter verschiedenen URLs einzutragen.
 - **Unterstützte Systeme:** Direkt nutzbar in **AdGuard Home**, **Pi-hole v6+**, **TechnitiumDNS** sowie **FRITZ!OS (ab 8.40)**.
 
@@ -57,10 +57,10 @@ Die **TechRZN Blocklist Collection** ist konsequent modular aufgebaut. Statt ein
 |:------|:--------------------|:-----------------|:-----------------------------|:----------|
 | **TechRZN Ads** | Klassische Werbenetzwerke, Banner-Server und Ad-Delivery-Domains | Sehr gering | Unverzichtbarer Grundbaustein für jedes DNS-Setup. | `blocklists/techrzn_ads.txt` |
 | **TechRZN Tracking** | Analyse-Skripte, CNAME-Tracker und Betriebssystem-Telemetrie (Windows, Android, iOS) | Gering | Reduziert Datensammlung im Hintergrund; im Zusammenspiel mit `techrzn_whitelist.txt` sehr stabil. | `blocklists/techrzn_tracking.txt` |
-| **TechRZN Native** | Herstellerspezifische Telemetrie- und Tracking-Schnittstellen von Smart-TVs, Streaming-Boxen und Mobilgeräten | Gering bis moderat | Ideal für Haushalte mit Smart-TVs (Samsung, LG, Philips etc.) und IoT-Geräten. | `blocklists/techrzn_native_tracker.txt` |
+| **TechRZN Native Tracking** | Herstellerspezifische Telemetrie- und Tracking-Schnittstellen von Smart-TVs, Streaming-Boxen und Mobilgeräten | Gering bis moderat | Ideal für Haushalte mit Smart-TVs (Samsung, LG, Philips etc.) und IoT-Geräten. | `blocklists/techrzn_native_tracking.txt` |
 | **TechRZN Popups** | Aggressive Overlay-Werbung, Pop-up-Skripte und Weiterleitungs-Layer | Gering | Sorgt für deutlich ruhigeres Surfen auf werbelastigen Portalen. | `blocklists/techrzn_popups.txt` |
 | **TechRZN Spam** | Aggressive Marketing-Infrastrukturen und bekannte Spam-Versand-Domains | Sehr gering | Sinnvolle Ergänzung zum Basis-Schutz. | `blocklists/techrzn_spam.txt` |
-| **TechRZN Spam TLDs** | Bekannte Spam- und Missbrauchs-Top-Level-Domains aus der Adblock-Rohquelle (`sources/spam-tlds-adblock.raw`) | Moderat | Gut geeignet für striktere Filterprofile; bei Bedarf gezielt testen. | `blocklists/techrzn_spam_tlds.txt` |
+| **TechRZN Spam TLDs** | Bekannte Spam- und Missbrauchs-Top-Level-Domains (`sources/spam-tlds-adblock.raw`) | Moderat | Gut geeignet für striktere Filterprofile; bei Bedarf gezielt testen. | `blocklists/techrzn_spam_tlds.txt` |
 
 **[Nach oben](#toc)**
 
@@ -72,9 +72,11 @@ Die **TechRZN Blocklist Collection** ist konsequent modular aufgebaut. Statt ein
 |:------|:--------------------|:-----------------|:-----------------------------|:----------|
 | **TechRZN Malware** | Schadsoftware-Verteiler, Infektions-URLs und Command-&-Control-Server (C2) | Sehr gering | Pflichtmodul für jedes Heim- und Firmennetzwerk. | `blocklists/techrzn_malware.txt` |
 | **TechRZN Phishing** | Gefälschte Login-Seiten, Bank- & Paketdienst-Scams und Credential-Harvesting | Sehr gering | Pflichtmodul zum Schutz vor Identitäts- und Passwortdiebstahl. | `blocklists/techrzn_phishing.txt` |
+| **TechRZN Ransomware** | Erpressungstrojaner-Infrastruktur, Ransomware-Gateways und zugehörige C2-Domains | Sehr gering | Wichtige Sicherheits-Ergänzung neben Malware und Phishing. | `blocklists/techrzn_ransomware.txt` |
 | **TechRZN Threat Intel** | Aktive Botnetz-Infrastrukturen, Exploit-Kits und gemeldete Angriffs-Domains | Gering | Empfohlen für maximale Sicherheitsabdeckung auf Basis aktueller Threat-Feeds. | `blocklists/techrzn_threat_intel.txt` |
-| **TechRZN DNSBunker** | Ergänzende Sicherheits- und Blocklist-Einträge aus `sources/dnsbunker.raw` | Gering | Nützliche Zusatzschicht für erweiterte Sicherheitsprofile. | `blocklists/techrzn_dnsbunker.txt` |
+| **TechRZN DNSBunker** | Ergänzende Sicherheits- und Blocklist-Einträge (`sources/dnsbunker.raw`) | Gering | Nützliche Zusatzschicht für erweiterte Sicherheitsprofile. | `blocklists/techrzn_dnsbunker.txt` |
 | **TechRZN NRD** | Frisch registrierte Domains (*Newly Registered Domains*), die häufig für kurzlebige Phishing-Kampagnen genutzt werden | Moderat | Sehr wirksam gegen brandneue Betrugswellen; bei neu gestarteten Projekten gelegentlich Freigabe per Allowlist nötig. | `blocklists/techrzn_nrd.txt` |
+| **TechRZN DynDNS** | Dynamische DNS-Anbieter, die häufig für wechselnde C2- oder Remote-Endpunkte genutzt werden | Gering bis moderat | Sinnvoll für Sicherheits- und Kontrollprofile; bei eigenen DynDNS-Hosts ggf. auf die Allowlist setzen. | `blocklists/techrzn_dyn_dns.txt` |
 
 **[Nach oben](#toc)**
 
@@ -84,8 +86,8 @@ Die **TechRZN Blocklist Collection** ist konsequent modular aufgebaut. Statt ein
 
 | Modul | Was wird blockiert? | Fehlalarm-Risiko | Einsatzempfehlung & Hinweise | Dateiname |
 |:------|:--------------------|:-----------------|:-----------------------------|:----------|
-| **TechRZN Fakeshops** | Bekannte betrügerische Online-Shops und Fake-Handelsplattformen | Sehr gering | Schützt zuverlässig vor Vorkasse-Betrug beim Online-Shopping. | `blocklists/techrzn_fakeshops.txt` |
-| **TechRZN Squatting** | Tippfehler-Domains (*Typosquatting*) und täuschend echt nachgeahmte Markennamen | Gering | Verhindert, dass ein versehentlicher Vertipper in der Adresszeile auf einer Falle landet. | `blocklists/techrzn_domain_squatting.txt` |
+| **TechRZN Fraud** | Bekannte betrügerische Online-Shops und Fake-Handelsplattformen (`sources/fakeshops.raw`) | Sehr gering | Schützt zuverlässig vor Vorkasse-Betrug beim Online-Shopping. | `blocklists/techrzn_fraud.txt` |
+| **TechRZN Squatting** | Tippfehler-Domains (*Typosquatting*) und täuschend echt nachgeahmte Markennamen (`sources/domain_squatting.raw`) | Gering | Verhindert, dass ein versehentlicher Vertipper in der Adresszeile auf einer Falle landet. | `blocklists/techrzn_squatting.txt` |
 | **TechRZN Crypto** | Ungewollte Browser-Cryptominer (*Cryptojacking*) und Krypto-Betrugsseiten | Sehr gering | Schützt Endgeräte vor heimlicher CPU-Auslastung und Wallet-Scams. | `blocklists/techrzn_crypto.txt` |
 | **TechRZN Fake Science** | Bekannte Desinformations- und Pseudowissenschafts-Portale | Gering | Optionaler Qualitäts- und Faktenschutz für Familien- und Bildungsnetze. | `blocklists/techrzn_fake_science.txt` |
 
@@ -97,11 +99,12 @@ Die **TechRZN Blocklist Collection** ist konsequent modular aufgebaut. Statt ein
 
 | Modul | Was wird blockiert? | Fehlalarm-Risiko | Einsatzempfehlung & Hinweise | Dateiname |
 |:------|:--------------------|:-----------------|:-----------------------------|:----------|
-| **TechRZN Kids Safety** | Jugendgefährdende Inhalte, Gewalt- und Drogenportale | Gewollt strikt | Bewusst als separates Opt-in-Modul gepflegt, damit Erwachsenen-Haushalte kein Overblocking erleben. | `blocklists/techrzn_jugendschutz.txt` |
+| **TechRZN Jugendschutz** | Jugendgefährdende Inhalte, Gewalt- und Drogenportale | Gewollt strikt | Bewusst als separates Opt-in-Modul gepflegt, damit Erwachsenen-Haushalte kein Overblocking erleben. | `blocklists/techrzn_jugendschutz.txt` |
 | **TechRZN NSFW** | Explizite Erwachsenen-Inhalte (`sources/nsfw.raw`) | Gering (in der Kategorie) | Als separates Modul gepflegt, damit es gezielt in Familien- oder Arbeitsnetzen aktiviert werden kann. | `blocklists/techrzn_nsfw.txt` |
 | **TechRZN Bypass** | Öffentliche DoH-/VPN-Endpunkte, Web-Proxies und Tunnel-Dienste zur Filterumgehung | Moderat bis hoch | Für Kinder- oder Schulnetze. **Tipp:** Zusätzlich ausgehende Verbindungen auf Port `53` und `853` in der Firewall sperren, damit Clients den lokalen DNS-Server nicht umgehen können. | `blocklists/techrzn_bypass.txt` |
 | **TechRZN Gambling** | Online-Casinos, Sportwetten-Anbieter und Glücksspiel-Plattformen | Gering (in der Kategorie) | Ideal für Spielerschutz, Familien- und Arbeitsplatz-Netzwerke. | `blocklists/techrzn_gambling.txt` |
 | **TechRZN Dating** | Dating-Plattformen und Kontaktportale | Gering (in der Kategorie) | Für Kinder-, Jugend- oder reine Arbeitsnetzwerke gedacht. | `blocklists/techrzn_dating.txt` |
+| **TechRZN Social** | Ausgewählte soziale Netzwerke und Plattformen | Moderat bis hoch | Gezielt für Fokus-, Arbeits- oder Jugendschutz-Profile geeignet. | `blocklists/techrzn_social.txt` |
 
 **[Nach oben](#toc)**
 

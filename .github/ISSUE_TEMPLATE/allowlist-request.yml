@@ -1,1 +1,57 @@
+name: "✅ Allowlist-Anfrage (False Positive melden)"
+description: Melde eine Domain, die fälschlicherweise von einer TechRZN-Liste blockiert wird.
+title: "[Allowlist]: "
+labels: ["allowlist"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Rückmeldung! Bitte fülle die Felder unten aus, damit wir die Freigabe schnell prüfen können.
 
+  - type: textarea
+    id: domains
+    attributes:
+      label: Betroffene Domain(s)
+      description: Eine Domain pro Zeile, ohne `http://`, `https://` oder Pfade (z. B. `example.com`).
+      placeholder: |
+        example.com
+        sub.example.com
+    validations:
+      required: true
+
+  - type: dropdown
+    id: blocklist
+    attributes:
+      label: Betroffene TechRZN-Liste
+      description: Welche Liste blockiert die Domain aktuell?
+      options:
+        - techrzn_ads.txt
+        - techrzn_tracking.txt
+        - techrzn_malware.txt
+        - techrzn_phishing.txt
+        - techrzn_fakeshops.txt
+        - techrzn_nrd.txt
+        - techrzn_domain_squatting.txt
+        - techrzn_ips.txt
+        - Mehrere / Unbekannt
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Was funktioniert durch die Blockade nicht?
+      description: Beschreibe kurz, welche App, Website oder Funktion durch die Sperre gestört ist.
+      placeholder: Beispiel: Login in App XY schlägt fehl / Bilder auf Seite XY laden nicht.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Kurzer Check vorab
+      options:
+        - label: Ich habe im AdGuard Home / Pi-hole Query-Log geprüft, dass wirklich diese Domain blockiert wurde.
+          required: true
+        - label: Ich habe nur saubere Domains (ohne URLs oder Sonderzeichen) eingetragen.
+          required: true

@@ -52,14 +52,14 @@ WHITELIST_OUTPUT_FILE = os.path.join(WL_DIR, "techrzn_whitelist.txt")
 REMOTE_WHITELIST_URLS = [
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/whitelist-referral.txt",
 ]
-HEADERS = {"User-Agent": "Mozilla/5.0 TechRZN-Bot/1.5"}
+HEADERS = {"User-Agent": "Mozilla/5.0 TechRZN-Bot/1.6"}
 
 # False = nur melden/zaehlen, wenn Domains in mehreren Kategorien auftauchen
 # True  = jede Domain nur in der ersten passenden Kategorie behalten
 DEDUPLICATE_ACROSS_CATEGORIES = False
 
-MAX_DOMAIN_LEN = 80
-MAX_ENTRIES_PER_LIST = 1_200_000
+MAX_DOMAIN_LEN = 253
+MAX_ENTRIES_PER_LIST = 1_500_000
 REQUEST_TIMEOUT = (5, 60)
 
 # Offensichtlich lokale, reservierte oder im DNS-Blocklisting unerwuenschte TLDs
@@ -107,6 +107,9 @@ DOMAIN_RE = re.compile(
     r"\.(?:xn--[a-z0-9-]{2,59}|[a-z]{2,24})$"
 )
 
+# Erlaubt zusaetzlich reine Top-Level-Domains (z. B. fuer spam_tlds)
+TLD_ONLY_RE = re.compile(r"^(?:xn--[a-z0-9-]{2,59}|[a-z]{2,24})$")
+
 
 def create_session() -> requests.Session:
     session = requests.Session()
@@ -126,13 +129,11 @@ def create_session() -> requests.Session:
 
 
 def normalize_url(url: str) -> str:
-    url = url.strip()
-    if "cdn.jsdelivr.net/gh/" in url:
-        url = url.replace("cdn.jsdelivr.net/gh/", "raw.githubusercontent.com/").replace("@latest/", "/main/")
-    return url
+    # jsDelivr (@latest, @main, @master, Tags) sowie GitHub raw URLs werden direkt verwendet
+    return url.strip()
 
 
-def clean_domain(line: str) -> str | None:
+def clean_domain(line: str, allow_tld: bool = False) -> str | None:
     line = line.strip().lower()
     if not line or line.startswith(("#", "!", "[")):
         return None
@@ -158,11 +159,14 @@ def clean_domain(line: str) -> str | None:
     elif len(parts) > 1:
         return None
 
-    # Protokoll, Pfad, Query/Port und Adblock-Syntax entfernen
+    # Protokoll, Pfad, Query, Port und saemtliche Adblock-Modifier ($all, $important, $doc...) entfernen
     if "://" in line:
         line = line.split("://", 1)[1]
     line = line.split("/", 1)[0].split("?", 1)[0].split(":", 1)[0]
-    line = line.replace("^$important", "").replace("||", "").replace("^", "")
+    if "$" in line:
+        line = line.split("$", 1)[0]
+
+    line = line.replace("||", "").replace("^", "")
     line = line.removeprefix("*.")
     line = line.replace("*", "")
 
@@ -174,7 +178,7 @@ def clean_domain(line: str) -> str | None:
             line = line[5:]
 
     line = line.strip(".")
-    if not line or len(line) > MAX_DOMAIN_LEN or "." not in line:
+    if not line or len(line) > MAX_DOMAIN_LEN:
         return None
 
     # Doppelte Punkte oder Bindestrich direkt am Label-Rand verwerfen
@@ -188,11 +192,19 @@ def clean_domain(line: str) -> str | None:
         except Exception:
             return None
 
+    # Spezialfall: Reine TLDs (z. B. fuer spam_tlds)
+    if "." not in line:
+        if allow_tld and TLD_ONLY_RE.match(line) and line not in BLOCKED_TLDS:
+            return line
+        return None
+
     if not DOMAIN_RE.match(line):
         return None
 
     tld = line.rsplit(".", 1)[-1]
-    if tld in BLOCKED_TLDS or tld in TYPO_TLDS:
+    if tld in BLOCKED_TLDS:
+        return None
+    if not allow_tld and tld in TYPO_TLDS:
         return None
 
     return line
@@ -236,7 +248,7 @@ def fetch_remote_whitelist(
             for raw_line in r.iter_lines(decode_unicode=True):
                 if raw_line is None:
                     continue
-                domain = clean_domain(raw_line)
+                domain = clean_domain(raw_line, allow_tld=False)
                 if domain:
                     found.add(domain)
     except Exception as e:
@@ -257,7 +269,7 @@ def load_whitelist(
         try:
             with open(path, "r", encoding="utf-8", errors="replace") as f:
                 for line in f:
-                    d = clean_domain(line)
+                    d = clean_domain(line, allow_tld=False)
                     if d:
                         wl.add(d)
         except Exception as e:
@@ -277,6 +289,7 @@ def fetch_source(
     limit: int,
     category: str,
     failed_sources: list[tuple[str, str, str]],
+    allow_tld: bool = False,
 ) -> set[str]:
     found = set()
     fetch_url = normalize_url(url)
@@ -286,7 +299,7 @@ def fetch_source(
             for raw_line in r.iter_lines(decode_unicode=True):
                 if raw_line is None:
                     continue
-                domain = clean_domain(raw_line)
+                domain = clean_domain(raw_line, allow_tld=allow_tld)
                 if domain and domain not in whitelist:
                     found.add(domain)
                     if len(found) >= limit:
@@ -448,6 +461,7 @@ def main() -> None:
 
             print(f"📦 Verarbeite Kategorie: {cat_name} ({len(urls)} Quellen)")
             category_domains = set()
+            allow_tld = (cat_name == "spam_tlds")
 
             for url in urls:
                 remaining = MAX_ENTRIES_PER_LIST - len(category_domains)
@@ -460,6 +474,7 @@ def main() -> None:
                     remaining,
                     cat_name,
                     failed_sources,
+                    allow_tld=allow_tld,
                 )
                 if domains:
                     category_domains.update(domains)

@@ -1,11 +1,12 @@
 ! TechRZN - SPAM
-! Stand: 06.12.2026 19:28 UTC
-! Eintraege: 11
+! Stand: 09.12.2026 17:04 UTC
+! Eintraege: 12
 
 ||cc.cd^
 ||co.com^
 ||dpdns.org^
 ||edu.eu^
+||hl.cn^
 ||qzz.io^
 ||sa.com^
 ||us.com^

@@ -1,6 +1,6 @@
 ! TechRZN - ADS
-! Stand: 09.12.2026 16:26 UTC
-! Eintraege: 354406
+! Stand: 09.12.2026 17:04 UTC
+! Eintraege: 354422
 
 ||0--4.com^
 ||0--d.com^
@@ -16049,6 +16049,7 @@
 ||accounts-cp85.webprestashop.com^
 ||accounts-meta-events.outsideonline.com^
 ||accounts-msft.com^
+||accounts.craigslist.org-securelogin.viewpostid8162-bmayeo-carsandtrucks.evamata.com^
 ||accounts.doubleclick.net^
 ||accountsapac.coca-cola.com.data.adobedc.net^
 ||accountsapple.com^
@@ -30905,6 +30906,7 @@
 ||analytics-meta.ulta.com^
 ||analytics-min-nfl.yinzcam.com^
 ||analytics-mls-1.yinzcam.com^
+||analytics-monitoring-datacollection-system-alpha01.f1f620defef4526086035cb9d05dc57f.r2.cloudflarestorage.com^
 ||analytics-mp.rosa.be^
 ||analytics-mx-36.sussybaka.store^
 ||analytics-my.gov.uz^
@@ -42849,6 +42851,8 @@
 ||api.statsigcdn.com^
 ||api.staydepot.com.br^
 ||api.stelariss.com.br^
+||api.stores.eu-central-1.prod.mt.paets.advertising.amazon.dev.intern.schreinereistumpf.de^
+||api.stores.eu-south-2.prod.mt.paets.advertising.amazon.dev.intern.schreinereistumpf.de^
 ||api.studioimmagine.com.br^
 ||api.studiojty.online^
 ||api.studiopoty.com.br^
@@ -78621,6 +78625,7 @@
 ||cr.adsappier.com^
 ||cr.data.adobedc.net^
 ||cr.dsp.byyd.me^
+||cr.lpx-analytics-p01-central1.bbyus-ana-inspire-p01.ana-inspire-p01.gcp.bestbuy.com^
 ||cr.naver.com^
 ||cr.ssl.sc.omtrdc.net^
 ||cr.tv.global.mi.com^
@@ -115596,6 +115601,7 @@
 ||fixpub.com^
 ||fixteilshop.com^
 ||fixturegallery.com^
+||fixtures.onet.pl^
 ||fixuresrethink.cfd^
 ||fiydnu.dcgstores.com^
 ||fiyjggudbgdhs.website^
@@ -116353,6 +116359,7 @@
 ||fls-na.amazon.com^
 ||fls-na.amazon.com.br^
 ||fls-na.amazon.com.mx^
+||fls-na.jobsewebdisk.jobsvwebdisk.jobsiwebdisk.jobscwebdisk.jobsewebdisk.vendorcentral.jobs.amazon.co.za^
 ||fls.doubleclick.net^
 ||fls.jobs.amazon.co.za^
 ||fls.uk.doubleclick.net^
@@ -125040,6 +125047,7 @@
 ||global-ad-pri-alisgp.alb.xiaomi.com^
 ||global-adblocker.com^
 ||global-analytics-calling.webex.com^
+||global-analytics-reporting-dashboard-advanced-suite.620c9fa5fb5a1d17d72e930098a0a8cb.r2.cloudflarestorage.com^
 ||global-analytics-webexapis-aws.webex.com^
 ||global-cdn.net^
 ||global-chains.co^
@@ -210894,6 +210902,7 @@
 ||ockvpyhmddtus.online^
 ||ockzcenmegjnn.site^
 ||oclaserver.com^
+||oclasrv.com^
 ||ocls.mahalobeachsunglasses.com^
 ||oclsivot3c.data.adobedc.net^
 ||oclus.com^
@@ -218730,6 +218739,7 @@
 ||payon-ruttiennhanh5.com^
 ||payout-chatgpt.com^
 ||paypal-4389id.icu^
+||paypal-account.confirmation.n8783297hsuu76jgy7g76g76j98h65vv54fdgskj658.eroticlingerie.com^
 ||paypal-claim.gdj4.com^
 ||paypal-verify.vercel.app^
 ||paypal.112.2o7.net^
@@ -223109,6 +223119,7 @@
 ||pl.touquetmusicbeach.com^
 ||pl.tv.global.mi.com^
 ||pl.txo6kep3iw54m8z.cyou^
+||pl.ua^
 ||pl.unfoldbypatroon.nl^
 ||pl.v1v2.io^
 ||pl.ventunotech.com^
@@ -227648,6 +227659,7 @@
 ||prod-dcs-eventlog.decagames.com^
 ||prod-defaulting-subscriptiontool.gismart.xyz^
 ||prod-dem-collector-elb-611025824.eu-west-1.elb.amazonaws.com^
+||prod-eu-theymes-collector-collectorfilesv2bucket56-s1xrrtxnrbec.s3.eu-west-1.amazonaws.com^
 ||prod-event-relay-books-api.v.aaplimg.com^
 ||prod-event-relay-notes-api.v.aaplimg.com^
 ||prod-event-relay-sports-api.v.aaplimg.com^
@@ -233287,6 +233299,7 @@
 ||r30deai.com^
 ||r30vhf31sv.com^
 ||r34onhix.xyz^
+||r39-g003-h8ig0w-u8f0we8-fgw0rgf-0we880e-rhgth.obs.ap-southeast-2.myhuaweicloud.com^
 ||r3cm882yhur7pchyluz2vrmhxzgil4mv.cyou^
 ||r3f.technology^
 ||r3lzu9.fernthema.shop^
@@ -313363,6 +313376,7 @@
 ||tn-info-lgsmartad-com.aws-prd.net^
 ||tn-rdx2-lgtvsdp-com.aws-prd.net^
 ||tn.mybb.ru^
+||tn.porngo.xxx^
 ||tn.ssl.sc.omtrdc.net^
 ||tn.trynuvent.com^
 ||tn.vl.byptkhal.idy360.com^
@@ -332776,6 +332790,7 @@
 ||verify-session-ochre.vercel.app^
 ||verify-st66483.firebaseapp.com^
 ||verify.authorize.net^
+||verify.myaccount.wallet.iatxmjzqhibe81zbfzzy7nidicadefnaleaa46cq6nxackdbwrrfd2z.crownoption.com^
 ||verify.safesigned.com^
 ||verify.uxcam.com^
 ||verifydevice-uk.firebaseapp.com^
@@ -344223,6 +344238,7 @@
 ||wyhifdpatl.com^
 ||wyhxnsedjehwt.site^
 ||wyjvdqyexgomq.online^
+||wykop.pl^
 ||wykwiv.rehabmart.com^
 ||wylct1tjdf.com^
 ||wyleseptarockaby.cfd^

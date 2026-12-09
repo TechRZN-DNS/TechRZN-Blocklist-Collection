@@ -1,6 +1,6 @@
 ! TechRZN - THREAT_INTEL
-! Stand: 09.12.2026 15:31 UTC
-! Eintraege: 815402
+! Stand: 09.12.2026 17:04 UTC
+! Eintraege: 815509
 
 ||0-0-0-0-0-0-0-0-0-0-0-0-0-1-0-0-0-0-0-0-0-0-0-0-0-0-0.info^
 ||0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info^
@@ -3780,6 +3780,7 @@
 ||111111111111111111111111111111.xyz^
 ||111111111111uu11.xyz^
 ||111111125.sbs^
+||111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com^
 ||111112.cc^
 ||11112.cfd^
 ||11113.cfd^
@@ -8629,6 +8630,7 @@
 ||1qingdao.com^
 ||1qm52mb.garden^
 ||1qqfpae.garden^
+||1qre64dqdpek06f6ih710vuh9p-4310f933-01ac-4df2-9220-3bfd7579a9c0.proof-proxy.ziflow.net^
 ||1quadrant.com^
 ||1qunh5d.garden^
 ||1qx7r7mj78molew3.dropboxx.us^
@@ -10808,6 +10810,7 @@
 ||22221.cfd^
 ||22221565.com^
 ||22222222220.sbs^
+||2222222226363322webbbbmaillllllllautcatorueueu47747444000.s3.eu-central-3.ionoscloud.com^
 ||22223.cfd^
 ||22224.cfd^
 ||22226.online^
@@ -14291,6 +14294,7 @@
 ||2truvabet.com^
 ||2ttcp.com^
 ||2tv0xw.66353.com^
+||2twqdwmgvsdhtrkqsiqoc234tfxbyqtm.ajdq5hylhhlulssniwza.1.0.qels7qr2wuxwal7ugk5d2ijjuxss5cr3zvy2hea.st2wfby.dns0.org^
 ||2tycag.com^
 ||2tycvip.com^
 ||2u2t.com^
@@ -20693,6 +20697,7 @@
 ||45645654645fdsafdsafsafsafdsaclud.work^
 ||45645688.cfd^
 ||45656666.com^
+||45678989322webbmaillllllllllllllllllautcatorueueu4456743646464.s3.eu-central-3.ionoscloud.com^
 ||4567bd4567bd.org^
 ||45681.cfd^
 ||456834.com^
@@ -39042,6 +39047,16 @@
 ||90.17-91.newsouth.net^
 ||90.kupalnik.kyiv.ua^
 ||9000-2.com^
+||9000-firebase-bor-1781765840587.cluster-mwsteha33jfdowtvzffztbjcj6.cloudworkstations.dev^
+||9000-firebase-cloudstorage-1777303669425.cluster-thle3dudhffpwss7zs5hxaeu2o.cloudworkstations.dev^
+||9000-firebase-hv-1781765441869.cluster-cd3bsnf6r5bemwki2bxljme5as.cloudworkstations.dev^
+||9000-firebase-jin-1781591798124.cluster-fsmcisrvfbb5cr5mvra3hr3qyg.cloudworkstations.dev^
+||9000-firebase-link-1780823158578.cluster-wedahaehd5aywvfphtlyiyof4i.cloudworkstations.dev^
+||9000-firebase-mneeee-1780309173719.cluster-l2bgochoazbomqgfmlhuvdvgiy.cloudworkstations.dev^
+||9000-firebase-nnn-1781248092244.cluster-thle3dudhffpwss7zs5hxaeu2o.cloudworkstations.dev^
+||9000-firebase-ree-1781589806336.cluster-l2bgochoazbomqgfmlhuvdvgiy.cloudworkstations.dev^
+||9000-firebase-storage-1781018389150.cluster-r7kbxfo3fnev2vskbkhhphetq6.cloudworkstations.dev^
+||9000-firebase-verify-1781672856551.cluster-axf5tvtfjjfekvhwxwkkkzsk2y.cloudworkstations.dev^
 ||90002138.com^
 ||900069.com^
 ||9000bet-da.com^
@@ -42575,6 +42590,7 @@
 ||9ae55d8377892596.com^
 ||9aead72037a0f5a733238b1b948165c8.cfd^
 ||9aefdc9f.org^
+||9af7aelaidaoraiweeji.ugwcscan075114954f963c8c5c09395742be2baa.syaratco-man.santander-serfin.com^
 ||9af84e96.org^
 ||9ahb6c.com^
 ||9anime.cyou^
@@ -45080,6 +45096,7 @@
 ||aaa1237876.com^
 ||aaa154152151.bond^
 ||aaa16888ccc.space^
+||aaa222222222theeeennnnticatorserviceessfavvvvvvvvvvvvvvv.s3.eu-central-3.ionoscloud.com^
 ||aaa29.com^
 ||aaa369.com^
 ||aaa44b89d65a.xyz^
@@ -48637,6 +48654,7 @@
 ||accounts.google-notifications.org^
 ||accounts.google.analiseja.site^
 ||accounts.google.arroz.site^
+||accounts.google.com.gmailreverificationonline89754serversecured.stephanielassalle.com^
 ||accounts.google.com.search.er.in^
 ||accounts.google.com.waycobeauty.com^
 ||accounts.google.seclogistic.com^
@@ -91915,6 +91933,7 @@
 ||avito.avito.avito.com^
 ||avito.avito.www.avito.com^
 ||avito.sberbank.ld48stp821tyfk3q.waf-it-kku.online^
+||avito.sberbank.www.yandex.qsber.nalozhka.ld3f08448-5364-4150-a42f-44a88c1aafc6.random.debonairmechanical.com^
 ||avito.yandex.andystonecold2009.ngs70.ru^
 ||avito.yandex.youla.cdek.pochtabank.cdek.www.cod3d.com^
 ||avito.youla.www.sbermarket.er.s9s7pgid7nsr.newhgsport.com^
@@ -121334,6 +121353,7 @@
 ||blablacar.pay.nalozhka.yandex.pochta.sber.pay.id37.aquadacommons.com^
 ||blablacar.pochta.yandex.sbermarket.avito.nalozhka.id178.xyz^
 ||blablacar.sber.yandex.youla.3ukt68wn6qt2od4ebng.tourismo.site^
+||blablacar.sberbank.vpochta.nyoula.rrgubtft94qar68f.6543210sbermegamarket.7id2ee2csrv2zjr2.jsmetatrader.com^
 ||blablacar.yandex.avito.avito.yandex.federicod4.sg-hosadmin.vm-cs.ru^
 ||blablacar.yandex.pay.hyyicmyjdld5qfx.mailsrv.panvasoft.com^
 ||blablacar.yandex.pochta.od9m4.shriradhe.com^
@@ -156823,6 +156843,8 @@
 ||cdek-payments.com^
 ||cdek-payments.ru^
 ||cdek.6id7ea7r06rm.ouulook.com^
+||cdek.avito.zjelbixk.ajgfwqiy.5sberbank.blablacar.7ztld4lkwrjmrydj.schoolworknow.com^
+||cdek.blablacar.avito.sberbank.sbermegamarket.yandex.alozhka.hmyld80.dao24dao.online^
 ||cdek.blablacar.proyoula.sberbank.yandex.mnbdsod2.69qiusu.cc^
 ||cdek.click^
 ||cdek.im^
@@ -194963,6 +194985,7 @@
 ||cwwi.com.pk^
 ||cwwnxfxqhdaiynksp.org^
 ||cwwrvv.garden^
+||cwwsotei.sber.ksbermegamarket.sberbank.2sberbank.blablacar.unsvjbzopk6id9he.lamerstyle.com^
 ||cwwxghpxrdcrgbpgi.org^
 ||cwxavbibgjwhikkwl.org^
 ||cwxbqyxxqqib.org^
@@ -202835,6 +202858,7 @@
 ||dcbrcjnwwixc.space^
 ||dcbrhffqnjgq.space^
 ||dcbropjvckoc.space^
+||dcbsbermegamarket.yandex.onmsber.gavito.youla.jid77053260429876543update.gtllrvik33znrejm.l.tunwg.com^
 ||dcbuownspplo.space^
 ||dcbusiness.eu^
 ||dcbvktmytlgf.space^
@@ -236763,6 +236787,7 @@
 ||eduac.workers.dev^
 ||eduamin.com.ar^
 ||eduardo.vikingosol.com^
+||eduardodasilvaportel1753409987000.2390894.meusitehostgator.com.br.expericoncontabilidade.com^
 ||eduardogomes.adv.br^
 ||eduardohartes.com^
 ||eduardoluis.com^
@@ -251873,6 +251898,7 @@
 ||euvfmo.org^
 ||euvic-connect-core.lovable.app^
 ||euvicmea-ledger.com^
+||euvicperformance-securesharedocument.securedocumentauthenticationrelay-sharedresourcesverification.workers.dev^
 ||euvitafarm.com^
 ||euvivoexwnqi.xyz^
 ||euvmctcfpdmtwxown.org^
@@ -286010,6 +286036,7 @@
 ||fvokbeycpexlp.online^
 ||fvosxvsorrldskbft.org^
 ||fvoto.net^
+||fvouecafx.tmqakcsp.sbermarket.hsberbank.sber.987654321yandex.avito.28x0ykl7pmrid2un.hortiflorbureau.com^
 ||fvouqurxtbnlmhq.xyz^
 ||fvoutlet.info^
 ||fvowhudyfyyhinnmy.net^
@@ -320902,6 +320929,7 @@
 ||gxieahdcwycwgejvsmla.com^
 ||gxieahditkjryremislk.com^
 ||gxieahditkjueypbyfhk.com^
+||gxierkbm.lovrwtdf.kobuzcgj.xhtrzcyp.21httpswwwfacebookcomshare1zwm8qfxn2.goldclub.co.in^
 ||gxijajn-goldendiplom5-crock.click^
 ||gxisp0gpznx3.live^
 ||gxivengpxspdqxngx.org^
@@ -343077,6 +343105,7 @@
 ||https-xz-1.shop^
 ||https-xz-3.shop^
 ||https.googlestepinside.com^
+||https.paypal.fr-cas-login-service-https.sfr.fr-2faccueil-spring.cas.theobamaprints.com^
 ||https.svip.dz11.vip^
 ||https.xzozo.com^
 ||https443.org^
@@ -350340,6 +350369,7 @@
 ||idcontrol.co^
 ||idcontrol302-booking.com^
 ||idcool.codes^
+||idcpanelnet-159783d8e0bb05e73a5ecb212162bd62.seguridadecologiaysostenibilidad.com^
 ||idcpdgfmlonu.info^
 ||idcslpdg.info^
 ||idcsob.com^
@@ -351652,6 +351682,7 @@
 ||iftperformance.com^
 ||iftvglcojngeibcqd.org^
 ||iftxcbqzp.info^
+||iftxeqzs.sberbank.ozon.ccdwkzhvu.nhpkteqd.0sberbank.ozon.7ztld4lkwrjmrydj.schoolworknow.com^
 ||ifuamzmv.org^
 ||ifuapsmall.bond^
 ||ifub74.webwave.dev^
@@ -386107,6 +386138,7 @@
 ||k5060.com^
 ||k5115k.com^
 ||k51888.cc^
+||k51qzi5uqu5diskbf8uhriqq0g43xq4jinn9nr5z8wyx92ozv1pvfmftp9k2e7.ipns.inbrowser.link^
 ||k5271.top^
 ||k5339.top^
 ||k53fryuxnqjd.xyz^
@@ -401381,6 +401413,9 @@
 ||kraken.com.pr^
 ||kraken.com.support.bc1qa2qhnvgnuu929xnszhhsv6fnx38wpv2pzcwheq.panamericanco.com^
 ||kraken.com.support.bc1qdvjvj3sh93ypwcer5gacyv6tgupr3avkryz90a.panamericanco.com^
+||kraken.com.support.bc1qg2urvyqkrrupy9llh3s8varfgp0gt33rm07rcv.ancoradourohotel.com.br^
+||kraken.com.support.bc1qj6jth8fm8pkpft7zkldra5d7y0calfyp9ar3d5.kamilbhaiismailji.com^
+||kraken.com.support.bc1qs3taa46drqm28j085jdrrynw8mhvk37zmdykpg.ancoradourohotel.com.br^
 ||kraken.computeprovider.com^
 ||kraken.courses^
 ||kraken.crestmfb.com^
@@ -425629,6 +425664,7 @@
 ||login.v2.coinbasevip.com^
 ||login.vavada-8vx.top^
 ||login.vpn-service.ch^
+||login.wallet-coilnbase.profile-settings.auth-coilnbase.coilnbase.com.segurosascal.com^
 ||login.workshopcommpanidew.com^
 ||login.workshopcommunitymodrate.com^
 ||login.workshopcontrolvote.com^
@@ -426612,6 +426648,8 @@
 ||longfengwushi.com^
 ||longfinancialplan.de^
 ||longfudasha.com^
+||longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id^
+||longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id^
 ||longgang-lotmi-gls.com^
 ||longgangmajianghutousuanfa.lol^
 ||longguess.net^
@@ -458582,8 +458620,13 @@
 ||mijn-factuur-kpn.com^
 ||mijn-ledgerly.com^
 ||mijn-login.com^
+||mijn.overheid.berichtenbox.nl.bc1q7pn5675dnc8js4nmmamj2f4ggxrqjk4sqkfpg5.psrsteels.com^
+||mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com^
 ||mijn.overheid.nl.bc1qd0tj9m0hul7xgsec50swz8myzkf4ukgu6j3urh.solucionatica.com.br^
 ||mijn.overheid.nl.bc1qpxjll7nf4fh96m6gztpdmyp8f03tt4mg0pwnpr.solucionatica.com.br^
+||mijn.overheid.nl.berichtenbox.services.kwi1f1q3vdcyxneqfiwfifts5uroqrpavwvhkg1k6monzla9ktv8.cbrmedical.com.br^
+||mijn.overheid.nl.berichtenbox.services.kwp7z384yrdou64sro4kufv3kaygbdx3jfg6wmufnjfaskeuvoz3.rutrainfo.com.br^
+||mijn.overheid.nl.swy4xogtru6ygy9ecuzauefkc3mprwtz1eejuys2dn5enmfkh9fx.rutrainfo.com.br^
 ||mijndienst.com^
 ||mijnehbodiploma.nl^
 ||mijnetickets.shop^
@@ -479795,6 +479838,7 @@
 ||myshakawear.shop^
 ||myshakesphere.shop^
 ||myshapeshifters.shop^
+||mysharepoint-clickpacksecurefolderauth.securedocumentauthenticationrelay-sharedresourcesverification.workers.dev^
 ||mysharepointpersonalfile.vip^
 ||mysharpeningsupplies.shop^
 ||myshealth.shop^
@@ -482253,7 +482297,10 @@
 ||naloria.shop^
 ||nalova.de^
 ||nalozhka.6id7ea7r06rm.ouulook.com^
+||nalozhka.blablacar.rsbermarket.fcdek.sbermegamarket.1yandex.sbermegamarket.76rkvq8nsqbld7kc.qwanyx.com^
+||nalozhka.trjlzsvf.uvplekfw.fepochtabank.gavito.2sberbank.blablacar.unsvjbzopk6id9he.lamerstyle.com^
 ||nalozhka.yandex.1yandex.pochtabank.sberbank.3bood89.horkoo.com^
+||nalozhka.zysberbank.pochtabank.e0cayoula.sberbank.1yandex.sbermegamarket.76rkvq8nsqbld7kc.qwanyx.com^
 ||nalqerixxovramel.com^
 ||nalquri.shop^
 ||nalsvoqqcfbtryrxoghc.com^
@@ -520755,6 +520802,7 @@
 ||osasmail.xyz^
 ||osavpn.su^
 ||osbastidoresdoinstagram.com^
+||osbermegamarket.cbnalozhka.yandex.mpochtabank.cdek.mokid8064hofdcba0865503143update.gtllrvik33znrejm.l.tunwg.com^
 ||osbglmoail.com^
 ||osbhkwyrsdgc.info^
 ||osbih.ba^
@@ -525597,6 +525645,7 @@
 ||ozon-promo.site^
 ||ozon.bsnotespublication.com^
 ||ozon.pay.ozon.wwwsberbank.spzyaavito.yandex.avito.od3d3.6bc.cc^
+||ozon.pochtabank.www.onblablacar.yandex.mokid8064hofdcba0865503143update.gtllrvik33znrejm.l.tunwg.com^
 ||ozon.sberbank.www.avito.lj4uflxwjdlsurof.w3hhbkurvmjt1od0.86fd7e.top^
 ||ozon.snqcjupo.yandex.8sberbank.sbermegamarket.njzld1e9e0xr0yf9.dd388242094.top^
 ||ozon.sqepxavito.yandex.zlt7md75vlageod5.rcr.info^
@@ -531760,6 +531809,7 @@
 ||pay.blackinstagram.com^
 ||pay.blindspotdevelopment.com^
 ||pay.brivoss.shop^
+||pay.bufaqktr.sber.zjelbixk.ajgfwqiy.5sberbank.blablacar.7ztld4lkwrjmrydj.schoolworknow.com^
 ||pay.campaignledgerpro.com^
 ||pay.ceinbase.xyz^
 ||pay.cessystemsllc.com^
@@ -531794,6 +531844,7 @@
 ||pay.fiftyfivegold.com^
 ||pay.finalizaracordobr.org^
 ||pay.freshfieldpantry.shop^
+||pay.gbkrvqht.youla.uljmqptz.cdek.dcsberbank.9874r48hbtgq290vj9r.xfpbz6fod8.bonairediveandadventure.com^
 ||pay.gbowesatlassian.com^
 ||pay.getmyboost.com^
 ||pay.goldncrisp.com^
@@ -531906,6 +531957,7 @@
 ||pay.wwindex.com^
 ||pay.xn----7sbbao0anlncfc2b0b4i.xn--p1ai^
 ||pay.yandex.6staging-sber.vid2.ll.dmcdn.netpostmaster.zebyinbox.com^
+||pay.yandex.pochta.sber.avito.avito.www.important-checking-account-security-id100006852018.pes-parche.com^
 ||pay.yandex.sber.avito.sber.xl8wfyskyexld5p.pruebas.findanir.com^
 ||pay.yandex.www.cdek.cdek.qiqsjp6id65v44ib.demo.aaa.betb8829.com^
 ||pay.zandetechnologies.com^
@@ -532628,6 +532680,7 @@
 ||paypal-transfersclaim.com^
 ||paypal-transfersfast.com^
 ||paypal-udenrofus.com^
+||paypal-uk-webcmd-login.done-login-access-krf41asdsge4h6g354sa3sdwej5yxncv54er.sentient.asia^
 ||paypal-uniqlo.xyz^
 ||paypal-update.com.wesleytool.com^
 ||paypal-update.ws^
@@ -532666,6 +532719,7 @@
 ||paypal.blazehub.site^
 ||paypal.chaturbatecom.com^
 ||paypal.co.uk.k67j.top^
+||paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com^
 ||paypal.com-confirmation-updates-help.singtele.net^
 ||paypal.com-confirminformations.michaeljmayer.com^
 ||paypal.com-ld.us^
@@ -532674,8 +532728,12 @@
 ||paypal.com-unauthorizedactivityaccount.happythecow.com^
 ||paypal.com-update-account-verify.gelson.com.my^
 ||paypal.com-update-account.chls-kos.com^
+||paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com^
 ||paypal.com-websppsc-verification.epsilons.co^
 ||paypal.com-websppsc-verification.epsilons.net^
+||paypal.com.0.confirmation.account-security.054c5fe35888dbd06abb8c2c4ac879ed054c5fe35888dbd06abb8c2c4ac87.3233.privado.info^
+||paypal.com.0.confirmation.account-security.7741d16fef9571be97716a958700fe4d7741d16fef9571be97716a958700f.3233.privado.info^
+||paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com^
 ||paypal.com.cn^
 ||paypal.com.security.amaaonaws.com^
 ||paypal.com.us-cgi-bin.webscr-cmd-login-run.telar.cl^
@@ -550019,11 +550077,17 @@
 ||pochta.6id7ea7r06rm.ouulook.com^
 ||pochta.nalozhka.pay.cdek.yandex.pay.lesangesdelamod777.jbconstructionva.com^
 ||pochta.ozon.yandex.avito.avito.eaaoaw5pqid2b.4tkh7gccy7tjtrr.api.dota2t.com^
+||pochta.pgfobalr.lyszokxc.cdek.qgohayrm.5sberbank.blablacar.7ztld4lkwrjmrydj.schoolworknow.com^
 ||pochta.pochtabank.pkj3wpkid36g7w4v.deeptunel.xyz^
+||pochta.pochtabank.sfcazrnk.pay.qgohayrm.5sberbank.blablacar.7ztld4lkwrjmrydj.schoolworknow.com^
+||pochta.sber.ksberbank.yandex.ld13kaxxyh5dz3ft.987650beautiful-faint-flag.tryethernal.com^
+||pochta.www.wxispble.yandex.ajgfwqiy.5sberbank.blablacar.7ztld4lkwrjmrydj.schoolworknow.com^
 ||pochta.yandex.kwid9.aeterna.xyz^
 ||pochta.yandex.yandex.kwid9.surgeai.xyz^
+||pochtabank.nalozhka.pochtabank.sberbank.sbermegamarket.yandex.alozhka.hmyld80.dao24dao.online^
 ||pochtabank.pochtabank.yandex.youla.36nl4ood91z4zu6c.dashboard.ns2.e-odin.ru^
 ||pochtabank.sber.086pay.1yandex.sbermegamarket.76rkvq8nsqbld7kc.qwanyx.com^
+||pochtabank.vpochta.avito.j4ld3l2woyq4feu9.wvutsrwww.mlkwww.fedcnmlkjedcbnotexists43notexistsplc59ekj00rzr4j6.cpcontacts.onllar.com^
 ||pochtabank.yandex.andystonecold2009.ngs70.ru^
 ||pochtabank.yandex.sber.avito.pochtabank.comiadenatalia.esdkid1121.mdhmx.com^
 ||pocikerimsenta.com^
@@ -559598,6 +559662,7 @@
 ||priqhipbreklagkbn.org^
 ||priqqntagx.com^
 ||priroda-online.com^
+||prirodaperm.tdctrade.globaltradeplaza-prodottrading.multistrada.co.generacupy.sbs^
 ||prisagesvik.info^
 ||priscilafelipe.com^
 ||priscillacastro.com^
@@ -579240,6 +579305,7 @@
 ||qzfllkvjggoi.net^
 ||qzfolfdzjnsxbp.com^
 ||qzftwhahggqftye.sbs^
+||qzgbbqgs.krdrryxx.jprnwlpgi.pochta.9avito.2sberbank.blablacar.unsvjbzopk6id9he.lamerstyle.com^
 ||qzglfp.com^
 ||qzgnxv.info^
 ||qzgpjq.org^
@@ -579516,6 +579582,7 @@
 ||r30address.com^
 ||r30deai.com^
 ||r30ryouricon.info^
+||r32ocvtcr4x2sceufco23cbg6jcnuwuakksluvozgeu7uoo4.qyk444e6fryatrmg3hbwbovv3zsucdqojgk3knyxmdy7jbz2.mcbbn5e2ggqwoq3b7d66tg6gsi7ap3gafe3talpqwnhet5fj.447pum7g7upz7c4abdfc263wibtd47m4a42zcbui6hvihlhq.paypalservice.ws^
 ||r337.ir^
 ||r339oge4und-c03be.surge.sh^
 ||r35qxv.top^
@@ -603002,6 +603069,7 @@
 ||rproli.org^
 ||rproot.work^
 ||rprop.click^
+||rproperty.xwvutsrqponmlkjih7654321e9256bac-b023-49a3-8618-93c9dab83bb1.e-doodle.com^
 ||rprprpbet.lol^
 ||rprprpbola.com^
 ||rprprponline.com^
@@ -613931,6 +613999,7 @@
 ||sbeo0cztn1kh.live^
 ||sbeon.top^
 ||sbepnbhg.sbs^
+||sber.jniurwmc.yurfdiks.jrxqekgd.ajgfwqiy.5sberbank.blablacar.7ztld4lkwrjmrydj.schoolworknow.com^
 ||sber.yandex.andystonecold2009.ngs70.ru^
 ||sber.yandex.avito.n.pay.72a5jfsjo0ld8zvt.production.z7k15jz.com^
 ||sber.yandex.sberbank.sbermarket.nalozhka.nod32.996666.cc^
@@ -613940,20 +614009,27 @@
 ||sberbank.avito.avito.ozon.yandex.old1.cvetkov-tula.ru^
 ||sberbank.avito.sberbank.sbermegamarket.yandex.alozhka.hmyld80.dao24dao.online^
 ||sberbank.cdek.youla.yandex.www.pay.alqiid1b1qq6139phkgludi7g.nandflash.ru^
+||sberbank.ikzvbscx.pochtabank.pay.psbermarket.dcsberbank.9874r48hbtgq290vj9r.xfpbz6fod8.bonairediveandadventure.com^
 ||sberbank.kwid9.suporteelogisticamp.xyz^
 ||sberbank.nalozhka.cdek.yandex.zsxkxid3.0222500.xyz^
 ||sberbank.nalozhka.yandex.yandex.kwid9.vkdj.xyz^
 ||sberbank.pay2088jrzf.com^
 ||sberbank.sbermegamarket.notexistspay.sbermarket.w3hhbkurvmjt1od0.86fd7e.top^
 ||sberbank.sbermegamarket.www.blablacar.yandex.www.ingrid711024.banlamail.com^
+||sberbank.yandex.sberbank.blablacar.youla.36nl4ood91z4zu6c.dashboard.ns2.e-odin.ru^
 ||sberbank.yandex.sberbank.od9m4.shriradhe.com^
 ||sberbank.yandex.yandex.blablacar.youla.ozon.cdek.www.cod3d.com^
 ||sberex.com^
 ||sbermarket.avito.blablacar.yandex.youla.old1.cvetkov-tula.ru^
+||sbermarket.www.nalozhka.ssqkfeq04h8mfmbj.www.sberbank.pochtabank.claid3c54.18bf4d.top^
 ||sbermarket.yandex.2sberbank.avito.cpitsccrhtum43uu.3bood89.horkoo.com^
 ||sbermarket.yandex.cdek.pay.pochta.yandex.oerld859z.hhl49.com^
+||sbermarket.yandex.sberbank.sberbank.sbermegamarket.yandex.alozhka.hmyld80.dao24dao.online^
 ||sbermarket.yandex.yandex.avito.blablacar.covid19.miranda-world.com^
 ||sbermegamarket.6id7ea7r06rm.ouulook.com^
+||sbermegamarket.cpochta.pochtabank.0pochta.pochtabank.pkj3wpkid36g7w4v.deeptunel.xyz^
+||sbermegamarket.ptypxjwla.pay.nalozhka.9avito.2sberbank.blablacar.unsvjbzopk6id9he.lamerstyle.com^
+||sbermegamarket.sbermarket.www.yandex.pay.y3od50pzn1e1bwb.ural-avto.prod.suzuki-ring.ru^
 ||sbermegamarket.yandex.kwid9.crownai.xyz^
 ||sbermegamarket.yandex.pochta.xid5.shriradhe.com^
 ||sbermegamarket.yandex.yandex.blablacar.sbermarket.youla.cdek.www.cod3d.com^
@@ -618330,6 +618406,7 @@
 ||secure-access-login.com^
 ||secure-access-microsoft.com^
 ||secure-account-notice.com^
+||secure-account-paypal.com-servive-customer-online.secure-includes-information-personal.signup.walkincareers.com^
 ||secure-account-verification-update.com^
 ||secure-accounts-verify.com^
 ||secure-airdrop.live^
@@ -618371,6 +618448,7 @@
 ||secure-caipiaowang.com^
 ||secure-calibank.com^
 ||secure-canadian-pharmacy.net^
+||secure-cezarysakowskianwimadobe.securedocumentauthenticationrelay-sharedresourcesverification.workers.dev^
 ||secure-chasebank.com^
 ||secure-chasle031.wiki^
 ||secure-chasle034.wiki^
@@ -651200,6 +651278,7 @@
 ||ssl.securebankinggroup.eu^
 ||ssl.securefilestorage.net^
 ||ssl.sharefiles.email^
+||ssl.sign.in.e.bay.co.uk.ws.e.bay.isapi.dlligninusingssl1puseridco.partnerid.gsdretreat.com^
 ||ssl.sinergycosmetics.com^
 ||ssl.socialnetworkingcentral.com^
 ||ssl.staramall.com^
@@ -699886,6 +699965,7 @@
 ||topoathleticpro.shop^
 ||topoathleticschuhe.at^
 ||topoathleticschuhe.de^
+||topochtabank.yandex.pay.jhxod765933b8c4e-c8ec-4e6a-bcd2-812357bbcc28.bgpglass.com^
 ||topocrest.shop^
 ||topodamax.com^
 ||topodesignscanadashop.shop^
@@ -729017,6 +729097,7 @@
 ||uxizfixcomplandrush.com^
 ||uxjagl.com^
 ||uxjanvo.info^
+||uxjcgtfh.nwlemvou.lyszokxc.cdek.qgohayrm.5sberbank.blablacar.7ztld4lkwrjmrydj.schoolworknow.com^
 ||uxjdlcfkayklcbcgp.com^
 ||uxjjyetvjtibpqnnt.org^
 ||uxjwalkofoyuymodw.org^
@@ -778275,6 +778356,7 @@
 ||xgiqytiuyzb.info^
 ||xgirls.in.net^
 ||xgiyevbijxplkjjau.com^
+||xgjfuexe.nkngvdxv.pcllzmnn.ingooo01rfcbfwv6.youla.5sberbank.blablacar.7ztld4lkwrjmrydj.schoolworknow.com^
 ||xgjqsghcplhabuvbo.org^
 ||xgjsxcxbsqde.net^
 ||xgjtzfimmn.org^
@@ -782849,12 +782931,16 @@
 ||xn--487-x68dn31czhal6r18w.xn--79q773clkdz4ar00k.xn--pss25ce2c129c37ohd.com^
 ||xn--487-x68dy6cj33bqjj9sj.xn--fhqsmu3ysudcu6b.xn--czr23gk5b7yd8wal46t.com^
 ||xn--487-yj0fx75cc8f2p3epcya.xn--ghq92e180aopbl86i.xn--8mrq2kha40uxznip0b.com^
+||xn--4888-3q0gq0ouufmrv294aebmhog.xn--4gq4e1rp2oe8qg4yzlb.xn--4gq1d947bjqce1onb253w.com^
 ||xn--4888-3t6gy75eg7a211hgso.xn--qivtjv2m5ek18c.xn--tqq82vkxb58kln5b8ou.com^
 ||xn--4888-3y5f33y701c4i6dxra.xn--4gqt3gv7h7qhd3y.xn--6kr28kk1bc6qnnlu58b.com^
+||xn--4888-en4g63wpoy5t5e.xn--4gq673awnd16hgzk48ygm0a.xn--fiqs9j43hkwc9z5bqqlmj6a.com^
+||xn--4888-eu5fhof5o037a4rlkq4egz4a.xn--dhqj356f4vej8kvx6a2h6c.xn--fiqqjl2frvph6cggw49g.com^
 ||xn--4888-ex8fk43c9iej82bwvt.xn--rss674bykbu66bb0p.xn--pss25cz2cw2poyan03c.com^
 ||xn--4888-ez6ia6337e6iaa.xn--65qu2hj5dbusgzb.xn--tqq82vkxb6dw59qfbl.com^
 ||xn--4888-ez6ia6337e6iaa.xn--65qu2hj5dbusgzb.xn--vhq58ftvizncq67awe1d.com^
 ||xn--4888-j25frxz6ys63a4kg.xn--ihq0dyks57c6w7c.bjsmg.com^
+||xn--4888-j58gl76c2cy94d7jiftax33w.xn--viq83xbxcx9wrh0a93yftc.xn--fiq353ah3b05gvznyy6a67b.com^
 ||xn--4888-to8f69h243cpy6a.xn--gmq96e5x0bp7ctqa339o.szqpy.com^
 ||xn--4888-yt0gn5af56j480b8q0a.xn--vqqr6ie39aa086p.xn--6kr28kk1brxsf1ymhk.com^
 ||xn--48src72ltx2a.jp.net^
@@ -782926,6 +783012,7 @@
 ||xn--88-zz4cl84hd3nez7a3ue.com^
 ||xn--8896-ed2gm47j90c.yxtzc.cn^
 ||xn--8899-8x5f7dn4yxybl08i.clcgswz.com^
+||xn--8899-o84fzbu0dk71a2z4l.xn--dlqq5ru5dqrootl.xn--vhqs3jy9fjocitef8i2xion6cqt2abpo.com^
 ||xn--8899-yh5f437ro8pn23c.xn--vqq41ixzf420e.weijiajian.com^
 ||xn--88dh-9b7i180r.com^
 ||xn--88dl-9b7i180r.com^
@@ -783439,6 +783526,7 @@
 ||xn--q23rwjefjkwefwefwef-k5cd.net^
 ||xn--q3cxt4bxc8b.com^
 ||xn--qhwpajmdr-95a1o93b.click.studioalmeimar.com^
+||xn--quiksw-8nf2ke.xn--hng-6cdxe3f5a.xn--a-5tba957z.xn--sw-8kc8dw20r.xn--trde-63d9714b.xn--nnteddshbrd-3ije4duhm1be7617kja.xn--unchind-5fg1c2532c.oushedwallet.eu.com^
 ||xn--r1a.click^
 ||xn--r1a.link^
 ||xn--r1a.site^
@@ -783559,6 +783647,7 @@
 ||xn--vpmp-w7a.fun^
 ||xn--vuq16otzgh2dwio26c.xn--ses554g^
 ||xn--w8j9a5a1c.freexx.bond^
+||xn--wa-mmc5f.xn--o-6tb57d.xn--fhbrthu-2fgcb9c3f3as20afgd363ahai22dc4867njaee.swaps-s2.eu.com^
 ||xn--wakacjewewoszech-syc.pl^
 ||xn--waletconnect-68b.com^
 ||xn--walletconect-xfc.com^
@@ -792476,19 +792565,23 @@
 ||yandex.avito.pochta.www.nalozhka.auo7eld9.westwoodcc.online^
 ||yandex.avito.sberbank.pay.pay.federicod4.sg-hosadmin.vm-cs.ru^
 ||yandex.best^
+||yandex.blablacar.iozon.gavito.youla.jid77053260429876543update.gtllrvik33znrejm.l.tunwg.com^
 ||yandex.build^
 ||yandex.cdek.cdek.gitlab.federicod4.sg-hosadmin.vm-cs.ru^
 ||yandex.cdek.pochta.sberbank.blablacar.lord66.kubesre.xyz^
 ||yandex.cdek.sber.pay.od9dg9.selenite.cc^
+||yandex.cdek.wvutpochtabank.hozon.youla.mokid8064hofdcba0865503143update.gtllrvik33znrejm.l.tunwg.com^
 ||yandex.channel^
 ||yandex.dev.blablacar.cdek.rhxyvcq9vvts2ld9.r.mail.leankoala.com^
 ||yandex.download^
 ||yandex.eat^
+||yandex.emgnwprk.sberbank.avito.8sberbank.sbermegamarket.njzld1e9e0xr0yf9.dd388242094.top^
 ||yandex.esq^
 ||yandex.feedback^
 ||yandex.help.cottonwood21.com^
 ||yandex.in.net^
 ||yandex.kwid9.scimmie.xyz^
+||yandex.nalozhka.fblablacar.pochtabank.0sbermegamarket.zixlzg8w1od9xndh.gith5b.com^
 ||yandex.nbgjod9s.0222502.xyz^
 ||yandex.nexus^
 ||yandex.nod32.wabana.com^
@@ -792497,19 +792590,28 @@
 ||yandex.pay.i0gesbermarket.ozon.ir0859017v3i9id1.update.registry.stilberri.ru^
 ||yandex.pay.yandex.kwid9.cosmetique.xyz^
 ||yandex.pay.yandex.kwid9.metavibe.xyz^
+||yandex.pochtabank.admin.sbermegamarket.pochta.blablacar.netex.vhndiid37.aquadacommons.com^
+||yandex.pochtabank.rqpsrqavito.cdek.pochtabank.jid77053260429876543update.gtllrvik33znrejm.l.tunwg.com^
 ||yandex.sber.avito.www.git.hyyicmyjdld5qfx.mailsrv.panvasoft.com^
 ||yandex.sber.kwid9.sellbot.xyz^
 ||yandex.sber.opxpemld3pqjyvd.udm.beellne.ru^
+||yandex.sberbank.asberbank.wvutnotexistsjicdek.yandex.mokid8064hofdcba0865503143update.gtllrvik33znrejm.l.tunwg.com^
 ||yandex.sberbank.ber.6sbsw4jwjolrw3ukt68wn6qt2od4ebng.tourismo.site^
 ||yandex.sberbank.htabank.cdgkykld4ryyydrg.mtviki.com^
+||yandex.sberbank.utpay.kjnalozhka.blablacar.jid77053260429876543update.gtllrvik33znrejm.l.tunwg.com^
+||yandex.sbermarket.egamarket.youla.jid77053260429876543update.gtllrvik33znrejm.l.tunwg.com^
 ||yandex.sbermarket.opxpemld3pqjyvd.udm.beellne.ru^
 ||yandex.sbermarket.paracord550premium.com^
+||yandex.sbermarket.www.sber.hta.jid77053260429876543update.gtllrvik33znrejm.l.tunwg.com^
 ||yandex.sbermegamarket.321yandex.sberbank.ss3od6v92327vxyr.nocontent204.com^
+||yandex.sbermegamarket.fcdek.sbermarket.5sbermegamarket.sberbank.9naod78dcbo13rhz.ezeebzee.com^
 ||yandex.sbermegamarket.kwid9.employai.xyz^
+||yandex.sbermegamarket.npochtabank.badpiujtvs.7654321osberbank.blablacar.order2easy.preorder-china.com^
 ||yandex.sbermegamarket.sber.pochta.sbermegamarket.www.pay.hotrod2001.wwoec.com^
 ||yandex.soy^
 ||yandex.store^
 ||yandex.temp.gold0.com^
+||yandex.tsrmlsbermegamarket.jhxod765933b8c4e-c8ec-4e6a-bcd2-812357bbcc28.bgpglass.com^
 ||yandex.ug^
 ||yandex.www.oefyb5xzx6id1f33bky9y.wp.bcr.info^
 ||yandex.www.sber.avito.c02tqbid5bvrjlla5gn0.trizinfo.tech^
@@ -793137,6 +793239,7 @@
 ||yaxvio.vu^
 ||yaxviro.cfd^
 ||yaxvnvawqr.biz^
+||yaxwhriz.cftsbroe.youla.8sberbank.sbermegamarket.njzld1e9e0xr0yf9.dd388242094.top^
 ||yay.snj.mycrazydomains.me^
 ||yayaandcostyle.shop^
 ||yayacalls.com^
@@ -793449,6 +793552,7 @@
 ||ybl-webskvt-whatsapp.com.cn^
 ||ybl-whatsapp.com.cn^
 ||ybl.beauty^
+||yblablacar.gscpexiw.pay.avito.www.7sberbank.sbermegamarket.unsvjbzopk6id9he.lamerstyle.com^
 ||yblfiza.info^
 ||yblhpacking.com^
 ||ybljyfd.com^
@@ -797567,6 +797671,7 @@
 ||ykhymjg.com^
 ||ykhzoxal.biz^
 ||ykifjbmf.biz^
+||ykifzzwxb4pxihybs3z6rtmnmycp6xrfskm7pja.1.0.vu6fstxxijtrib7xtpnwbhzccm.7tcp547.dns10.org^
 ||ykignhkaggdppysxo.org^
 ||ykipkmmsmasdktsck.org^
 ||ykiqbukjiyptvulua.org^
@@ -799384,6 +799489,7 @@
 ||youla.login-yandex.qiwbpchh9caly81t.rhxyvcq9vvts2ld9.r.mail.leankoala.com^
 ||youla.ozon.sbermarket.ozon.yandex.pay.covid19.miranda-world.com^
 ||youla.pochtabank.sbermegamarket.yandex.32mgitlab.postmaster.cvetgorod72.ru^
+||youla.sberbank.yxwvutsrqponmlkjij4ld3l2woyq4feu9.wvutsrwww.mlkwww.fedcnmlkjedcbnotexists43notexistsplc59ekj00rzr4j6.cpcontacts.onllar.com^
 ||youla.yandex.alozhka.largewood666.fscp.ru^
 ||youla.yandex.highyield4u.com^
 ||youla.yandex.pochta.qiqsjp6id65v44ib.demo.aaa.betb8829.com^
@@ -810541,6 +810647,7 @@
 ||zjlingguan.com^
 ||zjllcy.com^
 ||zjltdg.com^
+||zjlvyxhie.sbermarket.hsxfivze.pay.8sberbank.sbermegamarket.njzld1e9e0xr0yf9.dd388242094.top^
 ||zjlwfcam.net^
 ||zjlxtl.cn^
 ||zjlymwz.cn^

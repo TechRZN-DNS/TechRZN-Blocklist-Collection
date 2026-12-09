@@ -1,6 +1,6 @@
 ! TechRZN - PHISHING
-! Stand: 09.12.2026 15:31 UTC
-! Eintraege: 151676
+! Stand: 09.12.2026 17:04 UTC
+! Eintraege: 151714
 
 ||0-1-x.16215785.xyz^
 ||0-1-x.26215785.xyz^
@@ -281,6 +281,7 @@
 ||10slotthailand.com^
 ||10thys5jkoo3.swjaxonfivs.xyz^
 ||10vor10.net^
+||111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com^
 ||11225544serviceaccountbussines.start.page^
 ||112932932398721112.lol^
 ||1130867761-doradztwo.storage.googleapis.com^
@@ -749,6 +750,7 @@
 ||22000verdcsarvecsd.com^
 ||2220875948-doradztwo.storage.googleapis.com^
 ||222133ww3.weebly.com^
+||2222222226363322webbbbmaillllllllautcatorueueu47747444000.s3.eu-central-3.ionoscloud.com^
 ||222srrr.weebly.com^
 ||22338.eu.cc^
 ||225.48.167.72.host.secureserver.net^
@@ -1429,6 +1431,7 @@
 ||456456354tter345634545tyh5258.blogspot.com^
 ||4565rrf677655676545tyh5258.blogspot.com^
 ||45676-tykp56.previewship.net^
+||45678989322webbmaillllllllllllllllllautcatorueueu4456743646464.s3.eu-central-3.ionoscloud.com^
 ||456gftre.com^
 ||457215.lat^
 ||4576441.top^
@@ -3232,6 +3235,16 @@
 ||9-205-251-140.cprapid.com^
 ||9-205-89-4.cprapid.com^
 ||9.tilitysupplements.date^
+||9000-firebase-bor-1781765840587.cluster-mwsteha33jfdowtvzffztbjcj6.cloudworkstations.dev^
+||9000-firebase-cloudstorage-1777303669425.cluster-thle3dudhffpwss7zs5hxaeu2o.cloudworkstations.dev^
+||9000-firebase-hv-1781765441869.cluster-cd3bsnf6r5bemwki2bxljme5as.cloudworkstations.dev^
+||9000-firebase-jin-1781591798124.cluster-fsmcisrvfbb5cr5mvra3hr3qyg.cloudworkstations.dev^
+||9000-firebase-link-1780823158578.cluster-wedahaehd5aywvfphtlyiyof4i.cloudworkstations.dev^
+||9000-firebase-mneeee-1780309173719.cluster-l2bgochoazbomqgfmlhuvdvgiy.cloudworkstations.dev^
+||9000-firebase-nnn-1781248092244.cluster-thle3dudhffpwss7zs5hxaeu2o.cloudworkstations.dev^
+||9000-firebase-ree-1781589806336.cluster-l2bgochoazbomqgfmlhuvdvgiy.cloudworkstations.dev^
+||9000-firebase-storage-1781018389150.cluster-r7kbxfo3fnev2vskbkhhphetq6.cloudworkstations.dev^
+||9000-firebase-verify-1781672856551.cluster-axf5tvtfjjfekvhwxwkkkzsk2y.cloudworkstations.dev^
 ||903619.eu.cc^
 ||90392101pfo4iu28.pics^
 ||904071.eu.cc^
@@ -3611,6 +3624,7 @@
 ||aa2000gpt.pro^
 ||aa8xgl.cfd^
 ||aaa-105662.square.site^
+||aaa222222222theeeennnnticatorserviceessfavvvvvvvvvvvvvvv.s3.eu-central-3.ionoscloud.com^
 ||aaaaaaaaaa.myportfolio.com^
 ||aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com^
 ||aaaciculumslicorices.info^
@@ -24383,6 +24397,7 @@
 ||amazon-revss.com^
 ||amazon-s3-file-uploads.webflow.io^
 ||amazon-section-opal.vercel.app^
+||amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site^
 ||amazon-slots.buzz^
 ||amazon-slots.digital^
 ||amazon-slots.rest^
@@ -48936,6 +48951,7 @@
 ||dwertipymagicmsr.blogspot.com^
 ||dwf71n.angeltoursandadventure.com^
 ||dwipainvest.store^
+||dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site^
 ||dwlka.live^
 ||dwocojjs.shop^
 ||dwood.pl^
@@ -52312,6 +52328,7 @@
 ||euvastz.eu.cc^
 ||euvastz.icu^
 ||euvic-connect-core.lovable.app^
+||euvicperformance-securesharedocument.securedocumentauthenticationrelay-sharedresourcesverification.workers.dev^
 ||euyoja.atmavidya.pl^
 ||euywhq.mkaffiliateinc.com^
 ||ev77dy.bestresortsoffers.com^
@@ -70963,6 +70980,7 @@
 ||interisser.cyou^
 ||interlarda.store^
 ||intermag-b.azurewebsites.net^
+||intermagsecuredportaldocumentauthorization-viaadobeaut.notifyesecuredocs-transcript-outlook-com-s-account.workers.dev^
 ||intermediate-rose-1wtaz7ft-dpa4315jvai5.edgeone.dev^
 ||intermediate-teal-eacnciiz-dprya6jlv8nx.edgeone.dev^
 ||intermiiediates.info^
@@ -80891,6 +80909,8 @@
 ||longchaxmp.shop^
 ||longchimneyfarmcottages.com^
 ||longfinancialplan.de^
+||longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id^
+||longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id^
 ||longhenrysmithllc.org^
 ||longiverzi.cyou^
 ||longkun100.com^
@@ -82206,6 +82226,7 @@
 ||m.sugumail.com^
 ||m.v-binance.com.cn^
 ||m.wtr5378.com^
+||m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site^
 ||m04s5t.statusbeam.autos^
 ||m0axqo.webwave.dev^
 ||m0bywatel.dane-login-pl.mobile^
@@ -84903,8 +84924,17 @@
 ||mihrimaheticaret.com^
 ||miil-ii482.eu.cc^
 ||miin.vercel.app^
+||mijn.overheid.berichtenbox.nl.bc1q3m3fkpat92gr7egdfdgj6286n46pjpkupd262s.psrsteels.com^
+||mijn.overheid.berichtenbox.nl.bc1q7pn5675dnc8js4nmmamj2f4ggxrqjk4sqkfpg5.psrsteels.com^
+||mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com^
 ||mijn.overheid.nl.bc1qd0tj9m0hul7xgsec50swz8myzkf4ukgu6j3urh.solucionatica.com.br^
 ||mijn.overheid.nl.bc1qpxjll7nf4fh96m6gztpdmyp8f03tt4mg0pwnpr.solucionatica.com.br^
+||mijn.overheid.nl.berichtenbox.bc1q67q5svx0t8r3vl4fy26qeycfv0tz58508ltvk7.querenciagrill.com.br^
+||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
+||mijn.overheid.nl.berichtenbox.l42j88pmqpu8u3kpp79u7apxylrdtdj5kp78nxym4296uec8xibj.luizmatoso.com.br^
+||mijn.overheid.nl.berichtenbox.services.kwi1f1q3vdcyxneqfiwfifts5uroqrpavwvhkg1k6monzla9ktv8.cbrmedical.com.br^
+||mijn.overheid.nl.berichtenbox.services.kwp7z384yrdou64sro4kufv3kaygbdx3jfg6wmufnjfaskeuvoz3.rutrainfo.com.br^
+||mijn.overheid.nl.swy4xogtru6ygy9ecuzauefkc3mprwtz1eejuys2dn5enmfkh9fx.rutrainfo.com.br^
 ||mijnburgerprofiel.documentatie.info^
 ||mijncards-service.com^
 ||mikacacaodelight.com^
@@ -87145,6 +87175,7 @@
 ||myschwarzapex.net^
 ||myschwarzapex.org^
 ||mysecurelink-attmail.pory.app^
+||mysharepoint-clickpacksecurefolderauth.securedocumentauthenticationrelay-sharedresourcesverification.workers.dev^
 ||myshlinki.site^
 ||myshoppinghub.shop^
 ||mysilbermarktgpt.com^
@@ -100163,7 +100194,10 @@
 ||paypal-password.blogspot.com^
 ||paypal-verify.vercel.app^
 ||paypal.auth-online-usershield.com^
+||paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com^
 ||paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu^
+||paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com^
+||paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com^
 ||paypal.com.us-cgi-bin.webscr-cmd-login-run.telar.cl^
 ||paypalcointrade.com^
 ||paypalcorp.blogspot.com^
@@ -106675,6 +106709,7 @@
 ||prioraffac.store^
 ||priorecapitanza.store^
 ||priority-data-teamreportsd2023.start.page^
+||prirodaperm.tdctrade.globaltradeplaza-prodottrading.multistrada.co.generacupy.sbs^
 ||prisevance-app.digital^
 ||prisevance-fr.com^
 ||prisevance-fr.pro^
@@ -115945,6 +115980,7 @@
 ||s92vej.krafttyshop.com^
 ||s9390.shop^
 ||s94l.fg6hfa.sbs^
+||s973454980238668645789827366497203975890547864598033674329.fra1.digitaloceanspaces.com^
 ||s9f.ev9wch.cfd^
 ||s9lm.r6uemr.casa^
 ||s9phow.glowracequarter.com^
@@ -117626,6 +117662,7 @@
 ||secure-anew-onlinepayee.com^
 ||secure-attmail-link.pory.app^
 ||secure-base.app^
+||secure-cezarysakowskianwimadobe.securedocumentauthenticationrelay-sharedresourcesverification.workers.dev^
 ||secure-check-murex.vercel.app^
 ||secure-checkupbusiness2026.netlify.app^
 ||secure-fav-page-priv.start.page^
@@ -150872,6 +150909,7 @@
 ||znqrnako.shop^
 ||znvvb.com^
 ||znwrp8.vampagram.com^
+||znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site^
 ||zo8rk16czno8jivr5i.pages.dev^
 ||zoaxiqdash.site^
 ||zobacz.rest^

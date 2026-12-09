@@ -20,14 +20,14 @@ Diese Übersicht dokumentiert die externen Datenquellen, die als **Eingabedaten 
 ## 🧭 Inhaltsverzeichnis <a name="toc"></a>
 
 1. [Hauptquellen im Überblick](#hauptquellen)
-2. [Zuordnung zu den 20 Kategorien & Quell-Dateien](#kategorien)
+2. [Zuordnung zu den 26 Kategorien & Quell-Dateien](#kategorien)
 3. [Whitelist-Quellen](#whitelist-quellen)
 
 ---
 
 ## 🌐 Hauptquellen im Überblick <a name="hauptquellen"></a>
 
-- **HaGeZi (`dns-blocklists`):** Umfangreiche, regelmäßig gepflegte DNS-Sperrlisten für Werbung, Tracking, Malware, Phishing, Betrug/Fakes, Umgehungen (Bypass) und Gerätelemetrie.
+- **HaGeZi (`dns-blocklists`):** Umfangreiche, regelmäßig gepflegte DNS-Sperrlisten für Werbung, Tracking, Malware, Ransomware, Phishing, Betrug/Fakes, Umgehungen (Bypass) und Gerätelemetrie.
 - **RPList:** Ergänzende DNS-Blocklist-Quelle, die deine Kategorien (insbesondere Werbung, Tracking, Betrug/Fake und Sicherheit) zusätzlich abdeckt und im Build bereinigt sowie dedupliziert wird.
 - **AdGuard-Listen (`AdguardTeam`):** Bewährte Open-Source-Filterlisten (u. a. *AdGuard DNS Filter*, *Base/Tracking/Spyware/Pop-up-Filter* sowie *CNAME-Tracker*-Listen unter GPL-3.0 / MIT).
 - **Eigene Einträge & Pflege:** Manuell gepflegte Domains und Anpassungen aus eigener Praxis und Community-Meldungen.
@@ -36,32 +36,38 @@ Diese Übersicht dokumentiert die externen Datenquellen, die als **Eingabedaten 
 
 ---
 
-## 📦 Zuordnung zu den 20 Kategorien & Quell-Dateien <a name="kategorien"></a>
+## 📦 Zuordnung zu den 26 Kategorien & Quell-Dateien <a name="kategorien"></a>
 
 Dein Python-Skript liest die jeweiligen Quell-URLs aus den `.raw`-Dateien unter `sources/` ein und schreibt die bereinigten Listen nach `blocklists/techrzn_<kategorie>.txt`:
 
 | Kategorie | Quell-Datei (`CATEGORIES`) | Ziel-Blockliste |
 |:----------|:---------------------------|:----------------|
 | `ads` | `sources/ads.raw` | `blocklists/techrzn_ads.txt` |
+| `affiliate` | `sources/affiliate.raw` | `blocklists/techrzn_affiliate.txt` |
 | `tracking` | `sources/tracking.raw` | `blocklists/techrzn_tracking.txt` |
+| `native_tracking` | `sources/native_tracking.raw` | `blocklists/techrzn_native_tracking.txt` |
+| `popups` | `sources/popups.raw` | `blocklists/techrzn_popups.txt` |
+| `bypass` | `sources/bypass.raw` | `blocklists/techrzn_bypass.txt` |
 | `malware` | `sources/malware.raw` | `blocklists/techrzn_malware.txt` |
+| `ransomware` | `sources/ransomware.raw` | `blocklists/techrzn_ransomware.txt` |
 | `phishing` | `sources/phishing.raw` | `blocklists/techrzn_phishing.txt` |
 | `threat_intel` | `sources/threat_intel.raw` | `blocklists/techrzn_threat_intel.txt` |
-| `fakeshops` | `sources/fakeshops.raw` | `blocklists/techrzn_fakeshops.txt` |
-| `gambling` | `sources/gambling.raw` | `blocklists/techrzn_gambling.txt` |
+| `dnsbunker` | `sources/dnsbunker.raw` | `blocklists/techrzn_dnsbunker.txt` |
+| `nrd` | `sources/newly_registered_domains.raw` | `blocklists/techrzn_nrd.txt` |
+| `squatting` | `sources/squatting.raw` | `blocklists/techrzn_squatting.txt` |
+| `dyn_dns` | `sources/dyn_dns.raw` | `blocklists/techrzn_dyn_dns.txt` |
+| `ips` | `sources/ips.raw` | `blocklists/techrzn_ips.txt` |
+| `fraud` | `sources/fraud.raw` | `blocklists/techrzn_fraud.txt` |
 | `crypto` | `sources/techrzn-crypto.raw` | `blocklists/techrzn_crypto.txt` |
-| `dating` | `sources/dating.raw` | `blocklists/techrzn_dating.txt` |
 | `spam` | `sources/spam.raw` | `blocklists/techrzn_spam.txt` |
 | `spam_tlds` | `sources/spam-tlds-adblock.raw` | `blocklists/techrzn_spam_tlds.txt` |
 | `fake_science` | `sources/fake_science.raw` | `blocklists/techrzn_fake_science.txt` |
-| `bypass` | `sources/bypass.raw` | `blocklists/techrzn_bypass.txt` |
-| `native_tracker` | `sources/native_tracker.raw` | `blocklists/techrzn_native_tracker.txt` |
-| `popups` | `sources/popups.raw` | `blocklists/techrzn_popups.txt` |
-| `domain_squatting` | `sources/domain_squatting.raw` | `blocklists/techrzn_domain_squatting.txt` |
 | `jugendschutz` | `sources/jugendschutz.raw` | `blocklists/techrzn_jugendschutz.txt` |
-| `nrd` | `sources/newly_registered_domains.raw` | `blocklists/techrzn_nrd.txt` |
 | `nsfw` | `sources/nsfw.raw` | `blocklists/techrzn_nsfw.txt` |
-| `dnsbunker` | `sources/dnsbunker.raw` | `blocklists/techrzn_dnsbunker.txt` |
+| `gambling` | `sources/gambling.raw` | `blocklists/techrzn_gambling.txt` |
+| `dating` | `sources/dating.raw` | `blocklists/techrzn_dating.txt` |
+| `social` | `sources/social.raw` | `blocklists/techrzn_social.txt` |
+| `piracy` | `sources/piracy.raw` | `blocklists/techrzn_piracy.txt` |
 
 > **Praxis-Tipp:** Sobald du die exakten Raw-URLs von HaGeZi, RPList und AdGuard in deine `sources/*.raw`-Dateien einträgst, kannst du dieselben URLs in dieser `SOURCES.md` zusätzlich auflisten, damit jeder nachvollziehen kann, welche spezifischen Listen pro Kategorie genutzt werden.
 

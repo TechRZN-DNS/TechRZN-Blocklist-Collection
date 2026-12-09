@@ -1,6 +1,6 @@
 name: "🚀 TechRZN Master Build"
 
-on: push: branches: - main paths: - "sources/" - "manual_sources/" - "scripts/**" - "build.py" - "requirements.txt" - "scripts/requirements.txt" - ".github/workflows/master_build.yml" schedule: # Täglich um 03:30 UTC (04:30 CET / 05:30 CEST) - cron: "30 3 * * *" workflow_dispatch:
+on: push: branches: - main paths: - "sources/" - "manual_sources/" - "scripts/**" - "build.py" - "requirements.txt" - "scripts/requirements.txt" - ".github/workflows/master_build.yml" schedule: - cron: "30 3 * * *" workflow_dispatch:
 
 concurrency: group: master-build-${{ github.ref }} cancel-in-progress: false
 

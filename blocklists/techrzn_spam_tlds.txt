@@ -1,6 +1,6 @@
 ! TechRZN - SPAM_TLDS
-! Stand: 09.12.2026 18:13 UTC
-! Eintraege: 442
+! Stand: 09.12.2026 18:21 UTC
+! Eintraege: 441
 
 ||actor^
 ||africa^
@@ -77,7 +77,6 @@
 ||diy^
 ||dog^
 ||download^
-||dpdns.org^
 ||eco^
 ||energy^
 ||engineer^

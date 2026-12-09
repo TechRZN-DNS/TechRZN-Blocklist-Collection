@@ -1,6 +1,6 @@
 ! TechRZN - BYPASS
-! Stand: 09.12.2026 18:13 UTC
-! Eintraege: 15581
+! Stand: 09.12.2026 18:21 UTC
+! Eintraege: 15539
 
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
@@ -893,7 +893,6 @@
 ||aceandroid.com^
 ||aceaox.com^
 ||aceaox.net^
-||aceapple.com^
 ||aceastrill.com^
 ||aceate.net^
 ||aceauroraapp.com^
@@ -1616,7 +1615,6 @@
 ||alyus.geri.vip^
 ||amandahugnkiss.org^
 ||amazingtechno.com^
-||amazonka7.ru^
 ||amber-fox-bakery.com^
 ||ambervpn.ru^
 ||americanvpn.org^
@@ -1787,15 +1785,9 @@
 ||app77.org^
 ||appart.yoannchappaz.best^
 ||applaudslow.com^
-||apple-fun.ru^
 ||apple11.nowhearthis.co.uk^
-||apple8.dnsdyn.net^
-||applegame.xyz^
-||appleicloud.anondns.net^
 ||appleiosfree.com^
-||appleishealthy.duckdns.org^
 ||appleproxy.com^
-||applevpnapp.com^
 ||application-vpnzo.com^
 ||applied-privacy.net^
 ||approachproxy.xyz^
@@ -1961,7 +1953,6 @@
 ||avovpn.com^
 ||avovpn.guru^
 ||avovpn.live^
-||avovpn.lol^
 ||avovpn.net^
 ||avovpn.quest^
 ||avovpn.site^
@@ -2138,9 +2129,7 @@
 ||bebravpn-app.cyou^
 ||bebravpn-app.space^
 ||bebravpn-ru.com^
-||bebravpn.biz^
 ||bebravpn.blog^
-||bebravpn.lol^
 ||bebravpn.mom^
 ||bebravpn.online^
 ||bebravpn.pro^
@@ -2201,7 +2190,6 @@
 ||bestanycast.com^
 ||bestaox.com^
 ||bestapexlegends.com^
-||bestapple.net^
 ||bestasgame.com^
 ||bestastrill.com^
 ||bestateapp.com^
@@ -2336,7 +2324,6 @@
 ||bestpartyanimals.com^
 ||bestpojieban.com^
 ||bestprivate.net^
-||bestproxy.xyz^
 ||bestpubg.com^
 ||bestpure.net^
 ||bestqifei.com^
@@ -2385,7 +2372,6 @@
 ||bestveee.com^
 ||bestvpn.help^
 ||bestvpn.org^
-||bestvpniraq.com^
 ||bestvpnprovider.info^
 ||bestvpnrating.com^
 ||bestvpnserver.com^
@@ -3084,7 +3070,6 @@
 ||clashvpn.org^
 ||clashx.org^
 ||clashxpro.org^
-||clashzz.com^
 ||class.desmos.live.cdn.cloudflare.net^
 ||classes.ipv64.net^
 ||classicoo.site^
@@ -3160,7 +3145,6 @@
 ||clouduhtpv.info^
 ||cloudupco.com^
 ||cloudvpn.ai^
-||cloudvpnode.space^
 ||cluster-0.gac.edu^
 ||cluster-1.gac.edu^
 ||clusters.run^
@@ -3902,7 +3886,6 @@
 ||dabeeyow.duckdns.org^
 ||dabmix.com^
 ||dac0miaxap05t.cloudfront.net^
-||daddyproxy.com^
 ||daemonhunt.no-ip.org^
 ||dagecloud.com^
 ||dageyun.com^
@@ -5182,7 +5165,6 @@
 ||dns.zui.lol^
 ||dns.zyxienn.fun^
 ||dns.zzuhacker.cn^
-||dns0.eu^
 ||dns0.permafrostmiami.com^
 ||dns0.tardishost.ru^
 ||dns01.almir1904.eu^
@@ -5338,7 +5320,6 @@
 ||doandroid.net^
 ||doanycast.com^
 ||doaox.com^
-||doapple.net^
 ||doastrill.com^
 ||doate.net^
 ||doauapp.com^
@@ -5689,7 +5670,6 @@
 ||dotunnel.cloud^
 ||dotunnel.net^
 ||dotunnel.pro^
-||dotunnel.xyz^
 ||dotunnel005.com^
 ||doturbo.net^
 ||dotvpn.com^
@@ -5770,7 +5750,6 @@
 ||drift.heronglade.space^
 ||driftvibe.cfd^
 ||driftwoodroasters.coffee^
-||drinksnucleus.com^
 ||dripjub.com^
 ||drive.sparks.ddns-ip.net^
 ||drkcloud.ddns.net^
@@ -6124,7 +6103,6 @@
 ||eeeb.loan^
 ||eelrare.com^
 ||eepresearch.org^
-||efcloudvpn.com^
 ||effuz.cn^
 ||eglobaleducation.com^
 ||egorovna.su^
@@ -6213,7 +6191,6 @@
 ||erwancloud.info^
 ||erxikjr.com^
 ||es-ma.foxyfy.net^
-||es-proxy.com^
 ||esantion.info^
 ||esbdgef.com^
 ||esel.stusta.mhn.de^
@@ -6239,7 +6216,6 @@
 ||evaronet.com^
 ||evavpn.app^
 ||evavpn.com^
-||evavpn.help^
 ||evavpn.io^
 ||evavpn.lol^
 ||evavpn.net^
@@ -6283,7 +6259,6 @@
 ||express-vpn.biz^
 ||express-vpn.co^
 ||express-vpn.com^
-||express-vpn.lol^
 ||expressapisv2.net^
 ||expressjsq.com^
 ||expressvpn.com^
@@ -6317,7 +6292,6 @@
 ||f32300004fb97f8fbcfb805500b8492a1808d4f2.com^
 ||f3556fm3o524m9.com^
 ||f3vpn.homes^
-||f3vpn.mom^
 ||f3vpn.net^
 ||f43f8e0a28eef7e7ff0abf8669dfa203f59a6776.com^
 ||f4ckdns.dl4mt.dev^
@@ -6693,7 +6667,6 @@
 ||filterbypass.me^
 ||fimkayandisuck.info.north-kazakhstan.su.cdn.cloudflare.net^
 ||fin1.avalika.pro^
-||finalbreaths.xyz^
 ||finalgo.app^
 ||finalgo.dev^
 ||finch.heronglade.space^
@@ -7152,7 +7125,6 @@
 ||getkaring.org^
 ||getlantern.org^
 ||getlantern.org.s3-website-us-east-1.amazonaws.com^
-||getmalus.cn^
 ||getmalus.com^
 ||getmalus.net^
 ||getmdl.io^
@@ -7441,7 +7413,6 @@
 ||gultrjaus.autos^
 ||gulusdental.com^
 ||gumm.org^
-||gummydummy.xyz^
 ||guoguocloud.com^
 ||guqsq.com^
 ||guruvpn.com^
@@ -7480,7 +7451,6 @@
 ||habd.me^
 ||hack-in-sms.renaceracs.xyz^
 ||hacker-from-sms.renaceracs.xyz^
-||hackkcah.com^
 ||hades001.spv.gg^
 ||haffnetworkam.com^
 ||haffnetworkat.com^
@@ -7518,7 +7488,6 @@
 ||happ-proxy.biz^
 ||happ-vpn.me^
 ||happ.su^
-||happproxya.com^
 ||happy-bean-roastery.com^
 ||happydata.info^
 ||happykuailian.com^
@@ -7613,7 +7582,6 @@
 ||hermesproxies.com^
 ||heroproxy.com^
 ||herovpn.blog^
-||herovpn.help^
 ||herzan.xyz^
 ||herzin.xyz^
 ||herzon.xyz^
@@ -7634,7 +7602,6 @@
 ||hi-91.com^
 ||hi-abc.net^
 ||hi-android.com^
-||hi-apple.com^
 ||hi-ate.com^
 ||hi-au.com^
 ||hi-bluewhale.com^
@@ -7864,7 +7831,6 @@
 ||hisuper.net^
 ||hit-proxy.com^
 ||hit-vpn.com^
-||hit-vpn.help^
 ||hit-vpn.net^
 ||hitian.me^
 ||hitproxy.homes^
@@ -8074,7 +8040,6 @@
 ||httpdns.c.163.com^
 ||httpdns.cctv.com^
 ||httpdns.danuoyi.tbcache.com^
-||httpdns.ocloud.heytapmobi.com^
 ||httpdns.zhihu.com^
 ||httpdns.zybang.com^
 ||httpdnsmultiapi.meituan.com^
@@ -8282,7 +8247,6 @@
 ||installvpn.com^
 ||instant-vpn.com^
 ||instant.unibutton.com^
-||insteadvpn.co.cc^
 ||insuredvpn.com^
 ||intactvpn.xyz^
 ||intego.com^
@@ -11029,7 +10993,6 @@
 ||pihole3.hoerli.net^
 ||pihole4.hoerli.net^
 ||pilor.net^
-||pineappled.org^
 ||pingbeehive.com^
 ||pingbi.xyz^
 ||pingguovpn.com^
@@ -11943,7 +11906,6 @@
 ||rezerofanbase.com^
 ||rf4.forestberrypi.com^
 ||rf425d-8080.csb.app^
-||rfastvpn.co.cc^
 ||rfd5t6yhthgyfdrrtdfgh.vercel.app^
 ||rfnprotection.uk^
 ||rfoncizw.com^
@@ -12304,7 +12266,6 @@
 ||securly.com.jackietian.com^
 ||securly.mom^
 ||securlypro.site^
-||secvpnproxy.co.cc^
 ||sedlink.online^
 ||seed.st^
 ||seed4.me^
@@ -14182,7 +14143,6 @@
 ||vpn-naruzhu.online^
 ||vpn-planetvpn.net^
 ||vpn-private.net^
-||vpn-proxies.co.cc^
 ||vpn-proxy-api.rovelin.workers.dev^
 ||vpn-proxy-maot.onrender.com^
 ||vpn-ru-msk.pakharenko.ru^
@@ -14415,7 +14375,6 @@
 ||vpnlyru.com^
 ||vpnlyru.net^
 ||vpnlyrus.com^
-||vpnmailvista.co.cc^
 ||vpnmanager.help^
 ||vpnmaster.co^
 ||vpnmaster.com^
@@ -14445,7 +14404,6 @@
 ||vpnnow.info^
 ||vpnnpc.com^
 ||vpnobratno.info^
-||vpnofanti.co.cc^
 ||vpnofferz.com^
 ||vpnoffice.co.cc^
 ||vpnogon.com^

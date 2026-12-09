@@ -1,6 +1,6 @@
 ! TechRZN - SQUATTING
-! Stand: 09.12.2026 18:13 UTC
-! Eintraege: 1495753
+! Stand: 09.12.2026 18:21 UTC
+! Eintraege: 1495420
 
 ||0-applepay.t-access.com^
 ||00-hole.net^
@@ -354,7 +354,6 @@
 ||10278-apple.com^
 ||1028-apple.com^
 ||1029-apple.com^
-||10298-apple.com^
 ||10299-apple.com^
 ||102appleton.ph^
 ||103-applefibernet.com.com.mx^
@@ -410,7 +409,6 @@
 ||1178-apple-butter-road.etaleem.pk^
 ||11apple.com^
 ||11apple.ru^
-||11apple.top^
 ||11appleby.ca^
 ||11apples.umerbinkhattaab.com^
 ||11atgpt.com^
@@ -570,7 +568,6 @@
 ||187610321notexistsnotexistszclquamazon.com.deni.do^
 ||187610amazoniani.comhtmail.comune.animallog.com.br^
 ||187654321notexistsnotexistszclquamazon.com.deni.do^
-||188162-apple.com^
 ||188jili-amazon-login.com.ph^
 ||188jiliamazon-login.com.ph^
 ||189z5tla-appleid.pages.dev^
@@ -1140,7 +1137,6 @@
 ||1zure.com^
 ||1zwdans1-appleid.pages.dev^
 ||2-amazonaws.com^
-||2-amazones.com^
 ||2-apple-1.com^
 ||2-apple-rock-rd.cstonecompany.com^
 ||2-apple.com^
@@ -1293,7 +1289,6 @@
 ||24thapplea.skripsa.shop^
 ||24thapplec.skripsa.shop^
 ||24thappled.skripsa.shop^
-||24x7-apple-helpline.pages.dev^
 ||24x7-apples-customer-service-help.pages.dev^
 ||24x7-apples-help-line-kil.pages.dev^
 ||24x7-apples-help-line.pages.dev^
@@ -2557,7 +2552,6 @@
 ||6yslge43wwwcopzdadidasizuixinzuqiuxie.internetpraxis.at^
 ||6z5uz1oqwkut-signinappleidverify.mymeriva.com^
 ||7-amazon-login.com.ph^
-||7-apple.com^
 ||7-apples.com^
 ||7-dapplewood-road.orbitbkash.link^
 ||7-eleven-amazon-login.com.ph^
@@ -4065,7 +4059,6 @@
 ||aapi-myamazon.com.ph^
 ||aapjh365apple.workers.dev^
 ||aapodiscounter.de^
-||aapple-9qu.pages.dev^
 ||aapple-account-notification.ph^
 ||aapple-com.pages.dev^
 ||aapple-studio.ru^
@@ -4088,7 +4081,6 @@
 ||aapple.me^
 ||aapple.online^
 ||aapple.online.peeacock.online^
-||aapple.pages.dev^
 ||aapple.ph^
 ||aapple.pro^
 ||aapple.reboozt.dk^
@@ -4146,10 +4138,8 @@
 ||aapples.net^
 ||aappleschool.ru^
 ||aapplespa.ph^
-||aapplesss-support.pages.dev^
 ||aapplet.ph^
 ||aappletart.com^
-||aappleteamcommunitysupport.pages.dev^
 ||aappletrees.workers.dev^
 ||aapplex.com^
 ||aapplexam.com^
@@ -4220,7 +4210,6 @@
 ||abakedapplepie.com^
 ||abalone-pineapple.workers.dev^
 ||abamazon.com^
-||abamazonpaymentbillsamazonmemmbersbillscsme.129-121-117-207.cpanel.site^
 ||abandonapple.com^
 ||abandonedapple.com^
 ||abandonedapplefarm.com^
@@ -4600,6 +4589,7 @@
 ||abstracapple.adm-ch-mobile-fsm.in.mbcp.cloud^
 ||abstracapple.adm-ch-mobile-fsm.pr.mbcp.cloud^
 ||abstractappledesign.com^
+||absurdapple.com^
 ||abswers.com^
 ||abtma-apples.pages.dev^
 ||abu-apple-789.direct.quickconnect.cn^
@@ -4835,7 +4825,6 @@
 ||account-confirm-verification-amazon-sign14.com.ph^
 ||account-disable-paymentidapple.com.ph^
 ||account-id-apple.com^
-||account-idapplewebs.com^
 ||account-ladestileriadeamazonico.ph^
 ||account-login-amazon.ph^
 ||account-login-verifyidentity-case-id0310apple.ph^
@@ -4884,7 +4873,6 @@
 ||accountapple.ph^
 ||accountapple.top^
 ||accountapple.wayankoster.com^
-||accountappleidcolombiacheck.com^
 ||accountapplein-japan.bid^
 ||accountconfirm-amazon.ph^
 ||accountes-apple.com^
@@ -4927,7 +4915,6 @@
 ||accountsamazoncapital.com.ph^
 ||accountserviceappleid.ph^
 ||accountsignin-amazon-secure.20-169-82-185.cpanel.site^
-||accountstatus-apple.com^
 ||accountupdate-amazon.kshbks.ph^
 ||accountverification-amazon.ph^
 ||accountverify-appleid-apple.ph^
@@ -4940,6 +4927,7 @@
 ||ace9apple.direct.quickconnect.to^
 ||aceamazonia.com.br^
 ||aceamazons.ph^
+||aceapple.com^
 ||aceapplefarm.ph^
 ||aceapples.com^
 ||aceapplesex.workers.dev^
@@ -4994,6 +4982,7 @@
 ||aciidas.com^
 ||aciidas.de^
 ||aciobe.com^
+||ack.com^
 ||ackerapple.com^
 ||ackyaewt-appleid.pages.dev^
 ||acl0be.com^
@@ -5814,13 +5803,11 @@
 ||adidas-campmap.choreograph.com^
 ||adidas-campus-cms.d-art-digital.dev^
 ||adidas-campus-sale.ru^
-||adidas-campus.at^
 ||adidas-campus.co.at^
 ||adidas-campus.com.de^
 ||adidas-campus.com.mx^
 ||adidas-campus.com.ph^
 ||adidas-campus.com.se^
-||adidas-campus.de^
 ||adidas-campus.dk^
 ||adidas-campus.it^
 ||adidas-campus.ph^
@@ -5913,7 +5900,6 @@
 ||adidas-dhl.biz.ua^
 ||adidas-dhl.com.ph^
 ||adidas-dilaconference.com.ph^
-||adidas-discountshop.com^
 ||adidas-disneyplus.ph^
 ||adidas-dlscord.ph^
 ||adidas-docusign.com.ph^
@@ -5975,7 +5961,6 @@
 ||adidas-fnbb.com.ph^
 ||adidas-footballpartapwin.com.ph^
 ||adidas-footwear-servicing-platform.com^
-||adidas-footwears.club^
 ||adidas-ford.ph^
 ||adidas-foreversport.natestowym.pl^
 ||adidas-formspree.ph^
@@ -5993,6 +5978,7 @@
 ||adidas-gazelle.com.se^
 ||adidas-gazelle.de^
 ||adidas-gazelle.es^
+||adidas-gazelle.fr^
 ||adidas-gazelle.it^
 ||adidas-gazelle.ph^
 ||adidas-gazelle.ro^
@@ -6025,7 +6011,6 @@
 ||adidas-global.zendesk.com^
 ||adidas-global1748166418.zendesk.com^
 ||adidas-global1762814526.zendesk.com^
-||adidas-globals.com^
 ||adidas-gloro-ag.ph^
 ||adidas-glovoapp.com.ph^
 ||adidas-gmbh.com^
@@ -6088,7 +6073,6 @@
 ||adidas-haveibeenpwned.com.ph^
 ||adidas-haveibeenpwned.ph^
 ||adidas-hd.ph^
-||adidas-hd.xyz^
 ||adidas-help-capitecbank.com.ph^
 ||adidas-help-ing.com.ph^
 ||adidas-help-ingdirect.com.ph^
@@ -6096,7 +6080,6 @@
 ||adidas-help.com.ph^
 ||adidas-herzogenaurach.de^
 ||adidas-hi.com.ph^
-||adidas-hiring.com^
 ||adidas-hiring.ph^
 ||adidas-hk.clapturecreative.com^
 ||adidas-hm.ph^
@@ -6280,7 +6263,6 @@
 ||adidas-mufg-allegrowww.com.ph^
 ||adidas-mufg-klm.com.ph^
 ||adidas-musorekb.com.ph^
-||adidas-mx.club^
 ||adidas-myamazon.com.ph^
 ||adidas-myamazon.ph^
 ||adidas-myhermes.ph^
@@ -6356,7 +6338,6 @@
 ||adidas-originals-blo.bbaiporuourbelove.com^
 ||adidas-originals-schuh.digitalmakers.de^
 ||adidas-originals.com^
-||adidas-originals.com.de^
 ||adidas-originals.com.es^
 ||adidas-originals.com.ph^
 ||adidas-originals.com.se^
@@ -6482,7 +6463,6 @@
 ||adidas-samba.com.se^
 ||adidas-samba.cz^
 ||adidas-samba.de^
-||adidas-samba.es^
 ||adidas-samba.ph^
 ||adidas-samba.ro^
 ||adidas-sambas.it^
@@ -6556,7 +6536,6 @@
 ||adidas-spf-footb-1.geco.com.hk^
 ||adidas-sport-eyewear-clippings4562.mmbsy.be^
 ||adidas-sport-eyewear.echoscomm.com^
-||adidas-sport.club^
 ||adidas-sport.pl^
 ||adidas-sport.shop^
 ||adidas-sporteyewear.com^
@@ -6586,6 +6565,7 @@
 ||adidas-superstar.com^
 ||adidas-superstar.com.ar^
 ||adidas-superstar.de^
+||adidas-superstar.fr^
 ||adidas-superstar.nl^
 ||adidas-superstar.pages.dev^
 ||adidas-superstar.ru^
@@ -6631,7 +6611,6 @@
 ||adidas-training.ph^
 ||adidas-training.rest^
 ||adidas-transfer.agentur-triebwerk.de^
-||adidas-trefoil.com^
 ||adidas-try.swan.so^
 ||adidas-tsn.store^
 ||adidas-tt.com^
@@ -6713,6 +6692,7 @@
 ||adidas-yeezy.com.co^
 ||adidas-yeezy.com.mx^
 ||adidas-yeezy.de^
+||adidas-yeezy.fr^
 ||adidas-yeezy.org^
 ||adidas-yeezy.se^
 ||adidas-yeezyboost.com^
@@ -6854,7 +6834,6 @@
 ||adidas.creativedock.cloud^
 ||adidas.crud.pe^
 ||adidas.crud.uz^
-||adidas.csicompasstest.com^
 ||adidas.ctx.dev.br^
 ||adidas.cventevents.com^
 ||adidas.cvicte.sk^
@@ -7544,7 +7523,6 @@
 ||adidasbenefitsca.com^
 ||adidasbenesport.cz^
 ||adidasbenifits.com^
-||adidasbestbuys.com^
 ||adidasbestplayer.f1rstcomm.com^
 ||adidasbestplayers.com.ph^
 ||adidasbests.com^
@@ -7639,7 +7617,6 @@
 ||adidascampusgrau.de^
 ||adidascampusgreece.com^
 ||adidascampushop.com^
-||adidascampushrvatska.com^
 ||adidascampusnederland.com^
 ||adidascampusnorge.com^
 ||adidascampusportugal.com^
@@ -7668,7 +7645,6 @@
 ||adidascap.ourgiftcards.com^
 ||adidascard.com^
 ||adidascards.ca^
-||adidascards.com^
 ||adidascareer.com^
 ||adidascareeraccess.com^
 ||adidascareercenter.com^
@@ -7802,7 +7778,6 @@
 ||adidascrazy.us.com^
 ||adidascrazyexplosive.us.com^
 ||adidascrazylightboostchaussures.org.ph^
-||adidascreatecareer.info^
 ||adidascreatefuture.info^
 ||adidascreatefuture.online^
 ||adidascreator.farm^
@@ -7936,7 +7911,6 @@
 ||adidasfindcareer.info^
 ||adidasfindcareer.online^
 ||adidasfindtalent.com^
-||adidasfindtalent.info^
 ||adidasfindtalent.online^
 ||adidasfindthecontract.com^
 ||adidasfinishlinemeeting2016.ph^
@@ -7948,6 +7922,7 @@
 ||adidasflipflops-us.pages.dev^
 ||adidasflipflops.us^
 ||adidasflutterwave.com.ph^
+||adidasfluxpascher.fr^
 ||adidasfnb.com.ph^
 ||adidasfoodiedelights.com.ph^
 ||adidasfootball-jfa2024-campaign.com^
@@ -7979,8 +7954,6 @@
 ||adidasg.ph^
 ||adidasgameday11.com^
 ||adidasgames.com^
-||adidasgarantibbva.com.ph^
-||adidasgarantibbva.ph^
 ||adidasgazelle-ireland.com^
 ||adidasgazelle-portugal.com^
 ||adidasgazelle-xyz.pages.dev^
@@ -8043,12 +8016,10 @@
 ||adidasgroupretailjobs.com^
 ||adidasgroupschedule.com^
 ||adidasgrowcareer.info^
-||adidasgrowpath.info^
 ||adidasgrowpath.online^
 ||adidasgrowpeople.info^
 ||adidasgrowpeople.online^
 ||adidasgrowthcareers.com^
-||adidasgrowwithus.info^
 ||adidasgrun.org.ph^
 ||adidasgymnastics.com.ph^
 ||adidasgymnastics.ph^
@@ -8091,7 +8062,6 @@
 ||adidashiringportal.com^
 ||adidashiringteam.com^
 ||adidashiringteam.info^
-||adidashiringteam.online^
 ||adidashoc.jam.com.pe^
 ||adidashockey.com.au^
 ||adidashoe.shop^
@@ -8319,7 +8289,6 @@
 ||adidasjeremyscott.de^
 ||adidasjeremyscott.in.net^
 ||adidasjeremyscottdeutschland.bligoo.de^
-||adidasjeremyscotte.com^
 ||adidasjeremyscottwings.com^
 ||adidasjerseycup.footdistrict.com^
 ||adidasjfg.com^
@@ -8327,7 +8296,6 @@
 ||adidasjob.com^
 ||adidasjobaxis.com^
 ||adidasjobengine.com^
-||adidasjobfinder.info^
 ||adidasjobfleet.com^
 ||adidasjobhub.com^
 ||adidasjobinside.info^
@@ -8339,7 +8307,6 @@
 ||adidasjogo.cc^
 ||adidasjohnwall2men.com^
 ||adidasjointeam.info^
-||adidasjointeam.online^
 ||adidasjoinus.com^
 ||adidasjoomla.xyz^
 ||adidasjornada.com.br^
@@ -8422,7 +8389,6 @@
 ||adidasmania.cz^
 ||adidasmaratonbuenosaires.com.ar^
 ||adidasmaroc.ph^
-||adidasmaroc.shop^
 ||adidasmask.com^
 ||adidasmata.pl^
 ||adidasmattress.ph^
@@ -8439,7 +8405,6 @@
 ||adidasmicrosoft.biz.ua^
 ||adidasmix.com^
 ||adidasmk-br.com^
-||adidasmk.bet^
 ||adidasmk.vip^
 ||adidasmk0.com^
 ||adidasmk06.com^
@@ -8490,9 +8455,6 @@
 ||adidasneo.opensource.cc^
 ||adidasneo.org.uk^
 ||adidasneo.torrentcounter.eu^
-||adidasneoclearance.online^
-||adidasneodiscount.online^
-||adidasneosneakers.online^
 ||adidasneosneakers.site^
 ||adidasneousa.online^
 ||adidasnescafe.biz.ua^
@@ -8508,7 +8470,6 @@
 ||adidasnewjourney.online^
 ||adidasnews.dlsb.eu^
 ||adidasnewsstream.com^
-||adidasnewstart.info^
 ||adidasnewzealand.com.ph^
 ||adidasnewzealand.mil.ph^
 ||adidasnewzealand.net.ph^
@@ -8516,7 +8477,6 @@
 ||adidasnextcareer.com^
 ||adidasnextcareer.info^
 ||adidasnextcareer.online^
-||adidasnextchapter.info^
 ||adidasnextchapter.online^
 ||adidasnextgeneration.euroleaguebasketball.com^
 ||adidasnextjourney.info^
@@ -8602,7 +8562,6 @@
 ||adidasoficial.com.br^
 ||adidasoficial.online^
 ||adidasoficialsumut.shop^
-||adidasols.biz^
 ||adidasolsale.com^
 ||adidasolympicit.info^
 ||adidasomsk.ru^
@@ -8616,7 +8575,6 @@
 ||adidasonlineshop.us.com^
 ||adidasonmars.com^
 ||adidasopenfuture.info^
-||adidasopenfuture.online^
 ||adidasopensea.com.ph^
 ||adidasopfc.co.za^
 ||adidasopportunities.com^
@@ -8932,7 +8890,6 @@
 ||adidassamba-uae.ph^
 ||adidassamba-uk.com^
 ||adidassamba-xyz.pages.dev^
-||adidassamba.at^
 ||adidassamba.co.at^
 ||adidassamba.co.no^
 ||adidassamba.com^
@@ -8963,7 +8920,6 @@
 ||adidassambas.com^
 ||adidassambaschweiz.com^
 ||adidassambaside.pages.dev^
-||adidassambaslovenija.com^
 ||adidassambasuomi.com^
 ||adidassambauk.com^
 ||adidassambauruguay.com^
@@ -9037,7 +8993,6 @@
 ||adidasshoesfr.com^
 ||adidasshoeshop.com^
 ||adidasshoesonline.com^
-||adidasshoesonline.shop^
 ||adidasshoesoutlet.in.net^
 ||adidasshoesoutlet.shop^
 ||adidasshoesoutlet.us.org^
@@ -9086,7 +9041,6 @@
 ||adidasslershoes.com^
 ||adidassleva.cz^
 ||adidasslides.in.net^
-||adidasslovenia.com^
 ||adidasslovenijashop.com.ph^
 ||adidasslovensko.top^
 ||adidassnapchat.com.ph^
@@ -9181,7 +9135,6 @@
 ||adidassportswear.ru^
 ||adidasspotify.biz.ua^
 ||adidasspringblade.info^
-||adidasspringbladediscount.site^
 ||adidasss-banggg.pages.dev^
 ||adidasssale-official.com^
 ||adidassseb.com.ph^
@@ -9209,7 +9162,6 @@
 ||adidasstore.md^
 ||adidasstore.net^
 ||adidasstore.us.org^
-||adidasstore.xyz^
 ||adidasstore7.ir^
 ||adidasstorebelgique.be^
 ||adidasstoreonline.us.com^
@@ -9240,7 +9192,6 @@
 ||adidassuperstar.us.org^
 ||adidassuperstar2.site^
 ||adidassuperstar2shoes.us^
-||adidassuperstar80suk.site^
 ||adidassuperstardamen-de.pages.dev^
 ||adidassuperstardamen.de^
 ||adidassuperstarforyou.battery.cam^
@@ -9258,7 +9209,6 @@
 ||adidast.com^
 ||adidast.com.ph^
 ||adidast.de^
-||adidastaekwondo.site^
 ||adidastaiwan.com^
 ||adidastakashimaya.com^
 ||adidastakeaway.it^
@@ -9276,7 +9226,6 @@
 ||adidastalentportal.com^
 ||adidastalentpulse.com^
 ||adidastalents.com^
-||adidastalentspace.info^
 ||adidastalentspace.online^
 ||adidastalentstream.com^
 ||adidastalentvault.com^
@@ -9324,7 +9273,6 @@
 ||adidastore.co.uk^
 ||adidastore.ph^
 ||adidastore.torrenz2.eu^
-||adidastorsionforsale.site^
 ||adidastoto.com^
 ||adidastoto.net^
 ||adidastr.eviview.com^
@@ -9380,7 +9328,6 @@
 ||adidasultra.shop^
 ||adidasultra.us.com^
 ||adidasultraboost.battery.cam^
-||adidasultraboost.com^
 ||adidasultraboost.doodlekit.com^
 ||adidasultraboost.in.net^
 ||adidasultraboost.nl^
@@ -9390,7 +9337,6 @@
 ||adidasultraboost.us.org^
 ||adidasultraboost.vwxyz.mixh.jp^
 ||adidasultraboost2.com^
-||adidasultraboostdiscount.site^
 ||adidasultraboostolympic.us^
 ||adidasultraboostshoes.us.com^
 ||adidasultraboostwhite.com^
@@ -9458,6 +9404,7 @@
 ||adidaswatchreviews.com.ph^
 ||adidaswayforward.info^
 ||adidaswd.com^
+||adidasweb.fr^
 ||adidasweb.pages.dev^
 ||adidasweb.ph^
 ||adidaswebmail.com.ph^
@@ -9475,7 +9422,6 @@
 ||adidasworkforce.com^
 ||adidasworklife.info^
 ||adidasworkwithus.info^
-||adidasworkwithus.online^
 ||adidasworld.de^
 ||adidasworldcup.com^
 ||adidasworldwidejobs.com^
@@ -9500,6 +9446,7 @@
 ||adidasx.ph^
 ||adidasx16skor.info^
 ||adidasxchezsimone-fr.pages.dev^
+||adidasxchezsimone.fr^
 ||adidasxcourir-newsletter.com^
 ||adidasxfearofgodathletics.footdistrict.com^
 ||adidasxguccimelrose.com^
@@ -9578,6 +9525,7 @@
 ||adidasyeezydk.com^
 ||adidasyeezyecuador.com^
 ||adidasyeezyespana.es^
+||adidasyeezyfrance.fr^
 ||adidasyeezygermany.com^
 ||adidasyeezygreece.com^
 ||adidasyeezyhrvatska.com^
@@ -9663,7 +9611,6 @@
 ||adidaszxflux.us.org^
 ||adidaszxflux.vnd.jp^
 ||adidaszxfluxdiscount.site^
-||adidaszxfluxforsale.site^
 ||adidaszxfluxsneakers.site^
 ||adidaw.com^
 ||adidaw.de^
@@ -9962,6 +9909,7 @@
 ||adobem.com^
 ||adobemyamazon.com.ph^
 ||adoben.com^
+||adobeo.com^
 ||adobep.com^
 ||adobeq.com^
 ||adober.com^
@@ -10008,6 +9956,7 @@
 ||adolde.com^
 ||adollbe.com^
 ||adonbe.com^
+||adone.com^
 ||adoobe.com^
 ||adopbe.com^
 ||adoptanapple.com^
@@ -11050,7 +10999,6 @@
 ||advertisingb-amazons.com^
 ||advertisingc-amazons.com^
 ||advertisingd-amazons.com^
-||advertisingfg-amazones.com^
 ||advertisingi-amazones.com^
 ||advertisingk-amazons.com^
 ||advertisingkl-amazones.com^
@@ -11715,6 +11663,7 @@
 ||ahnswers.com^
 ||aholyapple.com^
 ||ahomeintheamazon.com^
+||ahoo.com^
 ||ahoo.de^
 ||ahorsecalledapples.co.za^
 ||ahout.com^
@@ -12354,6 +12303,7 @@
 ||airsick-apple-clip-58896.tangle.sh^
 ||airtable-amazon-messages.workers.dev^
 ||airtable-apple-request.com.ph^
+||airtag-apple.fr^
 ||airtagamazon.es^
 ||airtapapple.workers.dev^
 ||airtbnb.com^
@@ -13778,6 +13728,7 @@
 ||ale3xa.com^
 ||ale4xa.com^
 ||ale8a.com^
+||alea.com^
 ||alea.ms^
 ||aleax.com^
 ||alebaba.com^
@@ -15328,7 +15279,6 @@
 ||altarnate.ch^
 ||altarnate.de^
 ||altbyadidas.ph^
-||altbyadidas.xyz^
 ||altcoinamazon.xyz^
 ||altcrmatc.at^
 ||altcrmatc.be^
@@ -16246,12 +16196,12 @@
 ||alzernate.be^
 ||alzernate.ch^
 ||alzernate.de^
+||alzexa.com^
 ||alzternate.at^
 ||alzternate.be^
 ||alzternate.ch^
 ||alzternate.de^
 ||alzxa.com^
-||am-amazon.com^
 ||am-amazon.ph^
 ||am-apple-msk.ru^
 ||am-apple-spb.ru^
@@ -16269,7 +16219,6 @@
 ||am2zon.com^
 ||am2zon.de^
 ||am970theapple.com^
-||ama-apples-care.pages.dev^
 ||ama-zon.com^
 ||ama-zon.de^
 ||ama.ms^
@@ -16588,7 +16537,6 @@
 ||amazon-15375.zendesk.com^
 ||amazon-15595.zendesk.com^
 ||amazon-15792.zendesk.com^
-||amazon-15d.pages.dev^
 ||amazon-16579.zendesk.com^
 ||amazon-16586.zendesk.com^
 ||amazon-16589.zendesk.com^
@@ -16651,7 +16599,6 @@
 ||amazon-25163.zendesk.com^
 ||amazon-25949.zendesk.com^
 ||amazon-26.ph^
-||amazon-261.pages.dev^
 ||amazon-26152.zendesk.com^
 ||amazon-26253.zendesk.com^
 ||amazon-2819.zendesk.com^
@@ -17145,7 +17092,6 @@
 ||amazon-accountonline.com.ph^
 ||amazon-accountonline.ph^
 ||amazon-accountreccotery435.165-154-199-53.cpanel.site^
-||amazon-accounts-update.duckdns.org^
 ||amazon-accounts.com.ph^
 ||amazon-accountverif-notif-id84242.ph^
 ||amazon-accsscntr1.com.ph^
@@ -17299,6 +17245,7 @@
 ||amazon-adsystem.alpacamarketc.com^
 ||amazon-adsystem.bluenccoverage.net^
 ||amazon-adsystem.ca^
+||amazon-adsystem.com^
 ||amazon-adsystem.com.ipconnect.de^
 ||amazon-adsystem.com.jdh.in^
 ||amazon-adsystem.com.ph^
@@ -17485,7 +17432,6 @@
 ||amazon-alret-sign-791232.com.ph^
 ||amazon-alternative.eu^
 ||amazon-altucor.pages.dev^
-||amazon-am0.pages.dev^
 ||amazon-amazon-amqson.com^
 ||amazon-amazon.diplsol.site^
 ||amazon-amazon.jhaksr.site^
@@ -17737,7 +17683,6 @@
 ||amazon-approval.horizont.dev^
 ||amazon-apps.adopsby.ai^
 ||amazon-apps.ph^
-||amazon-apps.shop^
 ||amazon-appsigner.ph^
 ||amazon-appstore-landing-page.pages.dev^
 ||amazon-appstore-service-staging.cloudrun.bluecaffeine.io^
@@ -18259,6 +18204,7 @@
 ||amazon-build.com^
 ||amazon-build.ph^
 ||amazon-bule-anjing.ph^
+||amazon-bulk-device-sales.com^
 ||amazon-bulk-device-sales.com.ph^
 ||amazon-bulk-device-sales.jp^
 ||amazon-bulk-sales.co.uk^
@@ -18425,6 +18371,7 @@
 ||amazon-casino-quebec.ca^
 ||amazon-casino-slots.de^
 ||amazon-casino-uk-com.pages.dev^
+||amazon-casino-uk.com^
 ||amazon-casino-uk.pages.dev^
 ||amazon-casino.apps-play.store^
 ||amazon-casino.at^
@@ -18521,7 +18468,6 @@
 ||amazon-chatbot-experience.pages.dev^
 ||amazon-cheap.ph^
 ||amazon-check-co-jp.a3z.top^
-||amazon-check-co-jp.d1k.top^
 ||amazon-check-co-jp.d1o.top^
 ||amazon-check-co-jp.e2m.top^
 ||amazon-check-co-jp.f5n.top^
@@ -19800,7 +19746,6 @@
 ||amazon-clientservices.ph^
 ||amazon-clock.liebevoll-verden.de^
 ||amazon-clone-123.com.ph^
-||amazon-clone-14t.pages.dev^
 ||amazon-clone-1ih.pages.dev^
 ||amazon-clone-220f.panda.new^
 ||amazon-clone-23n.pages.dev^
@@ -19814,7 +19759,6 @@
 ||amazon-clone-79q.pages.dev^
 ||amazon-clone-7p8.pages.dev^
 ||amazon-clone-85b.pages.dev^
-||amazon-clone-8ct.pages.dev^
 ||amazon-clone-8g4.pages.dev^
 ||amazon-clone-8i4.pages.dev^
 ||amazon-clone-9m9.pages.dev^
@@ -19995,9 +19939,7 @@
 ||amazon-clone-account.net.ph^
 ||amazon-clone-account.org.ph^
 ||amazon-clone-akhil.pages.dev^
-||amazon-clone-aku.pages.dev^
 ||amazon-clone-aqg.pages.dev^
-||amazon-clone-asz.pages.dev^
 ||amazon-clone-auth-access.ph^
 ||amazon-clone-auth-authorize.org.ph^
 ||amazon-clone-auth-backup.org.ph^
@@ -20037,7 +19979,6 @@
 ||amazon-clone-auth.ph^
 ||amazon-clone-ayg.pages.dev^
 ||amazon-clone-bkn.pages.dev^
-||amazon-clone-by-akash.vercel.app^
 ||amazon-clone-cgn.pages.dev^
 ||amazon-clone-client-data-login.ph^
 ||amazon-clone-client-data-secure.ph^
@@ -20172,8 +20113,6 @@
 ||amazon-clone-eab.pages.dev^
 ||amazon-clone-entry-secure.ph^
 ||amazon-clone-ew0.pages.dev^
-||amazon-clone-f2v.pages.dev^
-||amazon-clone-f73c.panda.new^
 ||amazon-clone-gr9.pages.dev^
 ||amazon-clone-html-css.andrejarboe.com^
 ||amazon-clone-login-access-archive-auth.ph^
@@ -20913,7 +20852,6 @@
 ||amazon-clone-verify-secure-feedback.ph^
 ||amazon-clone-verify-secure-help.ph^
 ||amazon-clone-verify-secure-info-ssl.ph^
-||amazon-clone-verify-secure-info.ph^
 ||amazon-clone-verify-secure-login-access.ph^
 ||amazon-clone-verify-secure-login-check.ph^
 ||amazon-clone-verify-secure-login.ph^
@@ -23193,7 +23131,6 @@
 ||amazon-co-jp.art^
 ||amazon-co-jp.eu.org^
 ||amazon-co-jp.icu^
-||amazon-co-jp.life^
 ||amazon-co-jp.live^
 ||amazon-co-jp.mom^
 ||amazon-co-jp.workers.dev^
@@ -23606,7 +23543,6 @@
 ||amazon-dashboard.tafitpet.com^
 ||amazon-dashboard.turing.com^
 ||amazon-dashboards.hectorai.live^
-||amazon-dasss.com^
 ||amazon-data-alert.ph^
 ||amazon-data-check.ph^
 ||amazon-data-command-center.pages.dev^
@@ -23834,6 +23770,7 @@
 ||amazon-development3.com.ph^
 ||amazon-development4.com.ph^
 ||amazon-development5.com.ph^
+||amazon-developments.com^
 ||amazon-deveritas.com.ph^
 ||amazon-devfactory.ph^
 ||amazon-device-guide.pages.dev^
@@ -24339,7 +24276,6 @@
 ||amazon-fba-starter-leitfaden.fba-steuerberatung.at^
 ||amazon-fba-with-claude.pages.dev^
 ||amazon-fba.algoindex.org^
-||amazon-fba.ca^
 ||amazon-fba.cjtest.jp^
 ||amazon-fba.ph^
 ||amazon-fba.questdigiflex.org^
@@ -24433,7 +24369,6 @@
 ||amazon-fleethub.com^
 ||amazon-fleethub.de^
 ||amazon-fleethub.es^
-||amazon-fleethub.fr^
 ||amazon-fleetwise.ph^
 ||amazon-flex-job.promotaa.com^
 ||amazon-flex-terms-of-service.mil.ph^
@@ -24545,7 +24480,6 @@
 ||amazon-fulfillment.ixlu.com^
 ||amazon-fulfillment.ph^
 ||amazon-fulfillmentcenter.ph^
-||amazon-fun.com^
 ||amazon-function.ph^
 ||amazon-fund.ph^
 ||amazon-funder.info^
@@ -24612,7 +24546,6 @@
 ||amazon-garages-la-e0ad.panda.new^
 ||amazon-garantibbva-allianzbankamazon.ph^
 ||amazon-garantibbva-altiboxbankamazon.ph^
-||amazon-garantibbva-anzamazonbooka.ph^
 ||amazon-garantibbva-australamazonbank.ph^
 ||amazon-garantibbva-bancoamericamovilamazon.ph^
 ||amazon-garantibbva-bancoazuca.ph^
@@ -24647,7 +24580,6 @@
 ||amazon-garantibbva-citibankamazon.ph^
 ||amazon-garantibbva-citibankamazonbank.ph^
 ||amazon-garantibbva-citigroupamazon.ph^
-||amazon-garantibbva-coinbasellc.ph^
 ||amazon-garantibbva-commerzbankamazon.ph^
 ||amazon-garantibbva-danskebankamazon.ph^
 ||amazon-garantibbva-deutschebank.ph^
@@ -24693,7 +24625,6 @@
 ||amazon-garantibbva-vanguardamazonbank.ph^
 ||amazon-garantibbva-wellsfargoamazon.ph^
 ||amazon-garantibbva-westpacamazonbank.ph^
-||amazon-garantibbva.ph^
 ||amazon-garanzia.ph^
 ||amazon-gardengourmet.ph^
 ||amazon-gateway-api.corp-develop.nanshucorp.com^
@@ -25966,6 +25897,7 @@
 ||amazon-lourdes.jatup.com^
 ||amazon-love.com^
 ||amazon-loyal-member.com^
+||amazon-loyalty.com^
 ||amazon-loyalty.ph^
 ||amazon-lp-93a.pages.dev^
 ||amazon-lp.auraleading.com^
@@ -26419,7 +26351,6 @@
 ||amazon-nissan.biz.ua^
 ||amazon-nk.ph^
 ||amazon-nk.ru^
-||amazon-nl.com^
 ||amazon-nl.com.ph^
 ||amazon-nl.pages.dev^
 ||amazon-nl.srv103.zahlengrafik.io^
@@ -26773,6 +26704,7 @@
 ||amazon-pages.com.ph^
 ||amazon-pages.pages.dev^
 ||amazon-pages.ph^
+||amazon-pago.shop^
 ||amazon-pagos.com^
 ||amazon-paiement.com^
 ||amazon-paiement97.net.ph^
@@ -26930,7 +26862,6 @@
 ||amazon-ph.com^
 ||amazon-ph24.com.ph^
 ||amazon-ph24.ph^
-||amazon-pharm.cn^
 ||amazon-pharma.com^
 ||amazon-pharmacists-jobs.mil.ph^
 ||amazon-pharmacy.ph^
@@ -27024,7 +26955,6 @@
 ||amazon-portal-uat.taxdesk.com^
 ||amazon-portal.2.28.235.202.sslip.io^
 ||amazon-portal.dtgpower.com^
-||amazon-portal.evpump.app^
 ||amazon-portal.evpump.net^
 ||amazon-portal.md-plateforme.com^
 ||amazon-portal.ph^
@@ -27517,7 +27447,6 @@
 ||amazon-qa-dashboard.turing.com^
 ||amazon-qa.medismart.live^
 ||amazon-qa.taxdesk.cloud^
-||amazon-qa1.uskeddev.com^
 ||amazon-qa2.uskeddev.com^
 ||amazon-qao.ph^
 ||amazon-qbusiness.ph^
@@ -27731,7 +27660,6 @@
 ||amazon-relay-bot.pl^
 ||amazon-relay-issue.com^
 ||amazon-relay-webinar-site.pages.dev^
-||amazon-relay.com^
 ||amazon-relay.comcaldeon.comwww.tamamdir.com^
 ||amazon-relay.comwww.jxx1159d.cc^
 ||amazon-relay.comwww.museoshaghenbeck.mxwww.wtawc10.shop^
@@ -28449,9 +28377,11 @@
 ||amazon-shop.com^
 ||amazon-shop.com.ph^
 ||amazon-shop.es^
+||amazon-shop.fr^
 ||amazon-shop.herz-und-heim.de^
 ||amazon-shop.icu^
 ||amazon-shop.in^
+||amazon-shop.kyokuyou-rightnow.com^
 ||amazon-shop.one^
 ||amazon-shop.ph^
 ||amazon-shop.pro^
@@ -28575,7 +28505,6 @@
 ||amazon-signin-update-payment-secure-billing-mainapp.52-234-07-169.cpanel.site^
 ||amazon-signin-update-payment-secure-billing-mainapp.52-63-140-182.cpanel.site^
 ||amazon-signin-update-payment-secure-billing-mainapp.52-72-6-141.cpanel.site^
-||amazon-signin-update-payment-secure-billing-mainapp.52-72-6-141.plesk.page^
 ||amazon-signin-update-payment-secure-billing-mainapp.54-037-73-097.cpanel.site^
 ||amazon-signin-update-payment-secure-billing-mainapp.54-36-95-116.cpanel.site^
 ||amazon-signin-update-payment-secure-billing-mainapp.54-36-95-116.plesk.page^
@@ -28688,7 +28617,6 @@
 ||amazon-signin-update-payment-secure-verify-billing-mainsec.52-57-14-78.plesk.page^
 ||amazon-signin-update-payment-secure-verify-billing-mainsec.52-63-140-182.cpanel.site^
 ||amazon-signin-update-payment-secure-verify-billing-mainsec.52-72-6-141.cpanel.site^
-||amazon-signin-update-payment-secure-verify-billing-mainsec.52-72-6-141.plesk.page^
 ||amazon-signin-update-payment-secure-verify-billing-mainsec.54-037-73-097.cpanel.site^
 ||amazon-signin-update-payment-secure-verify-billing-mainsec.54-36-95-116.cpanel.site^
 ||amazon-signin-update-payment-secure-verify-billing-mainsec.54-36-95-116.plesk.page^
@@ -28801,7 +28729,6 @@
 ||amazon-slot.de^
 ||amazon-slot.es^
 ||amazon-slot.eu^
-||amazon-slot.it^
 ||amazon-slot.life^
 ||amazon-slot.live^
 ||amazon-slot.lol^
@@ -28814,7 +28741,6 @@
 ||amazon-slot.website^
 ||amazon-slot.xyz^
 ||amazon-slot1.de^
-||amazon-slotes.com^
 ||amazon-slotgame.com^
 ||amazon-slots-4.pages.dev^
 ||amazon-slots-au-com-102782-5xe.pages.dev^
@@ -28835,6 +28761,7 @@
 ||amazon-slots-casino-opinion-com.pages.dev^
 ||amazon-slots-casino-opinion.com^
 ||amazon-slots-casino.at^
+||amazon-slots-casino.ca^
 ||amazon-slots-casino.com^
 ||amazon-slots-casino.de^
 ||amazon-slots-casino.es^
@@ -28870,6 +28797,7 @@
 ||amazon-slots-top.online^
 ||amazon-slots-uk.com^
 ||amazon-slots-uk.store^
+||amazon-slots-us.com^
 ||amazon-slots-vip.com^
 ||amazon-slots-vip.net^
 ||amazon-slots-website.com^
@@ -28888,6 +28816,7 @@
 ||amazon-slots.co.at^
 ||amazon-slots.co.nl^
 ||amazon-slots.co.nz^
+||amazon-slots.com^
 ||amazon-slots.com.de^
 ||amazon-slots.com.es^
 ||amazon-slots.com.pl^
@@ -28955,6 +28884,8 @@
 ||amazon-slotsgame.com^
 ||amazon-slotsit.site^
 ||amazon-slotspremium.com^
+||amazon-slotss.com.de^
+||amazon-slotss.de^
 ||amazon-slotswin.click^
 ||amazon-slotsz.com^
 ||amazon-slt.xyz^
@@ -29258,7 +29189,6 @@
 ||amazon-supplies.ph^
 ||amazon-supply.ph^
 ||amazon-supplychain.com^
-||amazon-support-accounts.com^
 ||amazon-support-accounts.ph^
 ||amazon-support-assistant.ageontic.com^
 ||amazon-support-center.net.ph^
@@ -29404,7 +29334,6 @@
 ||amazon-tartaruga.jp^
 ||amazon-task-agent.turing.com^
 ||amazon-task-desk.pages.dev^
-||amazon-task.com^
 ||amazon-task.shop^
 ||amazon-tattoo-oberhausen.pages.dev^
 ||amazon-tattoo.pages.dev^
@@ -29532,7 +29461,6 @@
 ||amazon-tools.thegaogroup.com^
 ||amazon-tools.workers.dev^
 ||amazon-top-analyzer.beyondthebox.fr^
-||amazon-top-coupon.com^
 ||amazon-top-deals.pages.dev^
 ||amazon-top-products.ph^
 ||amazon-top-sellers.ph^
@@ -31008,7 +30936,6 @@
 ||amazon.barretth5.cn^
 ||amazon.barry-schneider.com^
 ||amazon.bartvisions.cz^
-||amazon.base.software^
 ||amazon.basedeclientes.com.br^
 ||amazon.bashkar.company^
 ||amazon.basm.kr^
@@ -31132,7 +31059,6 @@
 ||amazon.biocraft-nohra.de^
 ||amazon.biogen.com^
 ||amazon.biolaser.it^
-||amazon.biowikiweb.com^
 ||amazon.birafitness.com^
 ||amazon.bisysconsultants.com^
 ||amazon.bit-shrapnel.ch^
@@ -31563,9 +31489,7 @@
 ||amazon.co.jp.adss55.bphbkj.ph^
 ||amazon.co.jp.alipay2025.life^
 ||amazon.co.jp.alipay2025.live^
-||amazon.co.jp.bc8f85ac13b13573b984c209a181c8bcfb568a73.ph^
 ||amazon.co.jp.c729c2ca6218415d1f5c9ed250dd84c244eb3506.ph^
-||amazon.co.jp.cb18e51be1ada7af017b86dbbc3db0c32eb6fd59.ph^
 ||amazon.co.jp.checkoutweb.life^
 ||amazon.co.jp.chhfkq.ph^
 ||amazon.co.jp.ckhmkc.ph^
@@ -31575,7 +31499,6 @@
 ||amazon.co.jp.crhzkj.ph^
 ||amazon.co.jp.cthjkm.ph^
 ||amazon.co.jp.d8c9c71051f632f141b51e1722afd1dab2c55416.ph^
-||amazon.co.jp.dbbc3db0c32eb6fd59cb18e51be1ada7af017b86.ph^
 ||amazon.co.jp.dbhlkr.ph^
 ||amazon.co.jp.dc13b13573bbc8f85984c209a181c8bcfb568a73.ph^
 ||amazon.co.jp.dcac13.cbhpkz.ph^
@@ -31761,7 +31684,6 @@
 ||amazon.co.jp.support224.sphlkt.ph^
 ||amazon.co.jp.support225.mshhkz.ph^
 ||amazon.co.jp.support34.sphlkt.ph^
-||amazon.co.jp.support345.mshhkz.ph^
 ||amazon.co.jp.supportasd.qrhtkb.ph^
 ||amazon.co.jp.supportdsft.yghfky.ph^
 ||amazon.co.jp.supportdsg2.bfhgkg.ph^
@@ -31830,8 +31752,6 @@
 ||amazon.co.jp.updatejp1.jrhwks.ph^
 ||amazon.co.jp.updatejp2-1.lghkkn.ph^
 ||amazon.co.jp.updatejp2-2.lshskq.ph^
-||amazon.co.jp.updatejp2.kqhzkl.ph^
-||amazon.co.jp.updatejp2.lghkkn.ph^
 ||amazon.co.jp.updatejp2.llhykg.ph^
 ||amazon.co.jp.updatejp2.mbhbkz.ph^
 ||amazon.co.jp.updatejp5.kqhkkw.ph^
@@ -31844,7 +31764,6 @@
 ||amazon.co.jp.updatonb.jyhskj.ph^
 ||amazon.co.jp.updatsawd.jrhwks.ph^
 ||amazon.co.jp.updatsdaw.jrhwks.ph^
-||amazon.co.jp.updbb369.pchdkb.ph^
 ||amazon.co.jp.updfrf.zshkkc.ph^
 ||amazon.co.jp.updgkl.myhhkm.ph^
 ||amazon.co.jp.updgyy.zshkkc.ph^
@@ -33890,7 +33809,6 @@
 ||amazon.kisaragi0721.cc.cd^
 ||amazon.kissenoutlet24.de^
 ||amazon.kividrops.com^
-||amazon.kkcp6868.com^
 ||amazon.kleha.com^
 ||amazon.klett-max.de^
 ||amazon.klettmax.de^
@@ -34674,7 +34592,6 @@
 ||amazon.ngrok.pro^
 ||amazon.nh888-vi.com^
 ||amazon.nico-t.name^
-||amazon.nicopowered.com^
 ||amazon.nidaalwatan.com^
 ||amazon.nieciedraper.com^
 ||amazon.nikkischmidt.com^
@@ -35096,7 +35013,6 @@
 ||amazon.poshpendant.com^
 ||amazon.posvansale.net^
 ||amazon.potat.tv^
-||amazon.potolki.top^
 ||amazon.powertechcontrols.com^
 ||amazon.pp.ua^
 ||amazon.pprod1.the-mooc-agency.com^
@@ -35302,6 +35218,7 @@
 ||amazon.raphaelpicard.com^
 ||amazon.rarefrequencyworks.com^
 ||amazon.rascalmedia.de^
+||amazon.rashmiranjanrrs.com^
 ||amazon.rasp.at^
 ||amazon.rastrear.vip^
 ||amazon.ratrepellent.in^
@@ -35705,7 +35622,6 @@
 ||amazon.short-term-leasing.co.uk^
 ||amazon.shots.nl^
 ||amazon.showmaker.in^
-||amazon.showyoursuccess.com^
 ||amazon.shozap.com^
 ||amazon.shozap.com.br^
 ||amazon.shpify.de^
@@ -37083,6 +36999,7 @@
 ||amazon02.iadmstudents.com^
 ||amazon0203008.ph^
 ||amazon0213008.ph^
+||amazon05.com^
 ||amazon051.ir^
 ||amazon056.ir^
 ||amazon080.com^
@@ -37090,6 +37007,7 @@
 ||amazon08573146.workers.dev^
 ||amazon09.in^
 ||amazon0914.pages.dev^
+||amazon094.com^
 ||amazon0980.com^
 ||amazon09starter.pages.dev^
 ||amazon1-3i0.pages.dev^
@@ -37170,7 +37088,6 @@
 ||amazon123.cc.cd^
 ||amazon123.co^
 ||amazon123.com.cn^
-||amazon123.help^
 ||amazon123.org^
 ||amazon123.ph^
 ||amazon123.top^
@@ -37212,7 +37129,6 @@
 ||amazon1688.shop^
 ||amazon16888.cc^
 ||amazon16888.my.id^
-||amazon16888.qpon^
 ||amazon16888.shop^
 ||amazon16888b.eu.cc^
 ||amazon168slot.club^
@@ -37512,7 +37428,6 @@
 ||amazon451.com^
 ||amazon4514.zendesk.com^
 ||amazon48.com^
-||amazon48v36.pages.dev^
 ||amazon49.cc^
 ||amazon4acure.com^
 ||amazon4books.ph^
@@ -37755,7 +37670,6 @@
 ||amazon7491.zendesk.com^
 ||amazon750.pages.dev^
 ||amazon750.ph^
-||amazon750.xyz^
 ||amazon750cashapp.pages.dev^
 ||amazon76.begenuin.com^
 ||amazon7654321fb78cae0-c0c0-467a-a023-ee5429598ca9.workz.co^
@@ -37812,7 +37726,6 @@
 ||amazon789x.com^
 ||amazon79.com^
 ||amazon7blend.com^
-||amazon7yogesh.pages.dev^
 ||amazon8.altea.it^
 ||amazon8.alteabz.it^
 ||amazon8.jp3.bthhkf.ph^
@@ -38031,7 +37944,6 @@
 ||amazonabbigliamento.it^
 ||amazonabbigliamento.ph^
 ||amazonabby.com^
-||amazonabc.com^
 ||amazonabeachclub.com^
 ||amazonabeachwear.com.br^
 ||amazonabeachwear.com.br.realbrokers.com.br^
@@ -38795,6 +38707,7 @@
 ||amazonalexadev.com.ph^
 ||amazonalexadev.ph^
 ||amazonalexadevcon.com^
+||amazonalexadevs.top^
 ||amazonalexaecho.ph^
 ||amazonalexaforbusinesses.com^
 ||amazonalexahome.com^
@@ -39521,7 +39434,6 @@
 ||amazonas-expeditions.ph^
 ||amazonas-explorer.com^
 ||amazonas-explorer.staffdigitalw.com^
-||amazonas-fc97689.4evernet.com^
 ||amazonas-films.com^
 ||amazonas-findlinge.ph^
 ||amazonas-fitness.ph^
@@ -39611,6 +39523,7 @@
 ||amazonas.amigosdarede.com.br^
 ||amazonas.ams.com.vc^
 ||amazonas.analytics.medicalvalues.io^
+||amazonas.anticipa.cl^
 ||amazonas.app.absens.com.br^
 ||amazonas.appconectelaravel.com^
 ||amazonas.apvs.net.br^
@@ -39769,7 +39682,6 @@
 ||amazonas.syonet.com^
 ||amazonas.tavweb.com.br^
 ||amazonas.the-dot.de^
-||amazonas.top^
 ||amazonas.tpc.com.ve^
 ||amazonas.travel^
 ||amazonas.treinamentodotrabalho.com.br^
@@ -43105,7 +43017,6 @@
 ||amazonbuy.moneyelink.com^
 ||amazonbuy.pages.dev^
 ||amazonbuy.ph^
-||amazonbuy.vip^
 ||amazonbuy1.com^
 ||amazonbuyacar.com^
 ||amazonbuyall.jasonq.tech^
@@ -43776,6 +43687,7 @@
 ||amazoncareerchoice.ph^
 ||amazoncareerchoice.unmudl.com^
 ||amazoncareerjobs.com^
+||amazoncareers.co^
 ||amazoncareers.com.ph^
 ||amazoncareers.info^
 ||amazoncareers.jobs^
@@ -43963,10 +43875,10 @@
 ||amazoncasino.ro^
 ||amazoncasino.shop^
 ||amazoncasino.si^
-||amazoncasino.sk^
 ||amazoncasino.store-apps.co^
 ||amazoncasino.store-apps.to^
 ||amazoncasino.website^
+||amazoncasino1.ca^
 ||amazoncasino1.com^
 ||amazoncasino1.net^
 ||amazoncasino7777.store^
@@ -44003,7 +43915,6 @@
 ||amazoncasts.com^
 ||amazoncasual.com.br^
 ||amazoncasualwear.com.br^
-||amazoncasuk.com^
 ||amazoncat.com^
 ||amazoncat.site^
 ||amazoncatalog.ph^
@@ -44337,7 +44248,6 @@
 ||amazonclaus.tv^
 ||amazonclaws.com^
 ||amazonclch.shop^
-||amazoncld.com^
 ||amazonclean.com^
 ||amazonclean.com.br^
 ||amazonclean.me-lavanderia.com.br^
@@ -44407,7 +44317,6 @@
 ||amazonclone-abd.pages.dev^
 ||amazonclone-b17.pages.dev^
 ||amazonclone-bvx.pages.dev^
-||amazonclone-c8l.pages.dev^
 ||amazonclone-dlw.pages.dev^
 ||amazonclone-egt.pages.dev^
 ||amazonclone-eys.pages.dev^
@@ -44439,6 +44348,7 @@
 ||amazoncloud.com.ph^
 ||amazoncloud.de^
 ||amazoncloud.eu.org^
+||amazoncloud.fr^
 ||amazoncloud.in^
 ||amazoncloud.live^
 ||amazoncloud.one^
@@ -45632,7 +45542,6 @@
 ||amazonconverter.com.ph^
 ||amazonconverter.org.ph^
 ||amazonconverter.ph^
-||amazoncoo.com^
 ||amazoncookbook.designcorp.eu^
 ||amazoncookie.com^
 ||amazoncookie.info^
@@ -46201,6 +46110,7 @@
 ||amazondash.bbinfrahbase.allaris.uk^
 ||amazondash.co.kr^
 ||amazondash.de^
+||amazondash.fr^
 ||amazondash.impactlaunch.ru^
 ||amazondash.kr^
 ||amazondash.net^
@@ -46555,7 +46465,6 @@
 ||amazondeals.in^
 ||amazondeals.io^
 ||amazondeals.knallerfalke.com^
-||amazondeals.live^
 ||amazondeals.me^
 ||amazondeals.myftp.org^
 ||amazondeals.nownewsnow.com^
@@ -47216,7 +47125,6 @@
 ||amazondrives.com^
 ||amazondrivethru.com^
 ||amazondriving.com^
-||amazondrizzilicious.com^
 ||amazondrobo.direct.quickconnect.to^
 ||amazondrohne.de^
 ||amazondron.com^
@@ -50398,7 +50306,6 @@
 ||amazonfyi.com^
 ||amazonfynd.se^
 ||amazong.ca^
-||amazong.co^
 ||amazong.com^
 ||amazong.de^
 ||amazong.eu^
@@ -50681,6 +50588,7 @@
 ||amazongiftcardcracker.ph^
 ||amazongiftcardf.ph^
 ||amazongiftcardgenerator.com^
+||amazongiftcardgenerator.org^
 ||amazongiftcardhq.ph^
 ||amazongiftcards.enjoyhappylife.info^
 ||amazongiftcards.ph^
@@ -51751,7 +51659,6 @@
 ||amazonhotpockets.ph^
 ||amazonhotsauce.com^
 ||amazonhotsellers.com^
-||amazonhotspot.com^
 ||amazonhottubparts.com^
 ||amazonhottubs.com^
 ||amazonhour.com^
@@ -51837,7 +51744,6 @@
 ||amazonhub.tv^
 ||amazonhub.wemarket.dk^
 ||amazonhub.wikihome.net^
-||amazonhub.xyz^
 ||amazonhub.zorrroservices.com^
 ||amazonhub24.com^
 ||amazonhub5.pages.dev^
@@ -52047,6 +51953,7 @@
 ||amazonia-owb.jt-studio.uk^
 ||amazonia-p.cloud.gracenote.com^
 ||amazonia-paris-8.fr^
+||amazonia-paris.fr^
 ||amazonia-peruana.canige-constancia.org^
 ||amazonia-platform-ecommerce.galavail.com^
 ||amazonia-platform.galavail.com^
@@ -52237,7 +52144,6 @@
 ||amazonia.live^
 ||amazonia.lol^
 ||amazonia.love^
-||amazonia.ma^
 ||amazonia.magisbrasil.org.br^
 ||amazonia.makeuser.co^
 ||amazonia.manutec.tech^
@@ -53294,7 +53200,6 @@
 ||amazonianbusiness.com^
 ||amazonianbutterflies.com^
 ||amazoniancacao.com^
-||amazoniancal.org^
 ||amazoniancarpentry.com^
 ||amazoniance.com^
 ||amazonianchickoils.org^
@@ -53988,6 +53893,7 @@
 ||amazoniavillage.com^
 ||amazoniavillas-bali.com^
 ||amazoniavillas.com.dsense.in^
+||amazoniavirtual.com^
 ||amazoniavirtual.com.futuresite.register.com^
 ||amazoniavirtual.ph^
 ||amazoniavista.click^
@@ -54136,7 +54042,6 @@
 ||amazonicabeleza.ph^
 ||amazonicabeleza.shop^
 ||amazonicabeleza.us^
-||amazonicabelezastore.shop^
 ||amazonicabelleza.co^
 ||amazonicabelleza.com^
 ||amazonicabelleza.com.co^
@@ -54505,7 +54410,6 @@
 ||amazonik.ntv.es^
 ||amazonika-bar-lagos.freemaps.net^
 ||amazonika-bielefeld-com.pages.dev^
-||amazonika-bielefeld.com^
 ||amazonika-bielefeld.de^
 ||amazonika-bielefeld.de.no3ameroha.com^
 ||amazonika-bielefeld.pages.dev^
@@ -55649,6 +55553,7 @@
 ||amazonka21.direct.quickconnect.to^
 ||amazonka21.netcraze.pro^
 ||amazonka21.synology.me^
+||amazonka7.ru^
 ||amazonka86877sldp.workers.dev^
 ||amazonkabeauty.ru^
 ||amazonkaborkow.pl^
@@ -56243,7 +56148,6 @@
 ||amazonl.top^
 ||amazonl2.com^
 ||amazonl3asing.com^
-||amazonl8.com^
 ||amazonlab.com.br^
 ||amazonlab.xyz^
 ||amazonlab126-ninja5.proof.tenovos.ninja^
@@ -56738,6 +56642,7 @@
 ||amazonlive.us^
 ||amazonlivecasino.com^
 ||amazonlivecatalogservice.prod.scheduling.eu^
+||amazonlivecodes.com^
 ||amazonliveconcerts.com^
 ||amazonlivedeals.com^
 ||amazonlivegames.com^
@@ -57872,7 +57777,6 @@
 ||amazonmrc.co^
 ||amazonms.com^
 ||amazonms.ph^
-||amazonmsg.com^
 ||amazonmskcluster.ph^
 ||amazonmskclusterhq.ph^
 ||amazonmss.com^
@@ -58072,7 +57976,6 @@
 ||amazonmytv.com^
 ||amazonmytv.us^
 ||amazonmytv.workers.dev^
-||amazonmytvcode.com^
 ||amazonmytvcodes.com^
 ||amazonmytventercode.com^
 ||amazonmyway.ca^
@@ -59154,6 +59057,7 @@
 ||amazonparentaldashboard.ph^
 ||amazonparfum.com^
 ||amazonparfumerie.pages.dev^
+||amazonparis.fr^
 ||amazonpark.com^
 ||amazonparkhotel.com.br^
 ||amazonparking.com^
@@ -59246,7 +59150,6 @@
 ||amazonpay-test.max-system-md.com^
 ||amazonpay-test.pages.dev^
 ||amazonpay.acry.jp^
-||amazonpay.ai^
 ||amazonpay.anoipy.site^
 ||amazonpay.bozzt.lt^
 ||amazonpay.cc^
@@ -59278,7 +59181,6 @@
 ||amazonpay4.ph^
 ||amazonpayamazon.ph^
 ||amazonpayamzn.ph^
-||amazonpaycard.com^
 ||amazonpayclaims.com^
 ||amazonpaycom.com^
 ||amazonpayday.ph^
@@ -59488,7 +59390,6 @@
 ||amazonpey.com^
 ||amazonpfp.xyz^
 ||amazonpg.cam^
-||amazonpg.cc^
 ||amazonpg.com^
 ||amazonpg.info^
 ||amazonpg.webdem.co^
@@ -60124,6 +60025,7 @@
 ||amazonpricinghelper.com^
 ||amazonpricingtips.com^
 ||amazonpriestess.ph^
+||amazonpriime.com^
 ||amazonprim.com^
 ||amazonprimate.ph^
 ||amazonprime-1d5.pages.dev^
@@ -61335,7 +61237,6 @@
 ||amazonrankinghq.ph^
 ||amazonrankingreviews.com^
 ||amazonrankpro.com^
-||amazonrankpro.us^
 ||amazonranktracker.com^
 ||amazonransportesbellido.ph^
 ||amazonrapid.com.ph^
@@ -61485,7 +61386,6 @@
 ||amazonredshiftserverless.ph^
 ||amazonredshiftserverlessapp.ph^
 ||amazonredtags.com^
-||amazonreduce.garden^
 ||amazonredux.com^
 ||amazonredwelds.com^
 ||amazonreef.com^
@@ -61616,6 +61516,7 @@
 ||amazonrelayinsurancetrackingpartnerlogisticshq.ph^
 ||amazonrelayinvestigation.anklereplacementclassaction.com^
 ||amazonrelayissues.com^
+||amazonrelayit.com^
 ||amazonrelaylogisticshq.ph^
 ||amazonrelaypartner.ph^
 ||amazonrelaypartnerhq.ph^
@@ -62265,7 +62166,6 @@
 ||amazons-gifts.com.ph^
 ||amazons-gpt55x.pages.dev^
 ||amazons-help-center1810.pages.dev^
-||amazons-help-cx-number.pages.dev^
 ||amazons-inc.com^
 ||amazons-info.com^
 ||amazons-jeans.club^
@@ -62331,7 +62231,6 @@
 ||amazons.mil.ph^
 ||amazons.mom^
 ||amazons.momos.games^
-||amazons.my^
 ||amazons.nander.me^
 ||amazons.narkive.com^
 ||amazons.org^
@@ -62359,7 +62258,6 @@
 ||amazons.vn^
 ||amazons.whenwewereyounger.com^
 ||amazons.win^
-||amazons.work^
 ||amazons.workers.dev^
 ||amazons.yourtourismcareer.com^
 ||amazons.za.com^
@@ -62490,7 +62388,6 @@
 ||amazonsale.pro^
 ||amazonsale.ru^
 ||amazonsale.shop^
-||amazonsale.xyz^
 ||amazonsaleclub.com^
 ||amazonsaledeals.com^
 ||amazonsalegroup.ph^
@@ -63757,7 +63654,6 @@
 ||amazonshuju.com^
 ||amazonshuttle.com^
 ||amazonshyama.workers.dev^
-||amazonsi.com^
 ||amazonsi.net^
 ||amazonsi.org^
 ||amazonsi.si^
@@ -63841,6 +63737,7 @@
 ||amazonsimplify.com^
 ||amazonsimplyvital.com^
 ||amazonsimports.ph^
+||amazonsimrewards.com^
 ||amazonsimstationcambodia.com^
 ||amazonsimulation.com.ph^
 ||amazonsindicos.com.br^
@@ -64131,6 +64028,7 @@
 ||amazonslots-game.com^
 ||amazonslots-gb-net-57483-278.pages.dev^
 ||amazonslots-gb-net-57483.pages.dev^
+||amazonslots-gb.com^
 ||amazonslots-germany.com^
 ||amazonslots-germany.com.de^
 ||amazonslots-germany.de^
@@ -64189,6 +64087,7 @@
 ||amazonslots.boats^
 ||amazonslots.bond^
 ||amazonslots.buzz^
+||amazonslots.ca^
 ||amazonslots.casa^
 ||amazonslots.casinovauk.com^
 ||amazonslots.cc^
@@ -64204,6 +64103,7 @@
 ||amazonslots.co.it^
 ||amazonslots.co.nl^
 ||amazonslots.co.no^
+||amazonslots.com^
 ||amazonslots.com.co^
 ||amazonslots.com.de^
 ||amazonslots.com.es^
@@ -64343,6 +64243,7 @@
 ||amazonslotscasino-ca.com^
 ||amazonslotscasino-casino.pages.dev^
 ||amazonslotscasino-de.com^
+||amazonslotscasino-de.de^
 ||amazonslotscasino-de.org^
 ||amazonslotscasino-es.com^
 ||amazonslotscasino-es.es^
@@ -64362,6 +64263,7 @@
 ||amazonslotscasino.app^
 ||amazonslotscasino.at^
 ||amazonslotscasino.ca^
+||amazonslotscasino.ch^
 ||amazonslotscasino.co^
 ||amazonslotscasino.co.cz^
 ||amazonslotscasino.co.nl^
@@ -64474,11 +64376,14 @@
 ||amazonslotss-co-nl-138511-812.pages.dev^
 ||amazonslotss-co-nl-138511.pages.dev^
 ||amazonslotss-de.com.de^
+||amazonslotss-de.de^
 ||amazonslotss-es.com^
 ||amazonslotss-germany.de^
 ||amazonslotss-nl-4887.pages.dev^
 ||amazonslotss.co.nl^
 ||amazonslotss.com^
+||amazonslotss.com.de^
+||amazonslotss.de^
 ||amazonslotss.icu^
 ||amazonslotss.nl^
 ||amazonslotss.online^
@@ -65470,7 +65375,6 @@
 ||amazonsvp.vip^
 ||amazonsw.com^
 ||amazonswag.co.uk^
-||amazonswag.com^
 ||amazonswag.in^
 ||amazonswagshop.com^
 ||amazonswagstore.com^
@@ -65509,7 +65413,6 @@
 ||amazonsycstorecard.ph^
 ||amazonsyen.com.ph^
 ||amazonsyf.com^
-||amazonsyn.com^
 ||amazonsync.ac5.us^
 ||amazonsync.ph^
 ||amazonsyncapp.ph^
@@ -65650,6 +65553,7 @@
 ||amazontcc.com^
 ||amazontcg.com^
 ||amazontci.com^
+||amazontd.com^
 ||amazontea.biz^
 ||amazontea.bluemoontea.com^
 ||amazonteaching.com^
@@ -66109,7 +66013,6 @@
 ||amazontiger.com^
 ||amazontiger.com.ph^
 ||amazontiktok.biz.ua^
-||amazontiktok.official-co.com^
 ||amazontile.com^
 ||amazontiles.com^
 ||amazontiling.co.nz^
@@ -66797,12 +66700,10 @@
 ||amazontwo.mansurfer.com^
 ||amazontwrd.workers.dev^
 ||amazontx.com^
-||amazontxn.co^
 ||amazontyo.publicdouyin.men^
 ||amazontzs.cc^
 ||amazonu.com^
 ||amazonu.de^
-||amazonu.us^
 ||amazonu61.ph^
 ||amazonua.com^
 ||amazonua.dohatu.com.ua^
@@ -67530,7 +67431,6 @@
 ||amazonvideo-query.ph^
 ||amazonvideo-ranking.ph^
 ||amazonvideo-suggest.ph^
-||amazonvideo.cn^
 ||amazonvideo.com.br^
 ||amazonvideo.top^
 ||amazonvideo1.ph^
@@ -67603,7 +67503,6 @@
 ||amazonvintagehq.ph^
 ||amazonviolation.ph^
 ||amazonviory.com^
-||amazonvip.aijourney.cn^
 ||amazonvip.cfd^
 ||amazonvip.de^
 ||amazonvip.info^
@@ -67695,7 +67594,6 @@
 ||amazonvolunteer.com^
 ||amazonvolunteer.com.manubio.org^
 ||amazonvolunteer.companystore.gifts^
-||amazonvolunteer.conceptpartners.com.au^
 ||amazonvolunteering.com^
 ||amazonvolunteering.ph^
 ||amazonvortexcapital.co^
@@ -67977,6 +67875,7 @@
 ||amazonweb.de^
 ||amazonweb.es^
 ||amazonweb.eu.org^
+||amazonweb.fr^
 ||amazonweb.hu^
 ||amazonweb.in^
 ||amazonweb.mil.ph^
@@ -68314,6 +68213,7 @@
 ||amazonwordpress.graphskill.co.uk^
 ||amazonwork-england.workers.dev^
 ||amazonwork-net.com^
+||amazonwork.org^
 ||amazonwork.shop^
 ||amazonwork.site^
 ||amazonwork.top^
@@ -68556,7 +68456,6 @@
 ||amazonyellowpage.ph^
 ||amazonyepicshop.com^
 ||amazonyerevan.am^
-||amazonyes.com^
 ||amazonyetkisiz.ph^
 ||amazonyguyane.fr^
 ||amazonyh.ph^
@@ -68571,7 +68470,6 @@
 ||amazonyogacentre.com^
 ||amazonyogaproject-org.xrw.lwj.mybluehost.me^
 ||amazonyogaproject.org^
-||amazonyogesh.pages.dev^
 ||amazonyogi.com^
 ||amazonyogicoaching.com^
 ||amazonyolculugu.com^
@@ -68631,7 +68529,6 @@
 ||amazonz.hu^
 ||amazonz.impressionpromo.com.au^
 ||amazonz.kinsta.cloud^
-||amazonz.live^
 ||amazonz.page^
 ||amazonz.ph^
 ||amazonz.webartz.online^
@@ -68750,7 +68647,6 @@
 ||amazpon.de^
 ||amazqon.com^
 ||amazqon.de^
-||amazsbillscsmechasewabpppleaseupdatepaymntamazon.129-121-117-207.cpanel.site^
 ||amazson.com^
 ||amazson.de^
 ||amazton.com^
@@ -69058,14 +68954,6 @@
 ||amplifyamazon.ph^
 ||amplifyapple.com^
 ||amplifyyamazon.co^
-||amplifyyamazon.info^
-||amplifyyamazonads.info^
-||amplifyyamazonagency.info^
-||amplifyyamazongrowth.info^
-||amplifyyamazonlaunch.info^
-||amplifyyamazonlisting.info^
-||amplifyyamazonoptimization.info^
-||amplifyyamazonservices.info^
 ||ampodiscounter.de^
 ||ampple.com^
 ||ampsamazon.com.ph^
@@ -71425,6 +71313,7 @@
 ||anwtapplesvpjfxjpvoqabrhd.fis.thf.test.prod.sadbirds.aws.a2z.eu^
 ||anwwers.com^
 ||anxiousapple.com^
+||anxiousapples.com^
 ||anxswers.com^
 ||anxwers.com^
 ||anyappletypeaflash.ph^
@@ -72300,6 +72189,7 @@
 ||aplipay.com^
 ||aplle.com^
 ||aplodiscounter.de^
+||aplpe.com^
 ||aplple.com^
 ||aplternate.at^
 ||aplternate.be^
@@ -72952,7 +72842,6 @@
 ||apple-24.chetubhai.in^
 ||apple-24.kaniskafashion.online^
 ||apple-24604.pages.dev^
-||apple-247-service.pages.dev^
 ||apple-24x7-customer-service.pages.dev^
 ||apple-24x7-helpline.pages.dev^
 ||apple-25.com^
@@ -73007,7 +72896,6 @@
 ||apple-31z.pages.dev^
 ||apple-32026.zendesk.com^
 ||apple-321.com^
-||apple-33.com^
 ||apple-33.de^
 ||apple-333.com^
 ||apple-33549.zendesk.com^
@@ -73632,7 +73520,6 @@
 ||apple-airpods-pro-3-review-deal.pages.dev^
 ||apple-airpods.com^
 ||apple-airtag.com^
-||apple-airtag.ru^
 ||apple-aivh.pages.dev^
 ||apple-aiwwx.pages.dev^
 ||apple-aj.top^
@@ -73955,7 +73842,6 @@
 ||apple-aqxs.pages.dev^
 ||apple-ar.com^
 ||apple-ar.com.tr^
-||apple-ar.sa.com^
 ||apple-arabs.com^
 ||apple-arcade-prototype-pages.pages.dev^
 ||apple-arcade.8bit.com.lk^
@@ -74321,7 +74207,6 @@
 ||apple-bgjfhsps.pages.dev^
 ||apple-bgkqesu.pages.dev^
 ||apple-bgvvj.pages.dev^
-||apple-bgw.pages.dev^
 ||apple-bh6.top^
 ||apple-bhfsco.pages.dev^
 ||apple-bhjfugp.pages.dev^
@@ -74659,7 +74544,6 @@
 ||apple-c23.workers.dev^
 ||apple-c4g.pages.dev^
 ||apple-c4t.pages.dev^
-||apple-c5e.pages.dev^
 ||apple-c5s.pages.dev^
 ||apple-c8z.pages.dev^
 ||apple-c9m.pages.dev^
@@ -74772,7 +74656,6 @@
 ||apple-care.ru^
 ||apple-care.ru.com^
 ||apple-care.store^
-||apple-care.us^
 ||apple-careers.com^
 ||apple-carefix.com^
 ||apple-cares.com^
@@ -74806,7 +74689,6 @@
 ||apple-cases.com^
 ||apple-cases.ph^
 ||apple-cash-store.ru^
-||apple-cash.com^
 ||apple-cash.net^
 ||apple-cash.pages.dev^
 ||apple-cash.ru^
@@ -75319,7 +75201,6 @@
 ||apple-com-downloads.workers.dev^
 ||apple-com-en-us-help.workers.dev^
 ||apple-com-en-us-mac-optimize.workers.dev^
-||apple-com-en-us-mac-storage.workers.dev^
 ||apple-com-en-us-macos.workers.dev^
 ||apple-com-golden.underwriter.dev^
 ||apple-com-help-center.workers.dev^
@@ -76351,6 +76232,7 @@
 ||apple-com.room^
 ||apple-com.rs^
 ||apple-com.rsvp^
+||apple-com.ru^
 ||apple-com.rugby^
 ||apple-com.ruhr^
 ||apple-com.run^
@@ -76640,6 +76522,7 @@
 ||apple-com.works^
 ||apple-com.world^
 ||apple-com.wow^
+||apple-com.ws^
 ||apple-com.wtc^
 ||apple-com.wtf^
 ||apple-com.xbox^
@@ -76700,7 +76583,6 @@
 ||apple-concierge.com^
 ||apple-concierge.ph^
 ||apple-concrete-construction.com^
-||apple-concrete.com^
 ||apple-condo.com^
 ||apple-conect.com^
 ||apple-confidence.com^
@@ -76896,7 +76778,6 @@
 ||apple-custom-made.crossfireholsters.com^
 ||apple-custom-style.pages.dev^
 ||apple-customer-247-number.pages.dev^
-||apple-customer-care.pages.dev^
 ||apple-customer-services-cvk.pages.dev^
 ||apple-customer-services.pages.dev^
 ||apple-customer-support.ph^
@@ -77087,7 +76968,6 @@
 ||apple-demo.kiosk01.tz.net^
 ||apple-demo.manifestos.com^
 ||apple-demo.misrstores.net^
-||apple-demo.mukundkapadia.com^
 ||apple-demo.nebulosa-mooneye.ts.net^
 ||apple-demo.node-two.polyg.one^
 ||apple-demo.pages.dev^
@@ -77448,6 +77328,7 @@
 ||apple-dsvadif.pages.dev^
 ||apple-dsxoyejz.pages.dev^
 ||apple-dszxtfd.pages.dev^
+||apple-dt-portal-online.com^
 ||apple-dtayb.pages.dev^
 ||apple-dtmqz.pages.dev^
 ||apple-dtopsh.pages.dev^
@@ -78046,7 +77927,6 @@
 ||apple-find-imap.co^
 ||apple-find-imaps.us^
 ||apple-find-in.com^
-||apple-find-location.com^
 ||apple-find-my-iphone.ph^
 ||apple-find-my-iphone.ru.com^
 ||apple-find-my-lost-idevice.ph^
@@ -78056,7 +77936,6 @@
 ||apple-find-us.online^
 ||apple-find-us.online.cpane21111.com^
 ||apple-find-verify.com^
-||apple-find.app^
 ||apple-find.center^
 ||apple-find.click^
 ||apple-find.co^
@@ -78130,7 +78009,6 @@
 ||apple-fitness.com^
 ||apple-fitness.fh.co^
 ||apple-fivjxymn.pages.dev^
-||apple-fix-help.pages.dev^
 ||apple-fix-price.ru^
 ||apple-fix-the-government.curylag.org^
 ||apple-fix.com^
@@ -78304,6 +78182,7 @@
 ||apple-fujita.com^
 ||apple-fumf.pages.dev^
 ||apple-fun.com^
+||apple-fun.ru^
 ||apple-funder.info^
 ||apple-furniture.pages.dev^
 ||apple-furuhata.com^
@@ -79178,7 +79057,6 @@
 ||apple-i-pad.fr^
 ||apple-i-tochka.ru^
 ||apple-i.com^
-||apple-i.org^
 ||apple-i.ph^
 ||apple-i.top^
 ||apple-i4.com.cn^
@@ -79406,7 +79284,6 @@
 ||apple-id.gu.cc^
 ||apple-id.icioud.org^
 ||apple-id.im^
-||apple-id.ink^
 ||apple-id.internal.lexop.com^
 ||apple-id.lat^
 ||apple-id.lmandme.com^
@@ -79589,7 +79466,6 @@
 ||apple-in-palm.com.cn^
 ||apple-in-the-basket.lapubell.com^
 ||apple-in.cc^
-||apple-in.com^
 ||apple-in.help^
 ||apple-in.org^
 ||apple-in.support^
@@ -79766,7 +79642,6 @@
 ||apple-iovs10.ph^
 ||apple-ioygxkhs.pages.dev^
 ||apple-ip-track.com^
-||apple-ip.com^
 ||apple-ip.ink^
 ||apple-ip.top^
 ||apple-ip18.pages.dev^
@@ -79779,7 +79654,6 @@
 ||apple-ipad-original.wiki^
 ||apple-ipad-tablet-help.manlemonzi.com^
 ||apple-ipad-tablet-help.mil.ph^
-||apple-ipad-tablet-help.net.ph^
 ||apple-ipad-tablet-help.org.ph^
 ||apple-ipad-tablet-help.ph^
 ||apple-ipad-tablet-help.sunpad.at^
@@ -80131,7 +80005,6 @@
 ||apple-jntxmlb.pages.dev^
 ||apple-jnyib.pages.dev^
 ||apple-jo.com^
-||apple-job-opportunities.com^
 ||apple-job.ph^
 ||apple-job.possum-fujita.ts.net^
 ||apple-jobber.com^
@@ -80145,7 +80018,6 @@
 ||apple-john.pupper.blog^
 ||apple-johnnyappleseed.premeetingmaterials.com^
 ||apple-johx.pages.dev^
-||apple-join-facetimes.com^
 ||apple-join.workers.dev^
 ||apple-joinaccount.com.ph^
 ||apple-joinaccount.mil.ph^
@@ -80673,7 +80545,6 @@
 ||apple-ldshryw.pages.dev^
 ||apple-ldtmkkx.pages.dev^
 ||apple-ldufx.pages.dev^
-||apple-le-jing-sport.com.cn^
 ||apple-le-jing-sports.com^
 ||apple-le-jing.com^
 ||apple-le-jing.com.cn^
@@ -80695,7 +80566,6 @@
 ||apple-leech.workers.dev^
 ||apple-legacy.shopee.nl^
 ||apple-legends.ru^
-||apple-leisuwang.com^
 ||apple-lejing.com^
 ||apple-lejing.com.cn^
 ||apple-lejingsports.com.cn^
@@ -80855,6 +80725,7 @@
 ||apple-localiser-iphone.ph^
 ||apple-localiser.app^
 ||apple-localiser.com^
+||apple-localiser.fr^
 ||apple-localizacion.app^
 ||apple-localizacion.com^
 ||apple-localizacion.es^
@@ -80939,7 +80810,6 @@
 ||apple-login.us.com^
 ||apple-loginimap.co^
 ||apple-loginimap.com^
-||apple-loginimap.live^
 ||apple-loginimaps.co^
 ||apple-loginimaps.com^
 ||apple-loginimaps.online^
@@ -80950,7 +80820,6 @@
 ||apple-logmiembro-id-support.ph^
 ||apple-lohkyki.pages.dev^
 ||apple-lompswum.pages.dev^
-||apple-longzhuesports.com^
 ||apple-lonz.pages.dev^
 ||apple-looms.workers.dev^
 ||apple-loop30.pages.dev^
@@ -80958,7 +80827,6 @@
 ||apple-loops.de^
 ||apple-lorokw.pages.dev^
 ||apple-lost-cloud-gmb.sbs^
-||apple-lost-co.com^
 ||apple-lost-findmy.app^
 ||apple-lost-findmy.info^
 ||apple-lost-live.net.ph^
@@ -80967,7 +80835,6 @@
 ||apple-lost-suport-inc.ph^
 ||apple-lost-support.ph^
 ||apple-lost-ug.com^
-||apple-lost.app^
 ||apple-lost.info^
 ||apple-lost.net^
 ||apple-lost.ph^
@@ -81295,7 +81162,6 @@
 ||apple-maps.de^
 ||apple-maps.dev^
 ||apple-maps.help^
-||apple-maps.in^
 ||apple-maps.info^
 ||apple-maps.logs.co.in^
 ||apple-maps.me^
@@ -81458,7 +81324,6 @@
 ||apple-medical.geo-media.co.il^
 ||apple-medya.ph^
 ||apple-meesho-mercedesbenz.com.ph^
-||apple-meetings.com^
 ||apple-mefiqige.pages.dev^
 ||apple-mefpfs.pages.dev^
 ||apple-mejg.pages.dev^
@@ -81585,7 +81450,6 @@
 ||apple-mobile-device-support.amiraair.at^
 ||apple-mobile-device-support.casm.com^
 ||apple-mobile-search.click^
-||apple-mobile-store.ru^
 ||apple-mobile-uat.iems.org.uk^
 ||apple-mobile.developer.magtek.com^
 ||apple-mobile.iems.org.uk^
@@ -81926,7 +81790,6 @@
 ||apple-net.direct.quickconnect.to^
 ||apple-net.jp^
 ||apple-net.ph^
-||apple-net.ru^
 ||apple-net.symphie.jp^
 ||apple-net.synology.me^
 ||apple-netdm.pages.dev^
@@ -82637,6 +82500,7 @@
 ||apple-pars.ir^
 ||apple-part.ir^
 ||apple-part.ru^
+||apple-partner-portal-login.com^
 ||apple-partner.de^
 ||apple-partners.com^
 ||apple-parts.de^
@@ -83017,6 +82881,7 @@
 ||apple-photos.app^
 ||apple-photos.my^
 ||apple-photos.sa.com^
+||apple-photos.support^
 ||apple-phqulzd.pages.dev^
 ||apple-phr25.workers.dev^
 ||apple-phrbxjtt.pages.dev^
@@ -83866,7 +83731,6 @@
 ||apple-removals.co.uk^
 ||apple-remove.ph^
 ||apple-rempc.ru^
-||apple-remsupport.ru^
 ||apple-renet.jp^
 ||apple-renovation.ru^
 ||apple-rent-status.144.31.53.157.sslip.io^
@@ -84168,7 +84032,6 @@
 ||apple-ru.ru^
 ||apple-ru.top^
 ||apple-ruax.pages.dev^
-||apple-rucentre.ru^
 ||apple-ruijxmn.pages.dev^
 ||apple-rumof.pages.dev^
 ||apple-rumors.com^
@@ -84262,7 +84125,6 @@
 ||apple-safari.com^
 ||apple-safari.com.ipsw.online^
 ||apple-safari.de^
-||apple-safe.com^
 ||apple-safe.ph^
 ||apple-safety.kz^
 ||apple-safety.live^
@@ -84276,7 +84138,6 @@
 ||apple-salad.xyz^
 ||apple-salamander.workers.dev^
 ||apple-sale-25.ru^
-||apple-sale-26.shop^
 ||apple-sale.ivyschoolpta.org^
 ||apple-sale.msk.ru^
 ||apple-sale.ph^
@@ -84442,7 +84303,6 @@
 ||apple-securities.com^
 ||apple-securities.ph^
 ||apple-security-alert.com.ph^
-||apple-security-alert.us^
 ||apple-security-check.wpazing.com^
 ||apple-security-compromized.pages.dev^
 ||apple-security-egz.pages.dev^
@@ -84529,7 +84389,6 @@
 ||apple-service-msk.ru^
 ||apple-service-nn.ru^
 ||apple-service-nnv.ru^
-||apple-service-point.ru^
 ||apple-service-prod.cdnpromo.com^
 ||apple-service-repair.ph^
 ||apple-service-rnd.ru^
@@ -84792,6 +84651,7 @@
 ||apple-silver-wookie-872.endearhq.com^
 ||apple-silver-wookie-928.endearhq.com^
 ||apple-sim-card-inc.app^
+||apple-sim.fr^
 ||apple-sim.locating.help^
 ||apple-sim.workers.dev^
 ||apple-sin.ru^
@@ -85099,7 +84959,6 @@
 ||apple-store-sardasht.com^
 ||apple-store-scraper-workers.workers.dev^
 ||apple-store-south-africa.pages.dev^
-||apple-store-spb.ru^
 ||apple-store-valanchery.pages.dev^
 ||apple-store.b2roll.com^
 ||apple-store.boozlet.lv^
@@ -85123,7 +84982,6 @@
 ||apple-store.liebevoll-verden.de^
 ||apple-store.mwm-pay.mwmwebapis.com^
 ||apple-store.mydccusecured.co^
-||apple-store.net.ru^
 ||apple-store.pages.dev^
 ||apple-store.pe^
 ||apple-store.ph^
@@ -85255,7 +85113,6 @@
 ||apple-supp.com^
 ||apple-supp.us^
 ||apple-suppor.ru^
-||apple-support-24x7.pages.dev^
 ||apple-support-auth.help^
 ||apple-support-bca.ph^
 ||apple-support-berlin.de^
@@ -85295,7 +85152,6 @@
 ||apple-support-login.live^
 ||apple-support-maps.info^
 ||apple-support-mx.click^
-||apple-support-net.in^
 ||apple-support-neticnews.ph^
 ||apple-support-number.com.ph^
 ||apple-support-number.ph^
@@ -85321,13 +85177,13 @@
 ||apple-support.abcswep.com^
 ||apple-support.account.activetelematics.com^
 ||apple-support.ace.cuttingedgespace.com^
-||apple-support.app^
 ||apple-support.app-global-ningmengzhibo.com^
 ||apple-support.asia^
 ||apple-support.cc^
 ||apple-support.ch^
 ||apple-support.checksupport.eu.cc^
 ||apple-support.cloud^
+||apple-support.co^
 ||apple-support.co.in^
 ||apple-support.com^
 ||apple-support.com.de^
@@ -85335,7 +85191,6 @@
 ||apple-support.com.thesearemybeats.com^
 ||apple-support.company^
 ||apple-support.de^
-||apple-support.dev^
 ||apple-support.digitalwave.eu.cc^
 ||apple-support.email^
 ||apple-support.fit^
@@ -85372,7 +85227,6 @@
 ||apple-support.zm-nd.com^
 ||apple-support24.com^
 ||apple-support24.de^
-||apple-support72.ru^
 ||apple-supportaccount-inside-secureaccess.ph^
 ||apple-supporte.com^
 ||apple-supported.xyz^
@@ -85449,7 +85303,6 @@
 ||apple-system123.com^
 ||apple-systeme.ch^
 ||apple-systeme.de^
-||apple-sz.com^
 ||apple-szaeug.pages.dev^
 ||apple-szambo-control.techiot.pl^
 ||apple-szerviz.hu^
@@ -85896,7 +85749,6 @@
 ||apple-tree.co.za^
 ||apple-tree.com^
 ||apple-tree.com.au^
-||apple-tree.de^
 ||apple-tree.eu.org^
 ||apple-tree.info^
 ||apple-tree.kr^
@@ -86310,7 +86162,6 @@
 ||apple-user.pl^
 ||apple-user.shop^
 ||apple-user.workers.dev^
-||apple-userid.com^
 ||apple-userid.idusa-usa.com^
 ||apple-usess.ph^
 ||apple-usmcry.pages.dev^
@@ -86539,7 +86390,6 @@
 ||apple-verification-status-check.ph^
 ||apple-verification-status.ph^
 ||apple-verification-support-team.ph^
-||apple-verification-support.com^
 ||apple-verification-support.ph^
 ||apple-verification-team.ph^
 ||apple-verification-update.ph^
@@ -87098,7 +86948,6 @@
 ||apple-whatapp.hl.cn^
 ||apple-whatsap.com.cn^
 ||apple-whatsapp.com.cn^
-||apple-whatsapp.com.ph^
 ||apple-whatsapp.hl.cn^
 ||apple-whistle.workers.dev^
 ||apple-white-dental.implant-info.com^
@@ -88647,6 +88496,7 @@
 ||apple.aquarelle^
 ||apple.ar^
 ||apple.arab^
+||apple.arabtoons.net^
 ||apple.aramco^
 ||apple.arc-swiss.ch^
 ||apple.archi^
@@ -89104,6 +88954,7 @@
 ||apple.bookingblaze.com^
 ||apple.bookmark.computer^
 ||apple.bookmarkingsoical.com^
+||apple.bookvault.app^
 ||apple.boolab.io^
 ||apple.boominnovative.com^
 ||apple.boozt.dk^
@@ -89199,7 +89050,6 @@
 ||apple.buscar-es.help^
 ||apple.buscar-find.com^
 ||apple.buscar-fmi.com.es^
-||apple.buscar-iphone.app^
 ||apple.buscarmi-es.help^
 ||apple.buscarmi-iphone.info^
 ||apple.buscarmi-iphone.live^
@@ -89648,7 +89498,6 @@
 ||apple.com-isupport.us^
 ||apple.com-it.help^
 ||apple.com-kontakt.com^
-||apple.com-lmaps.support^
 ||apple.com-localizar.es^
 ||apple.com-location.app^
 ||apple.com-location.help^
@@ -90341,7 +90190,6 @@
 ||apple.com.how^
 ||apple.com.hr^
 ||apple.com.hsbc^
-||apple.com.ht^
 ||apple.com.hu^
 ||apple.com.hughes^
 ||apple.com.hyatt^
@@ -90641,7 +90489,6 @@
 ||apple.com.next^
 ||apple.com.nextdirect^
 ||apple.com.nexus^
-||apple.com.nf^
 ||apple.com.nfl^
 ||apple.com.ng^
 ||apple.com.ngo^
@@ -92220,7 +92067,6 @@
 ||apple.fourblocks.de^
 ||apple.fox^
 ||apple.foxfishing.ru^
-||apple.fpimed.com^
 ||apple.fpmat.co.uk^
 ||apple.fr-host.fr^
 ||apple.fractal-computing.com^
@@ -92311,7 +92157,6 @@
 ||apple.gamerpromo.com.br^
 ||apple.gamershub.ru^
 ||apple.games^
-||apple.gamestore.top^
 ||apple.gamin4.com^
 ||apple.gaming.yt^
 ||apple.gangjiayy.com^
@@ -92358,7 +92203,6 @@
 ||apple.geo.rgegriff.in^
 ||apple.geonav.com.br^
 ||apple.george^
-||apple.georgeai.dev^
 ||apple.georgecowiefootball.com^
 ||apple.geos.cn^
 ||apple.gerardking.dev^
@@ -92892,6 +92736,7 @@
 ||apple.icloud.doc.integatedsecuritycorp.com^
 ||apple.icloud.doc.raignpm.com^
 ||apple.icloud.manageraccountid.com^
+||apple.icloud.mar-kt.com.mx^
 ||apple.icloud.serveousercontent.com^
 ||apple.icloud.sitelogon.com^
 ||apple.icloud.supportsec.info^
@@ -93348,7 +93193,6 @@
 ||apple.jujukai.cn^
 ||apple.jukimoda.com^
 ||apple.jukstore.site^
-||apple.julekha.com^
 ||apple.julergt.org^
 ||apple.julienlengele.fr^
 ||apple.july0785.xyz^
@@ -93597,7 +93441,6 @@
 ||apple.laz2y.cc^
 ||apple.lazet.nz^
 ||apple.lb^
-||apple.lc^
 ||apple.lcdmechelen.be^
 ||apple.lcl0ud.com^
 ||apple.ld-info.co^
@@ -93758,7 +93601,6 @@
 ||apple.locates.com.se^
 ||apple.location-help.info^
 ||apple.location-login.info^
-||apple.location-pings.live^
 ||apple.location-track.com^
 ||apple.location-verify.info^
 ||apple.location-viewlive.support^
@@ -94058,7 +93900,6 @@
 ||apple.mediamarkt.pl^
 ||apple.medical.ar^
 ||apple.medicloud.jp^
-||apple.medinapp.ma^
 ||apple.mediportal.jp^
 ||apple.meerkatwise.com^
 ||apple.meet^
@@ -95512,6 +95353,7 @@
 ||apple.sarl^
 ||apple.sarojjain.com^
 ||apple.sartorstudio.ai^
+||apple.sarvinfo.com^
 ||apple.sas^
 ||apple.sasara.me^
 ||apple.sateenkaarikoto.fi^
@@ -96113,7 +95955,6 @@
 ||apple.support-ca.com^
 ||apple.support-devicce.com^
 ||apple.support-findmy.network^
-||apple.support-findmyiphone-online.com^
 ||apple.support-help.center^
 ||apple.support-help.network^
 ||apple.support-id.ink^
@@ -96928,7 +96769,6 @@
 ||apple.walkers.albertmedya.com^
 ||apple.walkingonearth.com^
 ||apple.walkwithjason.com^
-||apple.wallet-payment-info.com^
 ||apple.wallet.contact^
 ||apple.wallet.core.placcon.com^
 ||apple.wallet.dentavita.ru^
@@ -97519,7 +97359,6 @@
 ||apple001.com.cn^
 ||apple001.hospedajemariafresia.cl^
 ||apple001.kdns.fr^
-||apple001.pages.dev^
 ||apple001.pixory-style5-h7.win^
 ||apple001.taila9d2a0.ts.net^
 ||apple001.workers.dev^
@@ -97568,7 +97407,6 @@
 ||apple020826.workers.dev^
 ||apple021.com^
 ||apple021104.workers.dev^
-||apple0216.com.tw^
 ||apple02174859.workers.dev^
 ||apple02196.workers.dev^
 ||apple0220.myds.me^
@@ -97936,7 +97774,6 @@
 ||apple137.keenetic.pro^
 ||apple137.ngo.ph^
 ||apple138.com^
-||apple138.net^
 ||apple138.net.ph^
 ||apple138.org^
 ||apple13841069993.direct.quickconnect.cn^
@@ -98373,7 +98210,6 @@
 ||apple24.de^
 ||apple24.direct.quickconnect.to^
 ||apple24.halfsangam.com^
-||apple24.in^
 ||apple24.info^
 ||apple24.kaniskafashion.online^
 ||apple24.live^
@@ -98386,7 +98222,6 @@
 ||apple24.top^
 ||apple24.xyz^
 ||apple241132940907.workers.dev^
-||apple247.online^
 ||apple2478.workers.dev^
 ||apple247supportshelp.pages.dev^
 ||apple24h.chaw.vn^
@@ -99345,6 +99180,7 @@
 ||apple8.com^
 ||apple8.com.vn^
 ||apple8.direct.quickconnect.to^
+||apple8.dnsdyn.net^
 ||apple8.mnchost.com^
 ||apple8.net^
 ||apple8.pages.dev^
@@ -99596,7 +99432,6 @@
 ||apple991.com^
 ||apple9934-kiser.workers.dev^
 ||apple99450.workers.dev^
-||apple995.com^
 ||apple995.s-n.tw^
 ||apple9955.direct.quickconnect.to^
 ||apple996.com^
@@ -99757,11 +99592,9 @@
 ||appleaccommodation.com^
 ||appleaccount-5e9.workers.dev^
 ||appleaccount-access.ph^
-||appleaccount-apple.com^
 ||appleaccount-check.ph^
 ||appleaccount-disable.paku13.net^
 ||appleaccount-protect.ph^
-||appleaccount-review.com^
 ||appleaccount-review.ph^
 ||appleaccount-support.ph^
 ||appleaccount-txcr.sberbark.ru^
@@ -100383,7 +100216,6 @@
 ||appleairusa.com^
 ||appleairusa.com.au^
 ||appleairway.com^
-||appleais.com^
 ||appleaisa.com^
 ||appleaisi.com^
 ||appleaisle.com^
@@ -100544,7 +100376,6 @@
 ||appleand.bootz.fi^
 ||appleand.ccwu.cc^
 ||appleand.com^
-||appleand.cz^
 ||appleand.opensource.cc^
 ||appleand.pages.dev^
 ||appleand.ph^
@@ -100946,24 +100777,45 @@
 ||appleapp.ai^
 ||appleapp.appstaging-demo.dev^
 ||appleapp.bettheknot.com^
+||appleapp.c-smart.jp^
 ||appleapp.ccwu.cc^
 ||appleapp.cepistle.com^
 ||appleapp.chenyihulian.cn^
 ||appleapp.com.cn^
 ||appleapp.de5.net^
+||appleapp.digimap.co.id^
 ||appleapp.egamex.net^
 ||appleapp.eplehuset.no^
+||appleapp.eposcomputer.com^
 ||appleapp.esafe.net.in^
 ||appleapp.eu.org^
+||appleapp.gms-store.com^
 ||appleapp.icu^
+||appleapp.inter-actif.com^
+||appleapp.iqguernsey.com^
+||appleapp.iqiom.com^
+||appleapp.iqjersey.com^
+||appleapp.istore.pt^
+||appleapp.istyle.bg^
+||appleapp.istyle.cz^
+||appleapp.istyle.hr^
+||appleapp.istyle.hu^
+||appleapp.istyle.mk^
+||appleapp.istyle.om^
+||appleapp.istyle.ro^
+||appleapp.istyle.rs^
+||appleapp.istyle.si^
+||appleapp.istyle.sk^
+||appleapp.jumpplus.com^
+||appleapp.lab9.be^
 ||appleapp.lol^
 ||appleapp.magpiehq.com^
 ||appleapp.magpiestaging.com^
 ||appleapp.org^
 ||appleapp.pages.dev^
 ||appleapp.pics^
+||appleapp.rossellimac.es^
 ||appleapp.saavi.com.au^
-||appleapp.shop^
 ||appleapp.site^
 ||appleapp.sjrwanda.com^
 ||appleapp.store^
@@ -101362,6 +101214,7 @@
 ||appleassistance.co.uk^
 ||appleassistance.com.br^
 ||appleassistance.net^
+||appleassistance.support^
 ||appleassistancepro.ph^
 ||appleassistant.co.uk^
 ||appleassistant.com^
@@ -101682,9 +101535,7 @@
 ||appleav.art^
 ||appleav.cc^
 ||appleav.cfd^
-||appleav.club^
 ||appleav.com^
-||appleav.icu^
 ||appleav.info^
 ||appleav.live^
 ||appleav.lol^
@@ -101696,7 +101547,6 @@
 ||appleav.ps22.cc^
 ||appleav.shop^
 ||appleav.world^
-||appleav.xyz^
 ||appleav1.cc^
 ||appleav11.xyz^
 ||appleav13.cc^
@@ -101894,7 +101744,6 @@
 ||applebam65.workers.dev^
 ||applebamboo.com^
 ||applebamboo0824.com^
-||appleban.ccwu.cc^
 ||appleban.com^
 ||appleban.ir^
 ||appleban.pages.dev^
@@ -101964,7 +101813,6 @@
 ||applebank-preview.estore.shop^
 ||applebank-us.whizzability.com^
 ||applebank.abcmonitoring.use1.dv.us.disrupt-experiments.verafin.com^
-||applebank.co^
 ||applebank.com^
 ||applebank.com.kred^
 ||applebank.com.ph^
@@ -103052,7 +102900,6 @@
 ||applebit.ph^
 ||applebit.reoprime.com^
 ||applebit.xyz^
-||applebit6.ru^
 ||applebitch.beginningwithbooks.org^
 ||applebitch.com^
 ||applebitcoin.co^
@@ -103758,6 +103605,7 @@
 ||applebottomgirl.com^
 ||applebottomgirls.com^
 ||applebottomhardcider.com^
+||applebottomjeans.com^
 ||applebottomjeans.shop^
 ||applebottomjeansapparel.shop^
 ||applebottomjeansdenim.shop^
@@ -104175,7 +104023,6 @@
 ||applebt.com^
 ||applebtc.com^
 ||applebtc.xyz^
-||applebtcs.com^
 ||applebtcs.com.sexgalleries.top^
 ||applebtcworld.walletpayment.net^
 ||applebtour.com.tw^
@@ -104269,7 +104116,6 @@
 ||applebus.com.tw^
 ||applebus.in^
 ||applebus.net^
-||applebusca.com^
 ||applebuscando.com^
 ||applebuscar-find.com^
 ||applebuscar.app^
@@ -104883,7 +104729,6 @@
 ||applebypass.com^
 ||applebypass.net^
 ||applebypass.uz^
-||applebypc.org.uk^
 ||applebypd.ph^
 ||applebypharmacy.com^
 ||applebyphoto.com^
@@ -105002,7 +104847,6 @@
 ||applebytaxis.uk^
 ||applebyte.art^
 ||applebyte.biz^
-||applebyte.click^
 ||applebyte.cloud^
 ||applebyte.com^
 ||applebyte.me^
@@ -105297,7 +105141,6 @@
 ||applecapitalnews.com^
 ||applecapitaloftheworld.com^
 ||applecapitalpartners.com^
-||applecapitalpm.com^
 ||applecapitalsolutions.com^
 ||applecapitalsource.com^
 ||applecapitalvacations.net^
@@ -105363,7 +105206,6 @@
 ||applecard.ge^
 ||applecard.ink^
 ||applecard.it^
-||applecard.limitupdate.com^
 ||applecard.limitupdate1.com^
 ||applecard.me^
 ||applecard.net^
@@ -105393,7 +105235,6 @@
 ||applecardgsbank.com^
 ||applecardpay.site^
 ||applecardprocess.com^
-||applecardpt.com^
 ||applecards-48s.pages.dev^
 ||applecards.84.201.176.81.sslip.io^
 ||applecards.app^
@@ -105559,9 +105400,9 @@
 ||applecarenet.creative-gallery.net^
 ||applecarenet.jp^
 ||applecarenet.workers.dev^
-||applecarenew.pages.dev^
 ||applecareone.co.uk^
 ||applecareone.com^
+||applecareonline.com^
 ||applecareplan.com^
 ||applecarepls.zendesk.com^
 ||applecareplus.hu^
@@ -106097,7 +105938,6 @@
 ||applecenter86.ru^
 ||applecenter9.lordband.top^
 ||applecenter9.lordserver.top^
-||applecenterbolivia.com^
 ||applecentercameroon.com^
 ||applecentercampinas.com.br.campinasnotebook.com.br^
 ||applecenterhelps.workers.dev^
@@ -106520,7 +106360,6 @@
 ||applecider.io.vn^
 ||applecider.it^
 ||applecider.jp^
-||applecider.lol^
 ||applecider.news^
 ||applecider.nl^
 ||applecider.org^
@@ -106941,11 +106780,9 @@
 ||applecloro.pages.dev^
 ||applecloros.pages.dev^
 ||appleclosets.com^
-||appleclothing.info^
 ||appleclothing.lol^
 ||appleclothing.net^
 ||appleclothing.shop^
-||appleclothing.top^
 ||appleclothing.uk^
 ||applecloud-85b.pages.dev^
 ||applecloud-locked.ph^
@@ -107052,7 +106889,6 @@
 ||applecmsnew.eidol.tw^
 ||applecmsplayer.pages.dev^
 ||applecmstb.eidol.tw^
-||applecn-abrasives.com^
 ||applecn.ccwu.cc^
 ||applecn.com^
 ||applecn.homes^
@@ -107292,7 +107128,6 @@
 ||applecompare.store^
 ||applecomparison.jp^
 ||applecompass9.direct.quickconnect.to^
-||applecompay.pages.dev^
 ||applecomplaint.com^
 ||applecomplex.com^
 ||applecomponents-c7x.pages.dev^
@@ -107665,6 +107500,7 @@
 ||applecorepod.com^
 ||applecorepodcast.com^
 ||applecoreproject.org^
+||applecoreprojectinc.com^
 ||applecorepropertyservices.co.uk^
 ||applecoreps.co.uk^
 ||applecorepublications.co.uk^
@@ -107704,6 +107540,7 @@
 ||applecorkwellness.com^
 ||applecorn.com^
 ||applecorn.world^
+||applecorner.com^
 ||applecorner.eu^
 ||applecorner.hu^
 ||applecorner.ir^
@@ -108163,6 +108000,7 @@
 ||applecreekweddings.com^
 ||applecreekwhitetails.com^
 ||applecreekwinery.com^
+||applecreekwoodworks.com^
 ||applecreekyurts.com^
 ||applecrekortho.com^
 ||applecrest.ca^
@@ -108836,6 +108674,7 @@
 ||appledang-link.appfit.kr^
 ||appledangcafe.co.kr^
 ||appledangcs.com^
+||appledaniels.com^
 ||appledaniels.ph^
 ||appledanish.com^
 ||appledank.com^
@@ -109332,7 +109171,6 @@
 ||appledeployment.com^
 ||appledepo.com.tr^
 ||appledepo.ph^
-||appledeposu.com^
 ||appledeposu.pages.dev^
 ||appledepot.com.co^
 ||appledepotdirect.com^
@@ -109722,7 +109560,6 @@
 ||appledispositivos.com^
 ||appledispositivos.help^
 ||appledisruption.com^
-||appledist.shop^
 ||appledistinguishededucator.co.uk^
 ||appledistinguishededucator.com^
 ||appledistribution.com^
@@ -110253,7 +110090,6 @@
 ||appledu.it^
 ||appledu.ru^
 ||appleduanju.cn^
-||appleduathlon.com^
 ||appledubai.ru^
 ||appledubaivl.ru^
 ||appledubvolleybalfestivalnl.webhosting.be^
@@ -110428,7 +110264,6 @@
 ||appleecocleaning.com^
 ||appleecommerce.pages.dev^
 ||appleecommerceguide.pages.dev^
-||appleecommunity24x7.pages.dev^
 ||appleecosystem.com^
 ||appleecuador.com^
 ||appleed.com^
@@ -111382,8 +111217,6 @@
 ||applefile.rorotv.top^
 ||applefile.tv^
 ||applefile.xyz^
-||applefilehub.com^
-||applefilenest.com^
 ||applefiles.ggff.net^
 ||applefilesdirectory.top^
 ||applefilled.com^
@@ -112152,7 +111985,6 @@
 ||applefresh.ph^
 ||applefresh.pl^
 ||applefresh.su^
-||applefreshfile.com^
 ||applefreshindia.com^
 ||applefreshjuice.site^
 ||applefreshrestaurante.com^
@@ -112202,7 +112034,6 @@
 ||applefront.paybillspro.com.ng^
 ||applefroth.com^
 ||applefruit.8b.club^
-||applefruit.click^
 ||applefruit.ohio.lat^
 ||applefruit.pages.dev^
 ||applefruit.pl^
@@ -112463,6 +112294,7 @@
 ||applegame.vn^
 ||applegame.win^
 ||applegame.workers.dev^
+||applegame.xyz^
 ||applegame1.com^
 ||applegameapp.com^
 ||applegamee.com^
@@ -112892,7 +112724,6 @@
 ||applegateforoffice.com^
 ||applegateframing.com^
 ||applegatefurniture.com^
-||applegategallery.com^
 ||applegategarage.com^
 ||applegategaragedoors.co.uk^
 ||applegategardens.org^
@@ -113285,7 +113116,6 @@
 ||applegeekpro.ph^
 ||applegeeks.co.uk^
 ||applegeeks.net^
-||applegeeks.ru^
 ||applegeeks.trythebrainer.com^
 ||applegeese-com.pages.dev^
 ||applegeese.com^
@@ -113347,7 +113177,6 @@
 ||applegerw897.workers.dev^
 ||appleget.io^
 ||applegetassoc.com^
-||applegetaways.com^
 ||applegetcustomsoftware.com^
 ||applegetfive.com^
 ||applegetfour.com^
@@ -113644,7 +113473,6 @@
 ||applegolds.org^
 ||applegolds.pro^
 ||applegolds.shop^
-||applegolds.site^
 ||applegolds.top^
 ||applegolds.vip^
 ||applegolds.xyz^
@@ -114225,7 +114053,6 @@
 ||applegs.com^
 ||applegs.skin^
 ||applegs.xyz^
-||applegsm.hu^
 ||applegsm.ph^
 ||applegstreamtv.pages.dev^
 ||applegsx.assurant.com^
@@ -114666,7 +114493,6 @@
 ||appleheat.pages.dev^
 ||appleheatamp.pages.dev^
 ||appleheatandairconditioning.com.ph^
-||appleheath.shop^
 ||appleheating.ca^
 ||appleheating.com^
 ||appleheating.ilovetheword.ca^
@@ -115471,7 +115297,6 @@
 ||applehub.ae^
 ||applehub.ai^
 ||applehub.bobvpn.ru^
-||applehub.click^
 ||applehub.co.ke^
 ||applehub.co.za^
 ||applehub.com.ar^
@@ -115486,7 +115311,6 @@
 ||applehub.live^
 ||applehub.me^
 ||applehub.metwatch.nz^
-||applehub.online^
 ||applehub.org^
 ||applehub.ph^
 ||applehub.pk^
@@ -115689,7 +115513,7 @@
 ||appleicloud-lost.com^
 ||appleicloud-storage.com^
 ||appleicloud-store.ph^
-||appleicloud.co^
+||appleicloud.anondns.net^
 ||appleicloud.com^
 ||appleicloud.com-info.live^
 ||appleicloud.direct.ug.link^
@@ -115951,8 +115775,6 @@
 ||appleid-apple-webaccountverification.com.ph^
 ||appleid-apple-website-verification.ph^
 ||appleid-apple.ar-me.cc^
-||appleid-apple.co^
-||appleid-apple.com^
 ||appleid-apple.com-resolution-secure.pmiquote.co.uk^
 ||appleid-apple.com-service.account.world-update.com^
 ||appleid-apple.com.es^
@@ -116140,7 +115962,6 @@
 ||appleid-findmyid.info^
 ||appleid-findmyid.net^
 ||appleid-findmyiphone.ph^
-||appleid-findmyphone.com^
 ||appleid-fine-art.com^
 ||appleid-finfder.com.ph^
 ||appleid-flnd.com^
@@ -116207,7 +116028,6 @@
 ||appleid-icloud-phone.ph^
 ||appleid-icloud.app^
 ||appleid-icloud.co^
-||appleid-icloud.com^
 ||appleid-icloud.com.tr^
 ||appleid-icloud.nl^
 ||appleid-icloudcdn.com.es^
@@ -117511,7 +117331,6 @@
 ||appleid665885.workers.dev^
 ||appleid684051.dotdotclick.com^
 ||appleid7.buzz^
-||appleid7.gu.cc^
 ||appleid7.moreforum.com^
 ||appleid7.qpon^
 ||appleid715690.dotdotclick.com^
@@ -117569,7 +117388,6 @@
 ||appleidapi.44s4.vip^
 ||appleidapi.dd12345.com^
 ||appleidapi.iyan.club^
-||appleidaple.com^
 ||appleidapp.biz.id^
 ||appleidapp.boats^
 ||appleidapp.bond^
@@ -118549,7 +118367,6 @@
 ||appleidcdn.oal.lat^
 ||appleidcdn.qtrnbncastswincloudyincllc.com^
 ||appleidcenter.cfd^
-||appleidcenter.com^
 ||appleidcenteral.ir^
 ||appleidcenteriran.ir^
 ||appleidch.pages.dev^
@@ -118701,7 +118518,6 @@
 ||appleidfix.eu.org^
 ||appleidfix.ir^
 ||appleidforever92.workers.dev^
-||appleidforicloud.com^
 ||appleidfree.com^
 ||appleidfreebyhma.de5.net^
 ||appleidfreebyhma.workers.dev^
@@ -119242,7 +119058,6 @@
 ||appleidpass.ir^
 ||appleidpay.ph^
 ||appleidpay.ru^
-||appleidphone.com^
 ||appleidphone.ir^
 ||appleidpro.com^
 ||appleidpro.ir^
@@ -119340,7 +119155,6 @@
 ||appleidsles2000-d68.workers.dev^
 ||appleidslx2014.workers.dev^
 ||appleidsoporte.us^
-||appleidsoportecuenta.com^
 ||appleidstage.gsmgpt.com^
 ||appleidstar.com^
 ||appleidstar1.ir^
@@ -120362,7 +120176,6 @@
 ||appleinn.com.au^
 ||appleinn.com.mx^
 ||appleinn.com.my^
-||appleinn.inspiresoftware.co.in^
 ||appleinn.mx^
 ||appleinn.ovh^
 ||appleinn.ph^
@@ -120913,6 +120726,7 @@
 ||appleisfalling.workers.dev^
 ||appleisgood1999.workers.dev^
 ||appleish.com^
+||appleishealthy.duckdns.org^
 ||appleishome.com^
 ||appleishop-online.com^
 ||appleishope.com^
@@ -121922,7 +121736,6 @@
 ||appleka.by^
 ||appleka.com^
 ||appleka.pages.dev^
-||appleka.ru^
 ||applekaaj.com^
 ||applekab.in^
 ||applekabels.com^
@@ -122128,6 +121941,7 @@
 ||appleking.net^
 ||appleking.pages.dev^
 ||appleking.ph^
+||appleking.pl^
 ||appleking.ro^
 ||appleking.si^
 ||appleking.sk^
@@ -122905,8 +122719,6 @@
 ||applela.com^
 ||applela.com.tr^
 ||applela.ir^
-||applela.sa.com^
-||applela.za.com^
 ||applelab-ml.pages.dev^
 ||applelab.az^
 ||applelab.bd^
@@ -123141,7 +122953,6 @@
 ||applelaptopservice.com^
 ||applelaptopservice.in^
 ||applelaptopservicecenter.com^
-||applelaptopservicecenter.in^
 ||applelaptopservicecenter.net^
 ||applelaptopservicecenterbangalore.in^
 ||applelaptopservicecenterbangalore.in.laptopgenie.in^
@@ -123665,6 +123476,7 @@
 ||applelnc-store.info^
 ||applelnc-uk.my^
 ||applelnc.es^
+||applelnc.fr^
 ||applelnc.lat^
 ||applelnc.my^
 ||applelncsupport.ph^
@@ -123713,7 +123525,6 @@
 ||applelocalizar.sa.com^
 ||applelocalization.com^
 ||applelocalmaps.ph^
-||applelocate.com^
 ||applelocate.help^
 ||applelocated.help^
 ||applelocatedevice.ph^
@@ -123834,7 +123645,6 @@
 ||applelost1.ph^
 ||applelostmode.help^
 ||applelostmode.support^
-||applelostmydata.com^
 ||applelostproperty.ph^
 ||applelostverify.com.ph^
 ||applelot.com^
@@ -123844,6 +123654,7 @@
 ||applelotto.com^
 ||applelotusarts.com^
 ||applelouduser.xyz^
+||applelounge.com^
 ||applelounge.in^
 ||applelounge.kraffic.ai^
 ||applelounge.nl^
@@ -123881,6 +123692,7 @@
 ||applelovers.org^
 ||applelovers.student.itec.sch.id^
 ||appleloverscookbook.com^
+||appleloversexp.com^
 ||appleloverzones.gleeze.com^
 ||appleloverzoneteam.flashhub.net^
 ||appleloves.com^
@@ -125622,7 +125434,6 @@
 ||applemanyu.approject.net^
 ||applemanyu.domain-privacy-service.ch^
 ||applemanzana.com^
-||applemao.com^
 ||applemap-app.help^
 ||applemap-es.help^
 ||applemap-es.info^
@@ -125855,7 +125666,6 @@
 ||applemarketsal.com^
 ||applemarketshop.ir^
 ||applemarketstallbooking.co.uk^
-||applemarketstore.co.id^
 ||applemarketstore.com^
 ||applemarketstore.ru^
 ||applemarkett.ir^
@@ -125925,7 +125735,6 @@
 ||applemaster-abc-xyz.com^
 ||applemaster.com.pk^
 ||applemaster.com.pk.shopme.com.pk^
-||applemaster.de^
 ||applemaster.ir^
 ||applemaster.kr^
 ||applemaster.pk^
@@ -125994,7 +125803,6 @@
 ||applemax.pages.dev^
 ||applemax.ph^
 ||applemax.ru^
-||applemax.sk^
 ||applemax.xyz^
 ||applemax20011.workers.dev^
 ||applemaxconsulting.com^
@@ -126114,7 +125922,6 @@
 ||appleme.now.sh^
 ||appleme.shop^
 ||appleme.site^
-||appleme.top^
 ||appleme.workers.dev^
 ||applemead.aioouo.com^
 ||applemead.co.uk^
@@ -126189,6 +125996,7 @@
 ||applemediaindia.ph^
 ||applemedianetwork.com^
 ||applemediaplayer.ph^
+||applemediaservices.com^
 ||applemediaservices.com.ph^
 ||applemediaservices.ph^
 ||applemediation.com^
@@ -126319,7 +126127,6 @@
 ||applemerkez.com^
 ||applemerkezi.com^
 ||applemesa.com^
-||applemesh.click^
 ||applemessage.com^
 ||applemessages.com^
 ||applemessages.dev^
@@ -126875,7 +126682,6 @@
 ||applemtl.ph^
 ||applemtn.com^
 ||applemtnmusic.com^
-||applemtnrealty.com^
 ||applemtp.online^
 ||applemua126-com.workers.dev^
 ||applemuffin.com^
@@ -126956,7 +126762,6 @@
 ||applemusic.borisanv.com^
 ||applemusic.brandensanders.com^
 ||applemusic.buskingrobin.com^
-||applemusic.cc^
 ||applemusic.chrisjay.co^
 ||applemusic.christophergalovan.com^
 ||applemusic.cleon.app^
@@ -127500,7 +127305,6 @@
 ||applenews.entitlements.dtci.technology^
 ||applenews.entitlements.dtciqa.technology^
 ||applenews.entitlements.dtcisb.technology^
-||applenews.eu^
 ||applenews.eu.org^
 ||applenews.flatplan.io^
 ||applenews.globalcryptopress.com^
@@ -127644,6 +127448,7 @@
 ||applenn.shop^
 ||applenna.booztpremium.fi^
 ||applenna.p3a.com.br^
+||applenna.yamme.it^
 ||applennis.direct.quickconnect.to^
 ||applennn.cc^
 ||applennnmusic.workers.dev^
@@ -127792,6 +127597,7 @@
 ||applens.org^
 ||applens.pro^
 ||applens.shesss.com^
+||applens.store^
 ||applens.technozer.com^
 ||applens.technozer.in^
 ||applens.top^
@@ -127997,7 +127803,6 @@
 ||appleoff-online.com^
 ||appleoff.ru.com^
 ||appleoff.sa.com^
-||appleoff.za.com^
 ||appleoffer2026.com^
 ||appleoffer2026.com.studentffer2026.com^
 ||appleofferings.com^
@@ -129172,8 +128977,10 @@
 ||applepay-casino.com^
 ||applepay-casino.de^
 ||applepay-casino.eu^
+||applepay-casino.nl^
 ||applepay-casino.se^
 ||applepay-casinos-com.pages.dev^
+||applepay-casinos.com^
 ||applepay-casinos.de^
 ||applepay-casinos.nl^
 ||applepay-ci6.pages.dev^
@@ -129294,7 +129101,6 @@
 ||applepay.boozt.su^
 ||applepay.bpay.md^
 ||applepay.bsdev.es^
-||applepay.cc.cd^
 ||applepay.ccwu.cc^
 ||applepay.ch^
 ||applepay.cidercasino.com^
@@ -129342,7 +129148,6 @@
 ||applepay.ideliverd.com^
 ||applepay.immigrationdirectstaging.com^
 ||applepay.inaughtycat.com^
-||applepay.ink^
 ||applepay.ip-pay.ru^
 ||applepay.jackpotgo.club^
 ||applepay.joinisrguide.online^
@@ -129399,7 +129204,6 @@
 ||applepay.proyectos-web.es^
 ||applepay.psigate.com^
 ||applepay.qqmouse.com^
-||applepay.r-e-f-7842134.com^
 ||applepay.rauluriartejr.com^
 ||applepay.reap.ac^
 ||applepay.recommendnetworking.com^
@@ -129505,6 +129309,7 @@
 ||applepaycasino.it.ulkomaisetkasinot.com^
 ||applepaycasino.monster^
 ||applepaycasino.no^
+||applepaycasino.nz^
 ||applepaycasino.org^
 ||applepaycasino.se^
 ||applepaycasino.uk^
@@ -129527,6 +129332,7 @@
 ||applepaycasinoonline.org^
 ||applepaycasinoplay.com^
 ||applepaycasinos.bdfcharity.co.uk^
+||applepaycasinos.ca^
 ||applepaycasinos.com^
 ||applepaycasinos.com.loaf.dev.tooeasydev.com^
 ||applepaycasinos.de^
@@ -129694,6 +129500,7 @@
 ||applepaywallet.com^
 ||applepaywallets.ph^
 ||applepbp.pages.dev^
+||applepc.com.my^
 ||applepc.org^
 ||applepcasinos.com^
 ||applepcb.com^
@@ -129990,7 +129797,6 @@
 ||applepi.ca^
 ||applepi.cloud^
 ||applepi.co^
-||applepi.computer^
 ||applepi.de^
 ||applepi.dev^
 ||applepi.direct.quickconnect.to^
@@ -130176,7 +129982,6 @@
 ||applepie.now.sh^
 ||applepie.nyc^
 ||applepie.one^
-||applepie.online^
 ||applepie.org^
 ||applepie.pages.dev^
 ||applepie.party^
@@ -131221,6 +131026,7 @@
 ||applepro.de^
 ||applepro.download^
 ||applepro.es^
+||applepro.fr^
 ||applepro.in^
 ||applepro.it^
 ||applepro.jp^
@@ -132728,6 +132534,7 @@
 ||appleroofs.org^
 ||appleroofusa.com^
 ||appleroom.com^
+||appleroom.fr^
 ||appleroom.it^
 ||appleroom.ph^
 ||appleroom.ru^
@@ -132912,7 +132719,6 @@
 ||apples-0fficial-customer-support-9ef.pages.dev^
 ||apples-0fficial-customer-support.pages.dev^
 ||apples-0fficial-service-care.pages.dev^
-||apples-24-7-center-online-help.pages.dev^
 ||apples-24-7-supports.pages.dev^
 ||apples-24-x-7-get-helpline-com.pages.dev^
 ||apples-24-x-7-supports-coms.pages.dev^
@@ -132924,10 +132730,7 @@
 ||apples-24x7-connect.pages.dev^
 ||apples-24x7-contact.pages.dev^
 ||apples-24x7-customer-service.pages.dev^
-||apples-24x7-customer-support.pages.dev^
-||apples-24x7-customers-service.pages.dev^
 ||apples-24x7-help-experts.pages.dev^
-||apples-24x7-help-line-dyj.pages.dev^
 ||apples-24x7-help-line.pages.dev^
 ||apples-24x7-helps-experts.pages.dev^
 ||apples-24x7-helps-line.pages.dev^
@@ -132938,7 +132741,6 @@
 ||apples-24x7-support-helps.pages.dev^
 ||apples-24x7-support.pages.dev^
 ||apples-24x7-supports-nums.pages.dev^
-||apples-24x7-supports.pages.dev^
 ||apples-24x7help-line.pages.dev^
 ||apples-2zm.pages.dev^
 ||apples-342.pages.dev^
@@ -132979,8 +132781,6 @@
 ||apples-br-digi-care.pages.dev^
 ||apples-buscar.info^
 ||apples-c-au-np.iag.com.au^
-||apples-care-24x7.pages.dev^
-||apples-care-me.pages.dev^
 ||apples-care24x7supports.pages.dev^
 ||apples-center-help-1800.pages.dev^
 ||apples-club.com^
@@ -132989,9 +132789,7 @@
 ||apples-crm-demo.pages.dev^
 ||apples-cust0mer-help-care.pages.dev^
 ||apples-customer-care.pages.dev^
-||apples-customer-help-line.pages.dev^
 ||apples-customer-help-support-24-7.pages.dev^
-||apples-customer-helpline.pages.dev^
 ||apples-customer-service-24x7.pages.dev^
 ||apples-customer-service.pages.dev^
 ||apples-customer-support-24-7.pages.dev^
@@ -133026,8 +132824,6 @@
 ||apples-game9.com^
 ||apples-get-help.pages.dev^
 ||apples-get-helps.pages.dev^
-||apples-get-number.pages.dev^
-||apples-get-service.pages.dev^
 ||apples-grapes.com^
 ||apples-group.com^
 ||apples-hcgs-dietary-supplements.com.ph^
@@ -133041,7 +132837,6 @@
 ||apples-help-customer-center1800.pages.dev^
 ||apples-help-desk-24x7o5o1.pages.dev^
 ||apples-help-line-24x7.pages.dev^
-||apples-help-line-eyr.pages.dev^
 ||apples-help-line-numbers.pages.dev^
 ||apples-help-line-phone.pages.dev^
 ||apples-help-line.pages.dev^
@@ -133058,6 +132853,7 @@
 ||apples-honey-2023.bexclarkephotography.co.uk^
 ||apples-honey-the-r.bexclarkephotography.co.uk^
 ||apples-honey.bexclarkephotography.co.uk^
+||apples-icloudxteam1.luisblascabrera.com^
 ||apples-imac-5.tailaf647d.ts.net^
 ||apples-imac-536.tail9f8b8e.ts.net^
 ||apples-imac-6-2.tail27156b.ts.net^
@@ -133399,7 +133195,6 @@
 ||apples.kperimenis.gr^
 ||apples.kz^
 ||apples.lezbunny.com^
-||apples.life^
 ||apples.link^
 ||apples.live^
 ||apples.logoarena.com^
@@ -133542,12 +133337,9 @@
 ||apples247-help-rhl-center.pages.dev^
 ||apples24x7-ios-helpline.pages.dev^
 ||apples24x7-phone-support.pages.dev^
-||apples24x7-service.pages.dev^
 ||apples24x7.workers.dev^
 ||apples24x7bakercontactinfoguides.pages.dev^
-||apples24x7care01.pages.dev^
 ||apples24x7customer-helps.pages.dev^
-||apples24x7customercare.pages.dev^
 ||apples24x7floralcare-mac-desk.pages.dev^
 ||apples24x7iosmacsupporttolline.pages.dev^
 ||apples24x7iosmacsupporttollone.pages.dev^
@@ -133822,7 +133614,6 @@
 ||applesandbananaspreschool-contact.pages.dev^
 ||applesandbananaspreschool-daycare.pages.dev^
 ||applesandbananaspreschool-founders-msg.pages.dev^
-||applesandbananaspreschool.com^
 ||applesandbananaspreschool.pages.dev^
 ||applesandbananasslp.com^
 ||applesandbananasstore.com^
@@ -134078,6 +133869,7 @@
 ||applesaresquare.com^
 ||applesarkar.dipokcray.com^
 ||applesarmor.com^
+||applesarmy.com^
 ||applesart.xyz^
 ||applesartt.com^
 ||applesarv.info^
@@ -134325,7 +134117,6 @@
 ||applescards.com^
 ||applescare.in.103-86-176-182.cpanel.site^
 ||applescare24x7.pages.dev^
-||applescares24x7.pages.dev^
 ||applescarf.com.my^
 ||applescashonhand.ph^
 ||applescasino.com^
@@ -134584,8 +134375,6 @@
 ||applesecrets.org^
 ||applesecrets.skystack.xyz^
 ||applesecur.ity.ch^
-||applesecure.click^
-||applesecure.com^
 ||applesecure.nl^
 ||applesecure.ph^
 ||applesecure.safernet.org.uk^
@@ -136040,7 +135829,6 @@
 ||appleshopfashion.com^
 ||appleshopfiles.com^
 ||appleshopfzco.ru^
-||appleshopier.com^
 ||appleshopiii.info^
 ||appleshopik.space^
 ||appleshopja.store^
@@ -136813,6 +136601,7 @@
 ||applesom.co.uk^
 ||applesom.dagaarsoft.app^
 ||applesomerset108.workers.dev^
+||applesometimes.com^
 ||appleson-bk.synology.me^
 ||appleson-judd.co.uk^
 ||appleson.co^
@@ -136866,7 +136655,6 @@
 ||applesoporte.com.ph^
 ||applesoporte.com.se^
 ||applesoporte.digital^
-||applesoporte.es^
 ||applesoporte.help^
 ||applesoporte.info^
 ||applesoporte.lat^
@@ -136888,6 +136676,7 @@
 ||applesopport.help^
 ||applesoranges-staging.ca^
 ||applesoranges.ai^
+||applesoranges.ca^
 ||applesorangesdc.com^
 ||applesorangesmedia.com^
 ||applesorcerer.com^
@@ -137072,7 +136861,6 @@
 ||applespesialisten-no-42413.pages.dev^
 ||applespesialisten.no^
 ||applespetboutique.com^
-||applespg.com^
 ||applesphere.blog^
 ||applesphere.fr^
 ||applesphynx4.doodlekit.com^
@@ -137327,7 +137115,6 @@
 ||applesreview.com^
 ||applesri.com^
 ||applesrilanka.com^
-||applesrilanka.lk^
 ||applesrm.com^
 ||applesroot.com^
 ||applesrpg.com^
@@ -137347,7 +137134,6 @@
 ||appless.cc^
 ||appless.cloud^
 ||appless.co.jp^
-||appless.co.uk^
 ||appless.co.za^
 ||appless.com^
 ||appless.com.br^
@@ -137543,6 +137329,7 @@
 ||applestarcreative.com^
 ||applestardependent.rent^
 ||applestardigi.ir^
+||applestare.fr^
 ||applestarfertile.club^
 ||applestarflow.com^
 ||applestarflow.xyz^
@@ -137847,6 +137634,7 @@
 ||applestore-sh2.com^
 ||applestore-stage.rewardops.io^
 ||applestore-sub.new10server.ir^
+||applestore-support.fr^
 ||applestore-transaction-verify.picslideshowmaker.com^
 ||applestore-watch.pages.dev^
 ||applestore-webhooks.lfstrm.tv^
@@ -137935,7 +137723,6 @@
 ||applestore.openv.eu.org^
 ||applestore.org^
 ||applestore.org.ua^
-||applestore.pages.dev^
 ||applestore.pk^
 ||applestore.pl^
 ||applestore.pp.ua^
@@ -138050,7 +137837,6 @@
 ||applestorehosseini.com^
 ||applestorehub.com^
 ||applestoreiaoae.ph^
-||applestoreid.net^
 ||applestoreid.ph^
 ||applestoreiman.ir^
 ||applestoreinc.ph^
@@ -138104,6 +137890,7 @@
 ||applestorenp.com^
 ||applestoreonline.ph^
 ||applestoreoriginal.pages.dev^
+||applestoreparis.fr^
 ||applestoreparts.ge^
 ||applestorepersian.ir^
 ||applestorephilippines.ph^
@@ -138133,7 +137920,6 @@
 ||applestores.ph^
 ||applestores.pk^
 ||applestores.rs^
-||applestores.ru^
 ||applestoresales.org.ph^
 ||applestoresbd.com^
 ||applestoresbd.com.coctopupbd.com^
@@ -138146,7 +137932,6 @@
 ||applestoresitunesusenwwww.gscs.im^
 ||applestoresonline.com^
 ||applestoresoroush.pages.dev^
-||applestorespb.ru^
 ||applestoresuper.direct.quickconnect.to^
 ||applestoresyria.com^
 ||applestoretehran.com^
@@ -138573,7 +138358,6 @@
 ||applesupport-bcr.com.ph^
 ||applesupport-bcsautopaints.ph^
 ||applesupport-bdo.ph^
-||applesupport-beilpeine.ph^
 ||applesupport-belastingdienst.ph^
 ||applesupport-belfius.com.ph^
 ||applesupport-belfius.ph^
@@ -138879,7 +138663,6 @@
 ||applesupportbr.com.ph^
 ||applesupportcanada.com.ph^
 ||applesupportcenter.com^
-||applesupportcentre.com^
 ||applesupportcm.com^
 ||applesupportcolchester.co.uk^
 ||applesupportcontactnumber.ph^
@@ -141091,7 +140874,6 @@
 ||appletjenester.no^
 ||appletk.boostlet.com^
 ||appletk.bztpay.com^
-||appletk.shop^
 ||appletk26.workers.dev^
 ||appletkan.com^
 ||appletkost.se^
@@ -145249,6 +145031,7 @@
 ||appletsolution.tech^
 ||appletsolutions.com^
 ||appletsparty.com.br^
+||appletspeedingfacing.com^
 ||appletsquestion.nn.cagoe.com^
 ||appletsrvlimin.xinjhe.com^
 ||appletssinc.ph^
@@ -146017,7 +145800,6 @@
 ||appleuser.synology.me^
 ||appleuser24.ir^
 ||appleuser2987.workers.dev^
-||appleuser6348.workers.dev^
 ||appleuser9735.top^
 ||appleuserclub.com^
 ||appleuserdeutschland.de^
@@ -147210,7 +146992,6 @@
 ||applevi.com^
 ||applevia.ordersini.my^
 ||applevia4u.ordersini.my^
-||applevibe.click^
 ||applevibe.com^
 ||applevibe.ir^
 ||applevibes.com^
@@ -147666,6 +147447,7 @@
 ||applevpn.teleplan.no^
 ||applevpn.xyz^
 ||applevpnapp.cc^
+||applevpnapp.com^
 ||applevpraci.cz^
 ||applevpraxi.cz^
 ||applevps.us^
@@ -147855,7 +147637,6 @@
 ||applewatch-staging.vitalitypartners.co.uk^
 ||applewatch-storethailand.click^
 ||applewatch-strap.com^
-||applewatch-studio7-thailand.asia^
 ||applewatch-studio7thailand.click^
 ||applewatch-studio7thailand.io.vn^
 ||applewatch-test.vitalitypartners.co.uk^
@@ -148590,7 +148371,6 @@
 ||applewins.pages.dev^
 ||applewinter.cv^
 ||applewinter.ph^
-||applewintool.com^
 ||applewipe.net^
 ||applewiper.com^
 ||applewipes.com^
@@ -150901,6 +150681,7 @@
 ||ar4chive.org^
 ||ar5chive.org^
 ||araamazon.netcraze.club^
+||araapple.com^
 ||arabianamazon.com^
 ||aradapple1.workers.dev^
 ||aradisesapple.com^
@@ -151356,6 +151137,7 @@
 ||arsenaladidas.co.uk^
 ||arsenousapplepie.com^
 ||arshiamarkaziapple.ir^
+||arshive.org^
 ||arsiv-amazon.ph^
 ||arsiv-apple.ph^
 ||arsivamazon.ph^
@@ -151702,6 +151484,7 @@
 ||asphaltsealcoatingappleton.com^
 ||aspiradorasamazon.com^
 ||aspiring-crabapple.workers.dev^
+||aspiringapples.com^
 ||aspple.com^
 ||asqk.com^
 ||assainissement-guyane-amazonie-environnement.com^
@@ -153742,7 +153525,6 @@
 ||ayano-applefood.com^
 ||ayano-applefood.jp^
 ||ayano-applefood.ph^
-||ayapple.com^
 ||aycapple.com^
 ||aydacity-app.net^
 ||aydacity.de^
@@ -154089,8 +153871,10 @@
 ||b8udni.de^
 ||b8uecher.de^
 ||b9illa.at^
+||b9inance.com^
 ||b9ing.com^
 ||b9lla.at^
+||b9nance.com^
 ||b9ng.com^
 ||b9oking.com^
 ||b9ooking.com^
@@ -155710,7 +155494,6 @@
 ||bapplenet.com^
 ||bapplenet.mom^
 ||bapplepartyrentals.com^
-||bapplepizza.com^
 ||bapplequistmimir.direct.quickconnect.to^
 ||bapplesapples.com^
 ||bapplesource.ph^
@@ -157637,6 +157420,7 @@
 ||bestapple.com^
 ||bestapple.com.ph^
 ||bestapple.com.ua^
+||bestapple.net^
 ||bestapple.or.kr^
 ||bestappleaccessories.com^
 ||bestappleaccessories.ph^
@@ -157777,7 +157561,6 @@
 ||bestsellingamazon.ph^
 ||bestsellingamazonproduct.shop^
 ||bestsellingamazonproducts.ph^
-||bestsellingproductsonamazon.com^
 ||bestshoes-amazon.ph^
 ||bestshopapplesupport.com.ph^
 ||bestsmartglassesonamazon.doodlekit.com^
@@ -158442,7 +158225,6 @@
 ||bigappleaccountingcpa.countingworks.app^
 ||bigappleaccountingfirm.com^
 ||bigappleaccountingfirm.info^
-||bigappleaccountingfirm.online^
 ||bigappleaccountingfirm.org^
 ||bigappleacs.com^
 ||bigappleaction.com^
@@ -160504,6 +160286,7 @@
 ||bingm.com^
 ||bingmyamazon.ph^
 ||bingn.com^
+||bingo.com^
 ||bingoogolapple.cn^
 ||bingoogolapple.workers.dev^
 ||bingostaxxamazonfury.nl^
@@ -160970,6 +160753,7 @@
 ||blackapple.tail9bec26.ts.net^
 ||blackapple.to^
 ||blackapple.to.dniasvensven.com^
+||blackapple.tv^
 ||blackapple.uk^
 ||blackapple.xyz^
 ||blackapple.zhougongsy.com^
@@ -161020,6 +160804,7 @@
 ||blackappleindustries.com^
 ||blackappleindustry.com^
 ||blackappleinvestmentholdings.co.za^
+||blackappleinvestments.co.za^
 ||blackapplelab.com^
 ||blackapplelabs.com^
 ||blackapplelimited.com^
@@ -161737,6 +161522,7 @@
 ||bluedartamazonbookawar.com.ph^
 ||bluedartamazonuk.com.ph^
 ||bluedartamazonuk.ph^
+||blueduckredapple.com^
 ||bluegreenamazon.ph^
 ||bluehost-adidas-paypaldetails.com.ph^
 ||bluehost-amazonbookawar-garantibbva.com.ph^
@@ -162295,6 +162081,7 @@
 ||bookingd.com^
 ||bookinge.com^
 ||bookingf.com^
+||bookingg.com^
 ||bookingh.com^
 ||bookingi.com^
 ||bookingk.com^
@@ -164450,6 +164237,7 @@
 ||bung.com^
 ||buni.de^
 ||bunkerstaproomapplewood.com^
+||bunningscapple.com^
 ||bunny-amazon-link.pages.dev^
 ||bunnyapple.com^
 ||bunnyappletreats.co.za^
@@ -165111,7 +164899,6 @@
 ||c1-apple.icu^
 ||c1-apple.sbs^
 ||c1.net^
-||c10-amazon.top^
 ||c11tgpt.com^
 ||c1atgpt.com^
 ||c1ecath1on.de^
@@ -165878,6 +165665,7 @@
 ||cannedpineapple.org^
 ||cannedpineappleco.com^
 ||cannesapple.15minprojektai.lt^
+||canneslions-amazonadvertising.com^
 ||canningappledisk.direct.quickconnect.cn^
 ||canningappledisk.direct.quickconnect.to^
 ||canoaculturaldaamazonia.site.radio.br^
@@ -166118,7 +165906,6 @@
 ||cardamazonas.org^
 ||cardamazonasvirtual.com^
 ||cardapioamazon.com^
-||cardapple.co^
 ||cardapple.com^
 ||cardapple.credit^
 ||cardapple.info^
@@ -166164,14 +165951,11 @@
 ||careemapplesupport.com.ph^
 ||careemmyamazon.com.ph^
 ||career-apple.com^
-||careeradidasnext.info^
 ||careeramazon.com^
 ||careeramazon.ph^
 ||careerapple.com^
-||careerbuildadidas.info^
 ||careerchoice.amazon^
 ||careerfutureadidas.info^
-||careerpathadidas.info^
 ||careerpathadidas.online^
 ||careers-amazon.ph^
 ||careersatapple.com^
@@ -172298,6 +172082,7 @@
 ||chatgpt.pleskns.com^
 ||chatgpt.plumbing^
 ||chatgpt.plus^
+||chatgpt.pm^
 ||chatgpt.pn^
 ||chatgpt.pnc^
 ||chatgpt.pohl^
@@ -172715,6 +172500,7 @@
 ||chatgpt.wedding^
 ||chatgpt.weibo^
 ||chatgpt.weir^
+||chatgpt.wf^
 ||chatgpt.whoswho^
 ||chatgpt.wiardweb.com^
 ||chatgpt.wien^
@@ -174623,6 +174409,7 @@
 ||cinnamon-pineapplefish.ts.net^
 ||cinnamon-rolls-with-apple-pie-filling.pages.dev^
 ||cinnamonapplebreadrecipe.lyfwithlisa.com^
+||cinnamonapplepie.com^
 ||cinnamonapples.site^
 ||cinnamononapplesauce.ph^
 ||cinnebar-pineapplefish.ts.net^
@@ -174686,7 +174473,6 @@
 ||ciouglas.de^
 ||cip-amazon.com^
 ||cipamazonas.org^
-||cipamazonas.org.pe^
 ||cipamazonas.sacpro.pe^
 ||cipamazonsc.smartlinks.swap.fm^
 ||cipiamazon.ph^
@@ -174936,6 +174722,7 @@
 ||ck-apple.biz^
 ||ck-apple.click^
 ||ck-apple.xyz^
+||ck.com^
 ||cka.ms^
 ||ckapple.com^
 ||ckatgpt.com^
@@ -175859,7 +175646,6 @@
 ||codyappleton.com^
 ||codybpriceapples58.workers.dev^
 ||codyjapplegate.com^
-||coenbase.com^
 ||coensdriedapples.ca^
 ||coep.ch^
 ||coeputeruniverse.net^
@@ -175965,19 +175751,16 @@
 ||coinbasc.com^
 ||coinbasd.com^
 ||coinbasde.com^
-||coinbase-amazonbookawar-iitd.ph^
 ||coinbase-amazonbookawar.com.ph^
 ||coinbase-amazonbookawar.ph^
 ||coinbase-amazoncapital-googleplsly.ph^
 ||coinbase-amazoncapital.ph^
-||coinbase-anzamazonbooka-bancsabadell.com.ph^
 ||coinbase-anzamazonbooka.com.ph^
 ||coinbase-applesupport-ninjavan.ph^
 ||coinbase-applesupport.com.ph^
 ||coinbase-deutschepost-anzamazonbooka.com.ph^
 ||coinbase-googlepeey-anzamazonbooka.com.ph^
 ||coinbase0.com^
-||coinbase1.com^
 ||coinbase2.com^
 ||coinbase3.com^
 ||coinbase4.com^
@@ -175997,7 +175780,6 @@
 ||coinbasel.com^
 ||coinbasellc-adidas-ninjavan.com.ph^
 ||coinbasellc-adidas.com.ph^
-||coinbasellc-amazon.ph^
 ||coinbasellc-amazonbookawar-bancoestado.ph^
 ||coinbasellc-amazonbookawar-global.com.ph^
 ||coinbasellc-apple.com.ph^
@@ -176018,7 +175800,6 @@
 ||coinbasey.com^
 ||coinbasg.com^
 ||coinbasm.com^
-||coinbaso.com^
 ||coinbasqe.com^
 ||coinbasr.com^
 ||coinbass.com^
@@ -176078,6 +175859,7 @@
 ||coinldase.com^
 ||coinllbase.com^
 ||coinmbase.com^
+||coinnbase.com^
 ||coinnecteddots.online^
 ||coinpineapple.xyz^
 ||coinrad.de^
@@ -176238,7 +176020,6 @@
 ||colrbase.com^
 ||coltabo.de^
 ||coltenappleby.com^
-||com-amazon.click^
 ||com-amazone-case.ph^
 ||com-apple-destiny.workers.dev^
 ||com-apple-remotemanagement-4wf.pages.dev^
@@ -176258,6 +176039,7 @@
 ||com-appledisableaccountreasons.info^
 ||com-appleid-service.ph^
 ||com-appleid-support.nut.cc^
+||com-appleid.fr^
 ||com-appleidsupportverification.ph^
 ||com-appleloginaccountverifycationwebapps.ph^
 ||com-appleproblem.ph^
@@ -178646,7 +178428,6 @@
 ||cpcapples.com^
 ||cpcintlappleco.com^
 ||cpcjr2jy-appleid.pages.dev^
-||cpcontactsinbformationscwabamazonpaymentbillzonamazon.129-121-117-207.cpanel.site^
 ||cpdiapple.billchung.co^
 ||cpeamazoniatours.transportsistems.com^
 ||cphatgpt.com^
@@ -178667,7 +178448,6 @@
 ||cpiegamcs.com^
 ||cpiegames.com^
 ||cpielemax.de^
-||cpinbase.com^
 ||cpineapplecr.ph^
 ||cplcgamcs.com^
 ||cplcgames.com^
@@ -179086,6 +178866,7 @@
 ||crapples.com^
 ||crappleshortfilm.com^
 ||crapplet.co.in^
+||crapplet.in^
 ||crapplet.in.prod.hosts.ooklaserver.net^
 ||crapplet.io^
 ||crapplets.com^
@@ -179153,7 +178934,6 @@
 ||createjwtforsigninwithapple.boozt.su^
 ||createprimevideo.amazon^
 ||createspace-amazon.ph^
-||createteamadidas.info^
 ||createwithadidas.info^
 ||createwithadidas.online^
 ||creation-apple.cube3development.co.uk^
@@ -184779,6 +184559,7 @@
 ||destinoamazonia.com^
 ||destinosdaamazonia.com^
 ||destiny-amazonsaurus.workers.dev^
+||destock-apple.fr^
 ||desutschebank.de^
 ||desutschepost.de^
 ||det-ta-g7gamazon.ngo.ph^
@@ -186728,6 +186509,7 @@
 ||dirtypineapple.net^
 ||dirtypineapple.us^
 ||dirtypineapplehtx.com^
+||dirtypineappleprints.com^
 ||dirtypineapplesls.com^
 ||dirtypinkapple.com^
 ||dirtypinkpineapple.com^
@@ -187849,6 +187631,7 @@
 ||doamazonasaonilo.com^
 ||doamorris.de^
 ||doapple.com^
+||doapple.net^
 ||doapple.site^
 ||doappledolife.com^
 ||doatolib.de^
@@ -188618,6 +188401,7 @@
 ||dopcmorris.de^
 ||dopctolib.de^
 ||dopeamazonstuff.com^
+||dopiestdappled.com^
 ||dopuglas.de^
 ||doqglas.de^
 ||dora-apple.com^
@@ -190482,6 +190266,7 @@
 ||eamazonas.com^
 ||eamazonas.mnunesinformatica.com^
 ||eamazonaws.cnwww.cqweikong.com^
+||eamazondigital.com^
 ||eamazonfresh.store.cv^
 ||eamazongift.com^
 ||eamazonia.org^
@@ -190799,6 +190584,7 @@
 ||ebasy.com^
 ||ebasy.de^
 ||ebat-kleinanzeigen.de^
+||ebat.com^
 ||ebat.de^
 ||ebaty-kleinanzeigen.de^
 ||ebau-kleinanzeigen.de^
@@ -201464,8 +201250,6 @@
 ||enchantedapples.net^
 ||enchanting-pineapple.aploconnects.com^
 ||encinitasapplerepair.com^
-||encofradosamazon.com^
-||encofradosamazon.com.fenixestudioempresarial.com^
 ||encontraamazonas.com.br^
 ||encontrar-apple-soporte.us^
 ||encontrar-apple.com^
@@ -203116,7 +202900,6 @@
 ||etvamazonas.com^
 ||etwsy.com^
 ||etwy.com^
-||etxsy.com^
 ||ety.com^
 ||etyamazon.com^
 ||etys.com^
@@ -203955,7 +203738,6 @@
 ||facebook-gucci-amazoncapital.com.ph^
 ||facebooka.com^
 ||facebookadidas.biz.ua^
-||facebookandamazon.ph^
 ||facebookanzamazonbooka.com.ph^
 ||facebookb.com^
 ||facebookc.com^
@@ -204029,7 +203811,6 @@
 ||faceboolc.com^
 ||faceboole.com^
 ||faceboolik.com^
-||faceboolk.com^
 ||faceboollc.com^
 ||faceboollk.com^
 ||faceboom.com^
@@ -204084,11 +203865,8 @@
 ||facetime-apple.s-apss.com^
 ||facetime-apple.s-weeb.com^
 ||facetime-apples.com^
-||facetime-live-apple.com^
 ||facetime-live-chat-apple.com^
 ||facetime-live-chat-apple.net^
-||facetime-live-chat-apples.com^
-||facetime-live-chat-apples.com.therehubs.com^
 ||facetime-live-chats-apple.com^
 ||facetimeapple.com^
 ||facetimeapple.online^
@@ -206295,11 +206073,10 @@
 ||fiiverr.com^
 ||fijverr.com^
 ||fike.com^
+||fiktok.com^
 ||fikverr.com^
 ||filbertappledormski.com^
 ||fileamazon.ph^
-||fileappleengine.com^
-||fileapplelink.com^
 ||fileapples.ph^
 ||filegrappler.com^
 ||files-applecompare.pages.dev^
@@ -206448,12 +206225,10 @@
 ||find-on-amazon.taekwondo4fitness.com^
 ||findable-apple.live^
 ||findable-apple.online^
-||findadidaspeople.info^
 ||findamazon.ph^
 ||findamazongifts.thetravelfind.com^
 ||findamazongooddeals.com^
 ||findamazongreatdeals.com^
-||findamazonproduct.online^
 ||findapple-inc.com^
 ||findapple-offline.com^
 ||findapple-signin.co^
@@ -206477,7 +206252,6 @@
 ||finddevices-apple.live^
 ||findeviceapple.lat^
 ||findfutureadidas.info^
-||findfutureadidas.online^
 ||findimyapple.net.ph^
 ||finding-apple.com^
 ||findlapple.us^
@@ -206498,7 +206272,6 @@
 ||findmy-apple.icu^
 ||findmy-apple.info^
 ||findmy-apple.my^
-||findmy-apple.net^
 ||findmy-apple.us.com^
 ||findmy-appleicloud.click^
 ||findmy-appleid-lcloud.co^
@@ -206532,7 +206305,6 @@
 ||findmyapple.help^
 ||findmyapple.in^
 ||findmyapple.jtf-0.com^
-||findmyapple.ru.com^
 ||findmyapple.services^
 ||findmyapplecc.help^
 ||findmyappleid.info^
@@ -206566,7 +206338,6 @@
 ||findonamazon.taekwondo4fitness.com^
 ||findoutreviveamazon.info^
 ||findpeopleadidas.info^
-||findphone-apple.support^
 ||finds-apple.com^
 ||findshubamazon.com^
 ||findsupportapple.help^
@@ -207375,6 +207146,7 @@
 ||fliesen-kappler.pagescdn.com^
 ||flightamazon.lk^
 ||flightapple.com^
+||flightradar24.de^
 ||flind-appleid.com^
 ||flintappleclub.com.futuresite.register.com^
 ||flip-the-system-amazon-review.pages.dev^
@@ -207712,7 +207484,6 @@
 ||fmi-applelat.info^
 ||fmi-applemap.com^
 ||fmi-appleni.info^
-||fmi-find-apple.com^
 ||fmi-map-apple.info^
 ||fmi-support-apple.ph^
 ||fmiapple-findmy-com.us^
@@ -208610,6 +208381,7 @@
 ||freg.at^
 ||frei.at^
 ||freibonappler.com.ph^
+||freight-amazon.com^
 ||freight-amazon.com.ph^
 ||freight.amazon^
 ||freightamazon.com^
@@ -209608,7 +209380,6 @@
 ||g00glc.de^
 ||g00gle.com^
 ||g00gle.de^
-||g00qle.com^
 ||g00qle.de^
 ||g0ecfedc654amazonaf-45bb-a6ee-e0c7fc93dc87.kennelstudio.com^
 ||g0og1e.com^
@@ -209640,6 +209411,7 @@
 ||g1mesplanet.com^
 ||g1mesplanet.de^
 ||g1mesware.at^
+||g1thub.com^
 ||g1thud.com^
 ||g1thulb.com^
 ||g1tlhub.com^
@@ -210312,7 +210084,6 @@
 ||gamazone.ro^
 ||gamazone.ro.harmonydigital.ro^
 ||gamazone.store^
-||gamazonefb.cc^
 ||gamazones.com^
 ||gamazoni.com^
 ||gamazonienodonc.workers.dev^
@@ -211214,7 +210985,6 @@
 ||gapple-co-uk-2766.pages.dev^
 ||gapple-co.com^
 ||gapple-edugame.pages.dev^
-||gapple.ai^
 ||gapple.bond^
 ||gapple.ca^
 ||gapple.cc^
@@ -213103,7 +212873,6 @@
 ||getsu-amazon.pages.dev^
 ||getsupport-app-applestore-secure2customers.ph^
 ||getsupport-apple.app^
-||getsupport-apple.co^
 ||getsupport-apple.com.mx^
 ||getsupport-idmsasub-idapple.ph^
 ||getsupportapple.com^
@@ -214274,6 +214043,7 @@
 ||ggmx.de^
 ||ggmx.net^
 ||ggnome-look.org^
+||ggogle.com^
 ||ggoogle.com^
 ||ggoogle.de^
 ||ggportal.com^
@@ -214411,7 +214181,6 @@
 ||gighub.com^
 ||gigthub.com^
 ||gihtub.com^
-||gihub.com^
 ||giibriappletao.net.ph^
 ||giithub.com^
 ||gijthub.com^
@@ -217612,7 +217381,6 @@
 ||goldapple.steamox.online^
 ||goldapple.steuerfachanwalt.de^
 ||goldapple.steveossubs.com^
-||goldapple.stocktonn.com^
 ||goldapple.store^
 ||goldapple.stormofstories.com^
 ||goldapple.stratedgx.fr^
@@ -218207,7 +217975,6 @@
 ||goldengrahams-amazonprime.ph^
 ||goldengrahamsamazonprime.ph^
 ||goldengrapplers.com^
-||goldenmeriksapple.top^
 ||goldenpicklepineapple.com^
 ||goldenpineapple.app^
 ||goldenpineapple.berlin^
@@ -218304,7 +218071,6 @@
 ||gontabo.de^
 ||gonzalesapple75.ph^
 ||goo-gle.com^
-||goo-gle.de^
 ||goo.gle.com^
 ||goo.gle.de^
 ||goo0gle.com^
@@ -218514,9 +218280,11 @@
 ||googble.de^
 ||googde.com^
 ||googde.de^
+||googe.com^
 ||googe.de^
 ||googel.com^
 ||googel.de^
+||googfle.com^
 ||googfle.de^
 ||googgle.com^
 ||googgle.de^
@@ -218595,7 +218363,6 @@
 ||googleadidas.com.ph^
 ||googleaiopenaimicrosofthuggingfaceappleink.zendesk.com^
 ||googleamazon.com.ph^
-||googleamazon.net^
 ||googleamazondeals.ph^
 ||googleapple.direct.quickconnect.to^
 ||googleapple.pages.dev^
@@ -219546,7 +219313,6 @@
 ||grannysmithsapples.com^
 ||grannysmithsapples.direct.quickconnect.to^
 ||grannysmithsapples1921.com^
-||granpshabet-apple.vip^
 ||grantappleton.co.za^
 ||grantappleton.co.za.154-0-175-128.cpanel.site^
 ||grantsgrapple.com^
@@ -220473,7 +220239,6 @@
 ||grapples-for-tractors.pages.dev^
 ||grapples-landing.pages.dev^
 ||grapples-macbook-pro.taildbcf7b.ts.net^
-||grapples-uncertainty.click^
 ||grapples.au^
 ||grapples.com.au^
 ||grapples.info^
@@ -220714,6 +220479,7 @@
 ||grapplexpro.ph^
 ||grappleyarder.com.ph^
 ||grappleyukon.ca^
+||grapplezilla.com^
 ||grapplezillapodcast.com^
 ||grapplezone.co.uk^
 ||grapplezone.com^
@@ -220733,6 +220499,7 @@
 ||gratefulredapples.com^
 ||gratis-versand-durch-amazon.laufbandklappbar.de^
 ||gratisamazongutschein.de^
+||gratisapple26.com^
 ||gratisversand-durch-amazon.buerostuhlergonomisch.de^
 ||grattonapplets.com^
 ||graunhealthcare.com^
@@ -222418,7 +222185,6 @@
 ||grower.com^
 ||growfreshapples.com^
 ||growfutureadidas.com^
-||growfutureadidas.info^
 ||growingamazon.com^
 ||growingapple.com^
 ||growingapples.co.uk^
@@ -222439,7 +222205,6 @@
 ||growthforamazon.com^
 ||growthos-amazon-connect-demo.pages.dev^
 ||growwithadidas.info^
-||growwithadidas.online^
 ||growwithpineapple.com^
 ||growyouramazon.com^
 ||growyouramazonbiz.ph^
@@ -223189,7 +222954,6 @@
 ||habibovramazon-o11o.workers.dev^
 ||habitaramazonia.com.br^
 ||habitatamazonas.org^
-||habitatsuramazonas.org^
 ||hablemosdeapple.com^
 ||habndy-signatur.at^
 ||haboutdemapplescakery.com^
@@ -224175,7 +223939,6 @@
 ||hase.de^
 ||hasegawadc-applehoikuen.jp^
 ||hasenherzamazone.ph^
-||hasewabpppleaseupdatepaymntamazonwabppvenmo.129-121-117-207.cpanel.site^
 ||hashapple.xyz^
 ||hashapples.com^
 ||hashleychapple.pages.dev^
@@ -225741,7 +225504,6 @@
 ||help-apple.kz^
 ||help-apple.support^
 ||help-apple.us^
-||help-appleid.com^
 ||help-appleld.com^
 ||help-applepay.com^
 ||help-apples-jp.cfd^
@@ -227628,6 +227390,7 @@
 ||hhwappleus.workers.dev^
 ||hi-amazonia.ph^
 ||hi-apple.co.kr^
+||hi-apple.com^
 ||hi-appleid.com^
 ||hi-appleren.pages.dev^
 ||hi-apples.ru^
@@ -227792,7 +227555,6 @@
 ||hiringamazon.com^
 ||hiringamazon.in^
 ||hiringamazon.ph^
-||hiringfutureadidas.info^
 ||hiringpineapple.com^
 ||hirnbach.de^
 ||hiroapplefun3737.com^
@@ -229344,7 +229106,6 @@
 ||horseappleacres.us^
 ||horseapplecanes.com^
 ||horseapplefarms.com^
-||horseapplepublishing.com^
 ||horseapples.cc^
 ||horsefly-piapple.sbs^
 ||horseladygiftsonamazon.com^
@@ -229629,7 +229390,6 @@
 ||hoveibeenpwned.com^
 ||hovnbach.de^
 ||how-can-i-find-my-apple-id-password.pages.dev^
-||how-do-i-change-my-apple-password.pages.dev^
 ||how-do-i-reset-my-apple-password.pages.dev^
 ||how-many-miles-do-nitto-trail-grapplers-last.pages.dev^
 ||how-much-is-amazon-prime.pages.dev^
@@ -230032,6 +229792,7 @@
 ||httpp-apple.com^
 ||httpps-apple.com^
 ||https-apple.cloud^
+||https-apple.com^
 ||https-apple.com.ng^
 ||https-apple.com.ph^
 ||https-apple.live.anonymouskit.org^
@@ -231730,7 +231491,6 @@
 ||icydn-apple.com.ph^
 ||icymiapple.com^
 ||id-aidapple.ectasgroup.com^
-||id-amazon-login.co^
 ||id-amazon-login.ph^
 ||id-amazon.co^
 ||id-amazon.de.amzu.de^
@@ -231966,7 +231726,6 @@
 ||idcfinotexists769876987654321notexistsnotexistszclquamazon.com.deni.do^
 ||idcfnotexists8765476987654321notexistsnotexistszclquamazon.com.deni.do^
 ||idcfnotexists8769832987654321notexistsnotexistszclquamazon.com.deni.do^
-||idcheckappleidsupport.com^
 ||idcjedcbnotexists436107654321notexistsnotexistszclquamazon.com.deni.do^
 ||idcjedcbnotexists876547654321notexistsnotexistszclquamazon.com.deni.do^
 ||idcjedcnotexists5432187654321notexistsnotexistszclquamazon.com.deni.do^
@@ -234529,7 +234288,6 @@
 ||ikariajuice-powder-amazon84off.colibrim.com^
 ||ikarialeanbellyjuiceamazon.colibrim.com^
 ||ikarthik-apple.workers.dev^
-||ikas-amazon-app-dev.ikasapps.com^
 ||ikauf1and.de^
 ||ikaufiand.de^
 ||ikauflamd.de^
@@ -235501,11 +235259,9 @@
 ||iloveapple.app^
 ||iloveapple.co.kr^
 ||iloveapple.com^
-||iloveapple.com.ua^
 ||iloveapple.de^
 ||iloveapple.it^
 ||iloveapple.mercadophone.tech^
-||iloveapple.top^
 ||iloveapple.workers.dev^
 ||iloveappleapi.mercadophone.tech^
 ||iloveapplebees.com^
@@ -236782,6 +236538,7 @@
 ||inkdapplestudio.workers.dev^
 ||inke.com^
 ||inkedamazoness.com^
+||inkedin.com^
 ||inkibra-site-driver-feat-sign-in-with-apple-93c6cd.cloudflare.app^
 ||inlet-apple-xingkong.com^
 ||inlovewithapple.com^
@@ -237125,7 +236882,6 @@
 ||instagfam.com^
 ||instagfram.com^
 ||instaggram.com^
-||instaghram.com^
 ||instagpam.com^
 ||instagr-am.com^
 ||instagr.am.com^
@@ -237724,7 +237480,6 @@
 ||instont-gaming.com^
 ||instqagram.com^
 ||instqant-gaming.com^
-||instqgram.com^
 ||instqnt-gaming.com^
 ||instragram.com^
 ||instrant-gaming.com^
@@ -238315,7 +238070,6 @@
 ||inxtant-gaming.com^
 ||inyaddamazon.com^
 ||inyersport.de^
-||inystagram.com^
 ||inystant-gaming.com^
 ||inytagram.com^
 ||inytant-gaming.com^
@@ -238447,7 +238201,6 @@
 ||iphone-apple-esp.ph^
 ||iphone-apple.app^
 ||iphone-apple.by^
-||iphone-apple.co^
 ||iphone-apple.com^
 ||iphone-apple.com.mx^
 ||iphone-apple.de^
@@ -239287,7 +239040,6 @@
 ||isoftapplewood26.workers.dev^
 ||isoldonamazon.ph^
 ||isolutionapplebrasil.com.br^
-||isoporteapple-gps.pro^
 ||isoporteapple-ios.com^
 ||isoporteapplegps.watch^
 ||isoporteappleios.engineering^
@@ -239351,7 +239103,6 @@
 ||isupport-apple-mx.com^
 ||isupport-apple.click^
 ||isupport-apple.com^
-||isupport-appleaccount.com^
 ||isupport-appleid-manage.com^
 ||isupport-appleid.app^
 ||isupport-appleid.my^
@@ -239421,6 +239172,7 @@
 ||itallstartedwithanapplebook.info^
 ||itallstartedwithanapplebook.net^
 ||itallstartedwithanapplebook.org^
+||italy-amazon-sicurezza.vbasc.com^
 ||italy-amazon.com^
 ||italy-amazonslots.bet^
 ||italy-apple.com^
@@ -243959,7 +243711,6 @@
 ||jobs-amazone.de^
 ||jobs-apple-dental.skyhook.work^
 ||jobs-apple.com^
-||jobs-bei-amazon.de^
 ||jobs-feat-apple-wallet.staging.florax.kz^
 ||jobs-kappler.de^
 ||jobsamazon.co.uk^
@@ -244188,7 +243939,6 @@
 ||join-goodapplepr.com^
 ||join-goodapplepr.org^
 ||joinadidasteam.com^
-||joinadidasteam.info^
 ||joinamazonbit.com.ph^
 ||joinamazonnow.com^
 ||joinamazonsp.com^
@@ -248604,6 +248354,7 @@
 ||klqarna.com^
 ||klqrna.com^
 ||klr-amazon-com.pages.dev^
+||klrna.com^
 ||klrodrogerie.de^
 ||klsarna.com^
 ||klsrna.com^
@@ -249042,7 +248793,6 @@
 ||koi-pineapplefish.ts.net^
 ||koi800-apple-com.pages.dev^
 ||koi800-apple.com^
-||koinbase.com^
 ||koirodrogerie.de^
 ||kok-fi.com^
 ||kokandapple284.workers.dev^
@@ -253102,7 +252852,6 @@
 ||limlcedin.com^
 ||limlkedim.com^
 ||limlkedin.com^
-||limnkedin.com^
 ||limosappleton.com.ph^
 ||limsopanha-apple.workers.dev^
 ||lin-kedin.com^
@@ -253324,17 +253073,14 @@
 ||linkedinl.com^
 ||linkedinm.com^
 ||linkedinn.com^
-||linkedino.com^
 ||linkedinp.com^
 ||linkedinq.com^
-||linkedinr.com^
 ||linkedint.com^
 ||linkedinu.com^
 ||linkedinv.com^
 ||linkedinw.com^
 ||linkedinx.com^
 ||linkediny.com^
-||linkedinz.com^
 ||linkedio.com^
 ||linkedion.com^
 ||linkedir.com^
@@ -253984,7 +253730,6 @@
 ||livee.com^
 ||livef.com^
 ||livefromthebigapple.com^
-||liveg.com^
 ||livegrapplefit.com^
 ||liveh.com^
 ||livei.com^
@@ -255938,7 +255683,6 @@
 ||lntersport.de^
 ||lntsl-amazon.ph^
 ||lnuhsnjx-appleid.pages.dev^
-||lo-apple-map.help^
 ||lo-fi.com^
 ||load-amazon.ph^
 ||load-apple.ph^
@@ -256567,7 +256311,6 @@
 ||lost-apple-inc.live^
 ||lost-apple-support.us^
 ||lost-apple.help^
-||lost-apple.info^
 ||lost-apple.org^
 ||lost-apple.sa.com^
 ||lost-appleid.click^
@@ -257180,7 +256923,6 @@
 ||lunarapple.sdjxfh.com^
 ||lunarpineapple.shop^
 ||lungeapples.ph^
-||lunkedin.com^
 ||luoapple.com^
 ||luoapplehome.fnos.net^
 ||luongamazon.com^
@@ -257415,7 +257157,6 @@
 ||m1cr0soft.de^
 ||m1cros0ft.com^
 ||m1cros0ft.de^
-||m1crosoft.com^
 ||m1crosoft.de^
 ||m1erosoft.com^
 ||m1erosoft.de^
@@ -257992,7 +257733,6 @@
 ||magicapple.net^
 ||magicapple.northfieldbank.net^
 ||magicapple.online^
-||magicapple.org^
 ||magicapple.ph^
 ||magicapple.rest^
 ||magicapple.shop^
@@ -258110,7 +257850,6 @@
 ||maiametaisdaamazonia.com^
 ||maiametaisdaamazonia.com.br^
 ||maiametaisdaamazonia.online^
-||maiapple.com^
 ||maiapplebymelamed.com^
 ||maiappleid.com^
 ||maid.de^
@@ -258132,7 +257871,6 @@
 ||mail-apple-bounce.com^
 ||mail-apple-info.ph^
 ||mail-apple-support.com^
-||mail-apple.com^
 ||mail-apple.ph^
 ||mail-appleaccount-california.online^
 ||mail-appleid-apple-serve.com.ph^
@@ -258336,7 +258074,6 @@
 ||malikamazontools.com^
 ||malikapple-uk.workers.dev^
 ||maliye-amazon.ph^
-||maliye-apple.ph^
 ||mall-amazon-jp.pages.dev^
 ||mall-apple.schrammfloyd.de^
 ||mall.de^
@@ -258635,7 +258372,6 @@
 ||map-appleid.us^
 ||mapa-apple.com.anonymouskit.org^
 ||mapapple-cloud.live^
-||mapapplelocalizacion.click^
 ||mapbiomas-amazonia3d.rcguerra.com.br^
 ||mapconnectapple.es.adr.com.ua^
 ||mapiapple.com^
@@ -258705,7 +258441,6 @@
 ||mapple.ccwu.cc^
 ||mapple.click^
 ||mapple.club^
-||mapple.co^
 ||mapple.co.in^
 ||mapple.co.jp^
 ||mapple.co.nz^
@@ -259143,6 +258878,7 @@
 ||maps-apple.click^
 ||maps-apple.cloud^
 ||maps-apple.co^
+||maps-apple.com^
 ||maps-apple.id^
 ||maps-apple.info^
 ||maps-apple.sbs^
@@ -261715,7 +261451,6 @@
 ||micrfosoft.de^
 ||micrgsoft.com^
 ||micrgsoft.de^
-||micriosoft.com^
 ||micriosoft.de^
 ||micrisoft.com^
 ||micrisoft.de^
@@ -261802,13 +261537,11 @@
 ||microsaft.de^
 ||microsaoft.com^
 ||microsaoft.de^
-||microsdoft.com^
 ||microsdoft.de^
 ||microseft.com^
 ||microseft.de^
 ||microseoft.com^
 ||microseoft.de^
-||microsfot.com^
 ||microsfot.de^
 ||microsft.com^
 ||microsft.de^
@@ -261856,7 +261589,6 @@
 ||microsof5.de^
 ||microsof6.com^
 ||microsof6.de^
-||microsofct.com^
 ||microsofct.de^
 ||microsofd.com^
 ||microsofd.de^
@@ -261935,7 +261667,6 @@
 ||microsoftq.de^
 ||microsoftr.com^
 ||microsoftr.de^
-||microsofts.com^
 ||microsofts.de^
 ||microsoftt.com^
 ||microsoftt.de^
@@ -261984,7 +261715,6 @@
 ||microsort.de^
 ||microsot.com^
 ||microsot.de^
-||microsotf.com^
 ||microsotf.de^
 ||microsotft.com^
 ||microsotft.de^
@@ -262031,7 +261761,6 @@
 ||microzoft.de^
 ||microzsoft.com^
 ||microzsoft.de^
-||micrposoft.com^
 ||micrposoft.de^
 ||micrpsoft.com^
 ||micrpsoft.de^
@@ -262443,7 +262172,6 @@
 ||mindapples.org^
 ||mindapples.ph^
 ||mindapples.thisislevelup.com^
-||mindapplesorg.stag.tempweb.dev^
 ||mindbactory.de^
 ||mindcactory.de^
 ||mindcfactory.de^
@@ -263074,7 +262802,6 @@
 ||mire-pineapple.workers.dev^
 ||mireeraft.net^
 ||mireiamazon.com^
-||mireporteapplemx.com^
 ||mireporteapplemx.store^
 ||mirgos.ch^
 ||miritiamazonia.com^
@@ -263238,7 +262965,6 @@
 ||mixapple.xyz^
 ||mixapples.com^
 ||mixapples.meghdesigns.com^
-||mixcrosoft.com^
 ||mixcrosoft.de^
 ||mixed-crabapple.workers.dev^
 ||mixed-grapple.workers.dev^
@@ -265227,6 +264953,7 @@
 ||mnbile.de^
 ||mnc-host24.de^
 ||mndfactory.de^
+||mnecraft.net^
 ||mnediamarkt.de^
 ||mnediannarkt.de^
 ||mnicrosoft.com^
@@ -265451,7 +265178,6 @@
 ||mod1le.de^
 ||modaamazon.ph^
 ||modapple.com^
-||modapple.net^
 ||modapple.ru^
 ||modappleboutique.com^
 ||modayamazons.pages.dev^
@@ -265605,6 +265331,7 @@
 ||momsofamazon.com^
 ||mon-amazon.com^
 ||monaamazonlodge1775780350892.0852222.meusitehostgator.com.br^
+||monassistanceapple.fr^
 ||monbile.de^
 ||moncoesapple.ferraresilabs.com.br^
 ||moncompte-apple.com^
@@ -265938,7 +265665,6 @@
 ||mountainappledesignstudio.ph^
 ||mountainapplemedicine.com^
 ||mountainapplepie.com^
-||mountaincupapple.digital^
 ||mountaincupapple.garden^
 ||mountaingrapple.com^
 ||mountaingrapplers.com^
@@ -266537,7 +266263,6 @@
 ||msjetoapple.com^
 ||msk-am-apple.ru^
 ||msk-apple.com^
-||msk-apple.ru^
 ||msk-appleros.ru^
 ||msk-saveapple.ru^
 ||mskselamazon.pidoras-dns.xyz^
@@ -267274,7 +266999,6 @@
 ||my-apple.ru^
 ||my-apple.top^
 ||my-apple.workers.dev^
-||my-appleid-verification-support.raph-tristan.com^
 ||my-appleid.ph^
 ||my-appleinc.us^
 ||my-applesid.com^
@@ -270163,7 +269887,6 @@
 ||netelleranzamazonbooka.ph^
 ||netellerapplesupport.ph^
 ||netellermyamazon.ph^
-||netf-lix.com^
 ||netf.lix.com^
 ||netf11x.com^
 ||netf1ix.com^
@@ -270239,7 +269962,6 @@
 ||netflixb.com^
 ||netflixc.com^
 ||netflixcom.com^
-||netflixd.com^
 ||netflixdualsub-adidas.com.ph^
 ||netflixdualsub-myamazon.com.ph^
 ||netflixdualsub-myamazon.ph^
@@ -270318,7 +270040,6 @@
 ||neticnewsanzamazonbooka.com.ph^
 ||neticnewsanzamazonbooka.ph^
 ||netlfix.com^
-||netlix.com^
 ||netnlix.com^
 ||netpnb-amazon.ph^
 ||netprofitamazon.com^
@@ -270651,7 +270372,6 @@
 ||neztflix.com^
 ||nezva.com^
 ||nf-amazon.com^
-||nfamazon.com^
 ||nfamazonense.sefaz.am.gov.br^
 ||nfapplebees.xyz^
 ||nfdualsubtitle-myamazon.com.ph^
@@ -274078,6 +273798,7 @@
 ||not6ebooksbilliger.de^
 ||notabadapple.org^
 ||notable-apple-56626-pr2093.watasuhost.com^
+||notableapple.com^
 ||notabooksbilliger.de^
 ||notadidas.com^
 ||notafiscalamazonense.sefaz.am.gov.br^
@@ -276711,6 +276432,7 @@
 ||obtainable-pineapple.workers.dev^
 ||obtifkwappletao.net.ph^
 ||obu.de^
+||obuse-apple.com^
 ||obvapple.com^
 ||obvh.de^
 ||obvi.de^
@@ -277177,7 +276899,6 @@
 ||officialamazon.com.br^
 ||officialamazon.ph^
 ||officialamazongame.com^
-||officialamazonslots.site^
 ||officialapple.pages.dev^
 ||officialapple.ph^
 ||officialapplecomputerstorepromacgold.ph^
@@ -277453,7 +277174,6 @@
 ||ojenotexists765876543254321notexistsnotexistszclquamazon.com.deni.do^
 ||ojeponmlgfednotexists6147654321notexistsnotexistszclquamazon.com.deni.do^
 ||oji.de^
-||ojid8wfhfs81-signinapps-amazonprime.altmanngyotaku.com^
 ||ojidcbadcbednotexists6987254321notexistsnotexistszclquamazon.com.deni.do^
 ||ojidcbahgfnotexists876107654321notexistsnotexistszclquamazon.com.deni.do^
 ||ojidcbedcbnotexists436543654321notexistsnotexistszclquamazon.com.deni.do^
@@ -280518,7 +280238,6 @@
 ||orderinfo-amazon.artvera.eu^
 ||ordermyapple.com^
 ||ordermyapple.ph^
-||ordernumberbillingupdatedatepaamazonorder.129-121-117-207.cpanel.site^
 ||orderoftheapple.eu.org^
 ||orderredappleaptos.com^
 ||orders-amazon-com.advancedfences.com^
@@ -282293,6 +282012,7 @@
 ||outook.fr^
 ||outoook.com^
 ||outoook.de^
+||outoook.fr^
 ||outperformapple.com^
 ||outplook.com^
 ||outplook.de^
@@ -282310,6 +282030,7 @@
 ||outtlook.com^
 ||outtlook.de^
 ||outu.be^
+||outube.com^
 ||outylook.com^
 ||outylook.de^
 ||outylook.fr^
@@ -282562,6 +282283,7 @@
 ||ovx.de^
 ||ovy.de^
 ||ovytsvv0trqq0omm0kii0gee0ca4amazonaf-45bb-a6ee-e0c7fc93dc87.kennelstudio.com^
+||ovz.de^
 ||owappleton.com^
 ||owbb.at^
 ||owebb.at^
@@ -282570,16 +282292,12 @@
 ||owh.de^
 ||owjdd3ds-appleid.pages.dev^
 ||owl-apple.app^
-||owl-apple.care^
 ||owl-apple.clinic^
 ||owl-apple.com^
 ||owl-apple.health^
 ||owl-apple.healthcare^
 ||owl-apple.help^
-||owl-apple.info^
-||owl-apple.net^
 ||owl-apple.org^
-||owl-apple.pro^
 ||owl-apple.study^
 ||owl-pineapplefish.ts.net^
 ||owlandapple.care^
@@ -282594,11 +282312,8 @@
 ||owlandtheapple.com^
 ||owlapple.app^
 ||owlapple.com^
-||owlapple.health^
 ||owlapple.healthcare^
-||owlapple.info^
 ||owlapple.net^
-||owlapple.org^
 ||owlapple.pro^
 ||owlcottageappleby.co.uk^
 ||owlgkoappletao.org.ph^
@@ -282955,6 +282670,7 @@
 ||pa9pal.com^
 ||pa9safecard.com^
 ||pa9safecard.de^
+||paa-reporting-advertising.amazon^
 ||paa-reporting-advertisingamazon.ph^
 ||paaarsaappleid1553.workers.dev^
 ||paapal.com^
@@ -283588,7 +283304,6 @@
 ||passthepineapple.com^
 ||passthepineappleco.com^
 ||password-adidas.com.ph^
-||password-apple.com^
 ||passwordreset-apple-update.ph^
 ||passwordreset-apple-verify.ph^
 ||past-crabapple.workers.dev^
@@ -283605,7 +283320,6 @@
 ||pasttheappleorchard.com^
 ||pasyafecard.com^
 ||pasyafecard.de^
-||pasypal.com^
 ||pasysafecard.com^
 ||pasysafecard.de^
 ||pat-appleton.com^
@@ -284028,6 +283742,7 @@
 ||paypak.com^
 ||paypal-adidas-cashexit.ph^
 ||paypal-amazonbookawar-maxx.ph^
+||paypal-amazonuk-sparkasse.ph^
 ||paypal-applepay-sample.tedmob.com^
 ||paypal-bankhapoalim-adidas.com.ph^
 ||paypal-discovery-amazonbookawar.ph^
@@ -291159,6 +290874,7 @@
 ||pineapple.kren218vulna.com^
 ||pineapple.krystalqubit.com^
 ||pineapple.ktxtrain.com^
+||pineapple.kuddl.com^
 ||pineapple.labengi.com^
 ||pineapple.laff1k.me^
 ||pineapple.lamadev.ru^
@@ -291264,6 +290980,7 @@
 ||pineapple.perrogordo.org^
 ||pineapple.photography^
 ||pineapple.pics^
+||pineapple.pictures^
 ||pineapple.piltoverarchive.com^
 ||pineapple.pingabox.com^
 ||pineapple.pink^
@@ -292402,6 +292119,7 @@
 ||pineapplecutpictures.com^
 ||pineapplecvv.com^
 ||pineappled.com^
+||pineappled.org^
 ||pineappledaddy.com.ph^
 ||pineappledaddy.net^
 ||pineappledaddyandthecoconuts.com^
@@ -292768,9 +292486,6 @@
 ||pineapplefieldscorporate.com^
 ||pineapplefiesta.com^
 ||pineapplefight.com^
-||pineapplefilegrid.com^
-||pineapplefilelab.com^
-||pineapplefileworks.com^
 ||pineapplefilm.com^
 ||pineapplefilms.co.uk^
 ||pineapplefilms.com^
@@ -293141,7 +292856,6 @@
 ||pineapplehomes.ca^
 ||pineapplehomes.co.in^
 ||pineapplehomes.co.uk^
-||pineapplehomes.es^
 ||pineapplehomes.es.icnea.net^
 ||pineapplehomes.icnea.net^
 ||pineapplehomes.optimasit.com^
@@ -294138,7 +293852,6 @@
 ||pineapplepayments.com^
 ||pineapplepayroll.com^
 ||pineapplepc.com^
-||pineapplepd.com^
 ||pineapplepeace.com^
 ||pineapplepeace.de^
 ||pineapplepeacegarden.org^
@@ -294329,7 +294042,6 @@
 ||pineappleplay.co^
 ||pineappleplay.com^
 ||pineappleplay.com.au^
-||pineappleplay123.info^
 ||pineappleplaya.com^
 ||pineappleplayandlearn.com^
 ||pineappleplayandlearn.net^
@@ -295620,7 +295332,6 @@
 ||pineapplevideo.com^
 ||pineapplevideoworks.com^
 ||pineappleview.info^
-||pineappleviewer.info^
 ||pineapplevilla.com^
 ||pineapplevilla.ph^
 ||pineapplevillage.asia^
@@ -297767,7 +297478,6 @@
 ||plusamazon.com.br.perfectbio.com.br^
 ||plusapple-yagoto.com^
 ||plusapple.cfd^
-||plusapplecare.pages.dev^
 ||plushapple.ph^
 ||plushapple.ru^
 ||plusmamazonderfilter.be^
@@ -299709,7 +299419,6 @@
 ||prime-blibli-amazon.com^
 ||prime-game-amazon.com^
 ||prime-videamazon-expirepayment.165-154-225-173.cpanel.site^
-||prime-videoamazon.com^
 ||prime.amazon^
 ||primeabgleich-amazonawsverifizierungsservices.ph^
 ||primeaccount-signinamazoncom.154-198-163-150.cpanel.site^
@@ -299717,7 +299426,6 @@
 ||primeamazon-game.com^
 ||primeamazon-games.com^
 ||primeamazon-mencobabaru.20-102-66-146.cpanel.site^
-||primeamazon-remboursement.com^
 ||primeamazon-remboursements.com^
 ||primeamazon.com^
 ||primeamazon.com.ph^
@@ -300147,7 +299855,6 @@
 ||promoamazon-es.pages.dev^
 ||promoamazon.com.br^
 ||promocaoamazonprime.com.br^
-||promocaoblackdaamazon.com.br^
 ||promocionsocialamazonas.com.co^
 ||promocoesapple.net.ph^
 ||promosamazon.pages.dev^
@@ -303187,6 +302894,7 @@
 ||raisetheapple.com^
 ||raisinggoodapples.com^
 ||raisinsandapples.com^
+||raisinsapplepie.com^
 ||raizamazonica.com^
 ||raizamazonicacafe.com^
 ||raizdaamazonia.edigital.inf.br^
@@ -303357,7 +303065,6 @@
 ||rapple.app^
 ||rapple.biz^
 ||rapple.cc^
-||rapple.co^
 ||rapple.co.uk^
 ||rapple.co.za^
 ||rapple.de^
@@ -303489,7 +303196,6 @@
 ||raspberrypineapple.org^
 ||raspberrypineapples.workers.dev^
 ||raspy-crabapple.workers.dev^
-||rasteio-appleid.info^
 ||rastellisonamazon.ph^
 ||rastin-rezayi-appleid.workers.dev^
 ||rastreio-apple.us^
@@ -304018,6 +303724,7 @@
 ||red-apple.info^
 ||red-apple.internal.tfdev.typeform.tf^
 ||red-apple.ir^
+||red-apple.it^
 ||red-apple.kz^
 ||red-apple.mainstriim-media.co.za^
 ||red-apple.nl^
@@ -304201,7 +303908,6 @@
 ||redapple.qa^
 ||redapple.restaurant^
 ||redapple.ru.com^
-||redapple.sbs^
 ||redapple.se^
 ||redapple.sh^
 ||redapple.site^
@@ -305094,6 +304800,7 @@
 ||redpineappleart.studio^
 ||redpineapplegroup.com^
 ||redpineappleinc.com^
+||redpineapplemedia.com^
 ||redpineapplemedia.splunkcloud.com^
 ||redpop-apple.com^
 ||redprinceapple.ca^
@@ -305488,7 +305195,6 @@
 ||remax-goldenapple.com^
 ||remboursement-appletv.com^
 ||remboursement-primeamazon.com^
-||remboursementappletv.com^
 ||remchelt.de^
 ||remedioscaseirosamazonia.site^
 ||reminder1-apple.org.ph^
@@ -310141,7 +309847,6 @@
 ||rzsqoyappletao.net.ph^
 ||rzwe.de^
 ||s-2apps-1apple-1com.w.mrtrix.click^
-||s-amazon.com^
 ||s-amazon.jobshireusa.site^
 ||s-amazon1.jobshireusa.site^
 ||s-amazon2.jobshireusa.site^
@@ -310489,6 +310194,7 @@
 ||safeapple.ph^
 ||safeapple518.pages.dev^
 ||safeappleid.com^
+||safebrowsing.apple^
 ||safebrowsingapple.ph^
 ||safelinkamazonrestoreaccesid.kwickboxconsultant.com^
 ||safepaws-apple-notifications.safepaws.cc^
@@ -310551,7 +310257,6 @@
 ||sakshamappleveda.com^
 ||saksodkamazon.ph^
 ||saksonamazon.com^
-||saksung.com^
 ||sakuraba-apple.jp^
 ||sakurai-apple1.workers.dev^
 ||sakurapineapple.com^
@@ -310923,6 +310628,7 @@
 ||samsungorapple.ph^
 ||samsungp.com^
 ||samsungq.com^
+||samsungr.com^
 ||samsungs.com^
 ||samsungt.com^
 ||samsungu.com^
@@ -312385,7 +312091,6 @@
 ||secureapplecorp.com.ph^
 ||secureappleid-applestore.com^
 ||secureapplela.info^
-||secureapplela.online^
 ||securecosamazon.net.ph^
 ||secured-amazon.ph^
 ||secured-apple.com^
@@ -313126,7 +312831,6 @@
 ||servisniy-center-apple-novosibirsk.ru^
 ||servisniy-center-apple-omsk.ru^
 ||servisniy-center-apple-perm.ru^
-||servisniy-center-apple-rnd.ru^
 ||servisniy-center-apple-samara.ru^
 ||servisniy-center-apple-saratov.ru^
 ||servisniy-center-apple-spb.ru^
@@ -313134,7 +312838,6 @@
 ||servisniy-center-apple-tumen.ru^
 ||servisniy-center-apple-ufa.ru^
 ||servisniy-center-apple-volgograd.ru^
-||servisniy-center-apple-voronezh.ru^
 ||servisniy-center-apple-yaroslavl.ru^
 ||servisniy-center-apple.ru^
 ||servisniy-centr-apple.ru^
@@ -313755,7 +313458,6 @@
 ||shantipineapple.com^
 ||shaoreweamazonia.com^
 ||shapeadidascareer.com^
-||shapeadidascareer.info^
 ||shapetalentadidas.info^
 ||shapotou-applet.xlvcheng.com^
 ||shapple.co^
@@ -314037,7 +313739,6 @@
 ||shocking-apple.tfdev.typeform.tf^
 ||shoes-adidas.org^
 ||shoesofficialwebsiteamazon.ph^
-||shogi-pineapple.com^
 ||shohug-apple.workers.dev^
 ||shokherapple.com^
 ||shootingstarappleton.com^
@@ -314045,7 +313746,6 @@
 ||shop-adidasoutles.com^
 ||shop-adidasoutlet.com^
 ||shop-adidasoutlet.ph^
-||shop-adidasoutlets.com^
 ||shop-amazon-products.ph^
 ||shop-amazon.bit-style.xyz^
 ||shop-amazon.clients.rockosllc.com^
@@ -314076,9 +313776,7 @@
 ||shopadidascustom.com.au^
 ||shopadidasglobal.com^
 ||shopadidasonline.com^
-||shopadidasoutletmy.com^
 ||shopadidassa.com^
-||shopadidassale.com^
 ||shopadidassalemy.com^
 ||shopadidaswrestling.shop^
 ||shopadidasza.com^
@@ -314469,7 +314167,6 @@
 ||signin-amazonsecure.20-14-89-220.cpanel.site^
 ||signin-apple-info.brasilfitusa.com^
 ||signin-apple-info.myboozt.dk^
-||signin-apple.co^
 ||signin-apple.ph^
 ||signin-apple.store^
 ||signin-apple.us^
@@ -315323,7 +315020,6 @@
 ||slots-amazon.de^
 ||slots-amazon.es^
 ||slots-amazon.gr^
-||slots-amazon.it^
 ||slots-amazon.lu^
 ||slots-amazon.ph^
 ||slots-amazon.pl^
@@ -316365,7 +316061,6 @@
 ||soporteapplebuscar.us^
 ||soporteappleidappscolombiaid.com^
 ||soporteappleidcustom.com^
-||soporteappleidsetting.com^
 ||soporteappleidwebcolombia.com^
 ||soporteappleip.live^
 ||soporteapplemac.cl^
@@ -316418,7 +316113,6 @@
 ||sortyellowapples.ph^
 ||sos-amazonia.daorla.com^
 ||sos-amazonia.zyron.com.br^
-||sos-apple.com.es^
 ||sosamazonas.com^
 ||sosamazonia.com^
 ||sosamazonia.com.br^
@@ -316773,6 +316467,7 @@
 ||sparkasse-amazoncapital-beilpeine.com.ph^
 ||sparkasse-amazoncapital-skat.com.ph^
 ||sparkasse-amazoncapital.com.ph^
+||sparkasse-de.com^
 ||sparkasse-pushtan2.info^
 ||sparkassea.de^
 ||sparkasseb.de^
@@ -316872,6 +316567,7 @@
 ||sparkzasse.de^
 ||sparkzsse.de^
 ||sparl.at^
+||sparlasse.de^
 ||sparlcassc.de^
 ||sparlcasse.de^
 ||sparleasse.de^
@@ -316931,7 +316627,6 @@
 ||spb-am-apple.ru^
 ||spb-apple-helper.ru^
 ||spb-apple-helpgroup.com^
-||spb-apple.ru^
 ||spb-apple.store^
 ||spb-applelab.pro^
 ||spb-applemoscow.ru^
@@ -317368,7 +317063,6 @@
 ||sportsadidas-my.shop^
 ||sportsadidasmy.com^
 ||sportsadidasoutlet-my.shop^
-||sportsadidasoutletmy.com^
 ||sportsadidass-my.shop^
 ||sportsapple.com^
 ||sportsapplevision.com^
@@ -317430,7 +317124,6 @@
 ||sprinkle-apple-ab2.workers.dev^
 ||sprinkle-apple.workers.dev^
 ||sprinkle-crabapple.workers.dev^
-||sprintapplestore.online^
 ||sprkasse.de^
 ||sproutupickapple.ph^
 ||spruceapple.fzwra.com^
@@ -318474,7 +318167,6 @@
 ||starmapapple.workers.dev^
 ||stars2apples.com^
 ||startadidasjourney.com^
-||startadidasjourney.info^
 ||startamazon.com^
 ||startamazon.inchirierirobesuceava.ro^
 ||startamazon.leadingdigitalecom.com^
@@ -318823,7 +318515,6 @@
 ||steamcommunitg.com^
 ||steamcommunitgy.com^
 ||steamcommunith.com^
-||steamcommuniti.com^
 ||steamcommunitq.com^
 ||steamcommunitry.com^
 ||steamcommunits.com^
@@ -332379,7 +332070,6 @@
 ||superselectionsbyamazon.ph^
 ||superset-amazon.dolphinsistemas.com.br^
 ||supersnapple.workers.dev^
-||superstar-adidas.online^
 ||superstaradidas.nl^
 ||superstarbyadidas.online^
 ||superstarbyadidasus.online^
@@ -332514,7 +332204,6 @@
 ||support-live-apple.com.ph^
 ||support-location-apple.com^
 ||support-login-apple.com.ph^
-||support-mail-apple.co^
 ||support-recovery-appleid.ph^
 ||support-secure3d-amazon.duckdns.org^
 ||support-setting-apple.ph^
@@ -332856,6 +332545,7 @@
 ||swapplefest.com^
 ||swapplegame.com^
 ||swapplepies.com^
+||swappler.com^
 ||swapples.com^
 ||swapples.ph^
 ||swapplex.com^
@@ -332877,7 +332567,6 @@
 ||sweet-apple.co.uk^
 ||sweet-apple.com^
 ||sweet-apple.internal.tfdev.typeform.tf^
-||sweet-apple.ru^
 ||sweet-apple.store^
 ||sweet-apple.tfdev.typeform.com^
 ||sweet-apple.tfdev.typeform.tf^
@@ -333735,15 +333424,11 @@
 ||talekom.com^
 ||talekom.de^
 ||taleneappletoncreative.com^
-||talentadidasmatch.info^
 ||talentamazon.com^
 ||talentdooradidas.com^
 ||talentdooradidas.info^
 ||talentnextadidas.info^
-||talentnextadidas.online^
 ||talentpathadidas.com^
-||talentpathadidas.info^
-||talentworldadidas.info^
 ||talia.de^
 ||taliaapple.com^
 ||taliaapplebaum.com^
@@ -334029,6 +333714,7 @@
 ||tasteeapple.com^
 ||tasteeapples.com^
 ||tasteful-pineapple.workers.dev^
+||tasteofappletech.com^
 ||tasteofthaiappleton.com^
 ||tasteoftheamazon.com^
 ||tasteofthebigapple.com^
@@ -334455,7 +334141,6 @@
 ||teelkom.com^
 ||teelkom.de^
 ||teen-patti-apple.kalenterimania.com^
-||teenadidas.com^
 ||teenageporn-christinaapplegate.wwwhotpussy.com^
 ||teenyapple.com^
 ||teespineappleexpress.com^
@@ -338151,6 +337836,7 @@
 ||thesecretapple.com^
 ||thesecretpineapplesociety.com^
 ||thesecretstosellingonamazon.ph^
+||thesexypineapple.com^
 ||theshackappledore.co.uk^
 ||theshadyapple.com^
 ||theshadypineapple.com^
@@ -338879,7 +338565,6 @@
 ||tiktokt.com^
 ||tiktoktoamazon.com^
 ||tiktoku.com^
-||tiktokw.com^
 ||tiktokx.com^
 ||tiktoky.com^
 ||tiktokz.com^
@@ -339537,7 +339222,6 @@
 ||tomatoesforapplesblogspot.ph^
 ||tomatoisbetterthanapple.com^
 ||tomatoisbetterthanapple.pages.dev^
-||tomatolemonapple.fun^
 ||tomatomanandapplebecomefriends.com^
 ||tomatomanlovesapple.com^
 ||tomchapple.com^
@@ -339830,7 +339514,6 @@
 ||toomg.de^
 ||toomh.de^
 ||toomi.de^
-||toomj.de^
 ||toomk.de^
 ||tooml.de^
 ||toomm.de^
@@ -340616,7 +340299,6 @@
 ||treeapple.org^
 ||treeapple.pages.dev^
 ||treeapple2026.workers.dev^
-||treeapplehill.garden^
 ||treeapplerealestate.com^
 ||treegrapple.com^
 ||treenappledentalcebu.ph^
@@ -341409,6 +341091,7 @@
 ||ttwitch.co^
 ||ttwitch.tv^
 ||ttwitch.us^
+||ttwitter.com^
 ||tu-apple-salra.adhoc.inc^
 ||tuamazon.com^
 ||tuamazonia.com^
@@ -342428,8 +342111,6 @@
 ||uapple.com^
 ||uapple.email^
 ||uapple.ua^
-||uappleid.com^
-||uapplelife.com^
 ||uarxyamazon.forcewarstiff.shop^
 ||uat-amazon.officialnorthcarolinahotels.com^
 ||uat-amazonus.smartretract.com^
@@ -343065,7 +342746,6 @@
 ||update-applepedia.backend.34-76-67-67.sslip.io^
 ||update-bill-amazon.imi.otj.temporary.site^
 ||update-confirmation-itunesconnect-apple.com.webobjects.itunesconnect.woa.account.alincor.com^
-||update-confirmation-itunesconnect-apple.com.webobjects.itunesconnect.woa.alincor.com^
 ||update-gdrp-bin-for-apple-silicon.farmer.stfturist.net^
 ||update-interputtedcorrupt-apple.ph^
 ||update-online-appleid.ph^
@@ -343486,7 +343166,6 @@
 ||usa-amazon.com.ph^
 ||usa-amazon.ph^
 ||usa-applecar.com^
-||usa-appleid.com^
 ||usaamazon.net^
 ||usaamazon.ph^
 ||usaamazonstore.com^
@@ -345242,7 +344921,6 @@
 ||video-meal-prep-apple-chai-oatmeal-cups.pages.dev^
 ||video-whole-wheat-peanut-butter-apple-streusel-bread.pages.dev^
 ||videoamazon-prime.com^
-||videoamazonprime.com^
 ||videogameamazon.com^
 ||videoprimeamazon.com^
 ||videos-amazon.ph^
@@ -346873,7 +346551,6 @@
 ||vodfaone.co.uk^
 ||vodfaone.com^
 ||vodfaone.de^
-||vodfone.co.uk^
 ||vodfone.com^
 ||vodfone.de^
 ||vodiafone.co.uk^
@@ -350502,7 +350179,6 @@
 ||whapplepay.com^
 ||whapples.indevs.in^
 ||whapplesconsulting.co.uk^
-||whapsapp.com^
 ||whaqtsapp.com^
 ||whartsapp.com^
 ||whasapp.com^
@@ -350671,7 +350347,6 @@
 ||whatstrendingonamazon.ph^
 ||whatsupappleton.thetestamentofthesaints.com^
 ||whatsupp.com^
-||whatswapp.com^
 ||whatswhereintheapple.com^
 ||whatswiththepineapple.com^
 ||whatsxapp.com^
@@ -350903,7 +350578,6 @@
 ||whsappleleaf.ph^
 ||whsatsapp.com^
 ||whstsapp.com^
-||whtasapp.com^
 ||whtsapp.com^
 ||whuatsapp.com^
 ||whwatsapp.com^
@@ -351061,7 +350735,6 @@
 ||widey.com^
 ||widlhaben.at^
 ||widnows.com^
-||widnows.net^
 ||widow-jane-applewood-rye-review.pages.dev^
 ||widows.com^
 ||widows.net^
@@ -351957,6 +351630,7 @@
 ||wikixow.com^
 ||wikiyhow.com^
 ||wikiyow.com^
+||wikizhow.com^
 ||wikizow.com^
 ||wikjhow.com^
 ||wikjihow.com^
@@ -353476,6 +353150,7 @@
 ||wn-apple.com^
 ||wncapple.com^
 ||wncapples.com^
+||wndows.com^
 ||wndows.net^
 ||wneapple.com^
 ||wnhatsapp.com^
@@ -353901,7 +353576,6 @@
 ||workswithappleshomekit.com^
 ||workwellbypineapple.com^
 ||workwithadidas.info^
-||workwithadidas.online^
 ||worlbpress.com^
 ||world-amazon.net^
 ||world-amazon.ph^
@@ -354233,7 +353907,6 @@
 ||wte-amazonia-urbana-iga.pages.dev^
 ||wte-amazonia-urbana.pages.dev^
 ||wte-app-amazonia-urbana-gestao.pages.dev^
-||wteamcommunity.com^
 ||wteampowered.com^
 ||wtf-amazon.shop^
 ||wtfapplegate.biz^
@@ -354627,6 +354300,7 @@
 ||ww-supportapplee.help^
 ||ww0usnqpknmloo0mkjj0hfee0ca8amazonaf-45bb-a6ee-e0c7fc93dc87.kennelstudio.com^
 ||ww25appleid.appie.com^
+||ww3-amazonzinia.com^
 ||ww547-amazoncapital.ph^
 ||ww547-googleplauey-amazoncapital.com.ph^
 ||ww7apple.workers.dev^
@@ -354989,7 +354663,6 @@
 ||wwwappleperks.org.ukwww.bi.medvedev.world^
 ||wwwapplepiecapital.ph^
 ||wwwapplerncom.pages.dev^
-||wwwapplerr88.com^
 ||wwwapples.net^
 ||wwwappleseedrec.pages.dev^
 ||wwwappleseeds.com^
@@ -354999,7 +354672,6 @@
 ||wwwappletv.comtop233a0b1c21337.khanchoanghumi.com^
 ||wwwappleuk.com^
 ||wwwapplevacations.com^
-||wwwapplexx88-vn.com^
 ||wwwappley-netxinvestor.activeinmission.ca^
 ||wwwasugarapple.cfd^
 ||wwwaudacity-app.net^
@@ -355180,7 +354852,6 @@
 ||wzyxwvutsrqponihgjedcbanotexistsamazonaf-45bb-a6ee-e0c7fc93dc87.ks98765432notexistsnotexistsnotexistspanel.helioscope.fr^
 ||wzyxwvutsrqponmhgfihgbnotexistsxamazonaf-45bb-a6ee-e0c7fc93dc87.ks98765432notexistsnotexistsnotexistspanel.helioscope.fr^
 ||wzyxwvutsrutonmlkjihgbnotexistsxamazonaf-45bb-a6ee-e0c7fc93dc87.ks98765432notexistsnotexistsnotexistspanel.helioscope.fr^
-||x-apple.com^
 ||x-apple.shop^
 ||x-apple2000.workers.dev^
 ||x-cl-w88-apple-online.xoilac88.vip^
@@ -416916,7 +416587,6 @@
 ||xn--amaon-vuc.de^
 ||xn--amaon-wc9c.com^
 ||xn--amaon-wc9c.de^
-||xn--amaon-x59a.com^
 ||xn--amaon-x59a.de^
 ||xn--amaor-6y1b.com^
 ||xn--amaor-6y1b.de^
@@ -420569,7 +420239,6 @@
 ||xn--amzn-1sa51p.de^
 ||xn--amzn-6na1k.com^
 ||xn--amzn-6na1k.de^
-||xn--amzn-6na3i.com^
 ||xn--amzn-6na3i.de^
 ||xn--amzn-6na5707b.com^
 ||xn--amzn-6na5707b.de^
@@ -420947,7 +420616,6 @@
 ||xn--amzon-swa.de^
 ||xn--amzon-ucc.com^
 ||xn--amzon-ucc.de^
-||xn--amzon-yqa.com^
 ||xn--amzon-yqa.de^
 ||xn--amzor-1jc.com^
 ||xn--amzor-1jc.de^
@@ -486870,6 +486538,7 @@
 ||xn--biace-27bb.com^
 ||xn--biace-3k1bb.com^
 ||xn--biace-3rcb.com^
+||xn--biace-4l1bb.com^
 ||xn--biace-4l1bp018h.com^
 ||xn--biace-4l1bpa.com^
 ||xn--biace-5l1b9908h.com^
@@ -487186,6 +486855,7 @@
 ||xn--biance-cib.com^
 ||xn--biance-cs7b.com^
 ||xn--biance-cu7b.com^
+||xn--biance-jeb.com^
 ||xn--biance-jkc.com^
 ||xn--biance-jt7b.com^
 ||xn--biance-jwc.com^
@@ -487200,6 +486870,7 @@
 ||xn--biance-xeb.com^
 ||xn--biance-xhb.com^
 ||xn--biance-xkc.com^
+||xn--biance-xt7b.com^
 ||xn--biance-xwa.com^
 ||xn--biance-xx7b.com^
 ||xn--biane-1ra09d.com^
@@ -488330,6 +488001,7 @@
 ||xn--binanc-fz5b.com^
 ||xn--binanc-g1a.com^
 ||xn--binanc-g5a.com^
+||xn--binanc-gpc.com^
 ||xn--binanc-gva.com^
 ||xn--binanc-gvc.com^
 ||xn--binanc-gz5b.com^
@@ -488871,6 +488543,7 @@
 ||xn--binnce-kta.com^
 ||xn--binnce-kua.com^
 ||xn--binnce-rta.com^
+||xn--binnce-y0a.com^
 ||xn--binnce-yc8b.com^
 ||xn--binnce-yoc.com^
 ||xn--binnce-yta.com^
@@ -490698,6 +490371,7 @@
 ||xn--bnanc-fsa93r.com^
 ||xn--bnanc-fsa9564c.com^
 ||xn--bnanc-fsaq.com^
+||xn--bnanc-fsax.com^
 ||xn--bnanc-lsa09x.com^
 ||xn--bnanc-lsa23r.com^
 ||xn--bnanc-lsa2564c.com^
@@ -490742,6 +490416,7 @@
 ||xn--bnanc-oe1b56c.com^
 ||xn--bnanc-oe1br6c.com^
 ||xn--bnanc-r51b9d.com^
+||xn--bnanc-r51bze.com^
 ||xn--bnanc-rsa09x.com^
 ||xn--bnanc-rsa1364c.com^
 ||xn--bnanc-rsa17b.com^
@@ -547666,7 +547341,6 @@
 ||xn--coinbse-en4c.com^
 ||xn--coinbse-ixa.com^
 ||xn--coinbse-jdd.com^
-||xn--coinbse-lwa.com^
 ||xn--coinbse-pbd.com^
 ||xn--coinbse-rgc.com^
 ||xn--coinbse-t4a.com^
@@ -569932,6 +569606,7 @@
 ||xn--conbas-gpc92c.com^
 ||xn--conbas-gpc9479c.com^
 ||xn--conbas-gva181a.com^
+||xn--conbas-gva1a.com^
 ||xn--conbas-gva35c.com^
 ||xn--conbas-gva371a.com^
 ||xn--conbas-gva3922d.com^
@@ -1015776,7 +1015451,6 @@
 ||xn--faebooik-k9a.com^
 ||xn--faebooik-lbb.com^
 ||xn--faebooik-t0a.com^
-||xn--faebook-35a.com^
 ||xn--faebook-3xa.com^
 ||xn--faebook-4xa.com^
 ||xn--faebook-64a.com^
@@ -1061490,6 +1061164,7 @@
 ||xn--githu-bd1b.com^
 ||xn--githu-hkc.com^
 ||xn--githu-hwc.com^
+||xn--githu-k90b.com^
 ||xn--githu-mc1b.com^
 ||xn--githu-w90b.com^
 ||xn--githu-xb1b.com^
@@ -1075492,9 +1075167,7 @@
 ||xn--googe-koc.de^
 ||xn--googe-n7a.com^
 ||xn--googe-n7a.de^
-||xn--googe-p3a.com^
 ||xn--googe-p3a.de^
-||xn--googe-q4a.com^
 ||xn--googe-q4a.de^
 ||xn--googe-t81b.com^
 ||xn--googe-t81b.de^
@@ -1165921,6 +1165594,7 @@
 ||xn--inance-9h7b.com^
 ||xn--inance-9xc.com^
 ||xn--inance-hj7b.com^
+||xn--inance-hrb.com^
 ||xn--inance-hyc.com^
 ||xn--inance-ocd.com^
 ||xn--inance-og7b.com^
@@ -1427904,7 +1427578,6 @@
 ||xn--oogle-60a.de^
 ||xn--oogle-71a.com^
 ||xn--oogle-71a.de^
-||xn--oogle-72b.com^
 ||xn--oogle-72b.de^
 ||xn--oogle-h0b.com^
 ||xn--oogle-h0b.de^
@@ -1427916,7 +1427589,6 @@
 ||xn--oogle-qmc.de^
 ||xn--oogle-t0b.com^
 ||xn--oogle-t0b.de^
-||xn--oogle-v1a.com^
 ||xn--oogle-v1a.de^
 ||xn--oogle-wmc.com^
 ||xn--oogle-wmc.de^
@@ -1487023,9 +1486695,7 @@
 ||xn--ppl-8ka26n.com^
 ||xn--ppl-8ka2c.com^
 ||xn--ppl-8ka2d.com^
-||xn--ppl-8ka2x.com^
 ||xn--ppl-8ka2y.com^
-||xn--ppl-8ka2z.com^
 ||xn--ppl-8ka7b.com^
 ||xn--ppl-8ka7c.com^
 ||xn--ppl-8la06i.com^
@@ -1487121,7 +1486791,6 @@
 ||xn--ppl-hla2139a.com^
 ||xn--ppl-hla2258a.com^
 ||xn--ppl-hla25n.com^
-||xn--ppl-hla2b.com^
 ||xn--ppl-hla2c.com^
 ||xn--ppl-hla2w.com^
 ||xn--ppl-hla2x.com^
@@ -1487256,7 +1486925,6 @@
 ||xn--ppl-tla73n.com^
 ||xn--ppl-tla78o.com^
 ||xn--ppl-tla7929a.com^
-||xn--ppl-tla7a.com^
 ||xn--ppl-tla7u.com^
 ||xn--ppl-tla7v.com^
 ||xn--ppl-tla7w.com^
@@ -1487303,7 +1486971,6 @@
 ||xn--pple-4q5a.com^
 ||xn--pple-9na.com^
 ||xn--pple-9sa.com^
-||xn--pple-foa.com^
 ||xn--pple-koa.com^
 ||xn--pple-p5b.com^
 ||xn--pple-poa.com^

@@ -1,6 +1,6 @@
 ! TechRZN - AFFILIATE
-! Stand: 09.12.2026 18:13 UTC
-! Eintraege: 452
+! Stand: 09.12.2026 18:21 UTC
+! Eintraege: 460
 
 ||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
 ||aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com^
@@ -44,6 +44,7 @@
 ||adservice.google.co.th^
 ||adservice.google.co.uk^
 ||adservice.google.co.za^
+||adservice.google.com^
 ||adservice.google.com.ar^
 ||adservice.google.com.au^
 ||adservice.google.com.br^
@@ -73,6 +74,7 @@
 ||adservice.google.pl^
 ||adservice.google.rs^
 ||adservice.google.ru^
+||adservice.google.se^
 ||adservice.google.sk^
 ||adservice.google.vg^
 ||alx-cdn.exponea.com^
@@ -148,6 +150,7 @@
 ||edge-east-v2.customer.io^
 ||edge-east.customer.io^
 ||edge-eu.customer.io^
+||ek8.voyage-prive.com^
 ||els-cdn.exponea.com^
 ||email-link.adtidy.info^
 ||email-link.adtidy.org^
@@ -307,6 +310,7 @@
 ||mkto-sji0183.com^
 ||mkto-sjo0288.com^
 ||mkto-sn020063.com^
+||mkto-test.com^
 ||mkto-trk.cisco.com^
 ||pan-cdn.exponea.com^
 ||puc-cdn.exponea.com^
@@ -437,6 +441,9 @@
 ||t23.intelliad.de^
 ||tc.tradetracker.net^
 ||thu-cdn.exponea.com^
+||ti.tradetracker.net^
+||tl.tradetracker.net^
+||tm.tradetracker.net^
 ||tpl-cdn.exponea.com^
 ||track-eu.customer.io^
 ||track-sdk-eu.customer.io^
@@ -450,6 +457,7 @@
 ||track35201101145.effiliation.com^
 ||trk-eu.customer.io^
 ||trk2.genieshopping.com^
+||ts.tradetracker.net^
 ||tuifr.tradetracker.net^
 ||ubb-cdn.exponea.com^
 ||unilever2.demdex.net^

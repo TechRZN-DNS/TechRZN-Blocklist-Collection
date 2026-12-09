@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 09.12.2026 18:13 UTC
-! Eintraege: 1717
+! Stand: 09.12.2026 18:21 UTC
+! Eintraege: 1755
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -23,6 +23,7 @@
 ||25u.com^
 ||2dons.com^
 ||2fine.de^
+||2mydns.net^
 ||2p.fm^
 ||2vanx.com^
 ||2waky.com^
@@ -30,6 +31,7 @@
 ||32-b.it^
 ||320.io^
 ||3322.la^
+||3322.net^
 ||3322.org^
 ||360digit.com^
 ||3bbddns.com^
@@ -171,6 +173,7 @@
 ||bouncers4rent.com^
 ||boxathome.net^
 ||brajkovic.com^
+||brasilia.me^
 ||brawlcustommusic.com^
 ||briansagar.com^
 ||broke-it.net^
@@ -179,8 +182,11 @@
 ||buyshouses.net^
 ||byethost7.com^
 ||byte4byte.com^
+||cable-modem.org^
+||camdvr.org^
 ||cammew.com^
 ||canyouseeme.org^
+||casacam.net^
 ||cashit.info^
 ||catsy.org^
 ||cbopelousas.com^
@@ -196,6 +202,7 @@
 ||changeip.org^
 ||changeip.us^
 ||charihoproducts.com^
+||charter.com^
 ||chatnook.com^
 ||chavo.biz^
 ||checkor.com^
@@ -235,7 +242,9 @@
 ||comexe.cn^
 ||comexe.net^
 ||compress.to^
+||compuinter.com^
 ||computersforpeace.net^
+||compy.ca^
 ||comxa.com^
 ||con-ip.com^
 ||conditsis.com^
@@ -264,6 +273,7 @@
 ||dagz.ru^
 ||dahuaddns.com^
 ||dailyissue.net^
+||damnserver.com^
 ||dapit.net^
 ||dark-byte.net^
 ||darksair.org^
@@ -284,6 +294,7 @@
 ||ddns.ms^
 ||ddns.name^
 ||ddns.nbis.net^
+||ddns.net^
 ||ddns.network^
 ||ddns.news^
 ||ddns.us^
@@ -387,6 +398,7 @@
 ||doyleandprendergast.com^
 ||dp76.com^
 ||dpcube.com^
+||dpdns.org^
 ||dray-dns.de^
 ||drayddns.com^
 ||draydns.de^
@@ -517,6 +529,7 @@
 ||elangtama.com^
 ||elchemi.com^
 ||elineddns.com^
+||elitter.net^
 ||elsa-jp.jp^
 ||embeddedonline.org^
 ||empresastaylor.com^
@@ -537,6 +550,7 @@
 ||esmtp.biz^
 ||essentialventure.com^
 ||essexregional.org^
+||est-a-la-maison.com^
 ||est-a-la-masion.com^
 ||est-le-patron.com^
 ||est-mon-blogueur.com^
@@ -569,6 +583,7 @@
 ||faststream.link^
 ||fatdiary.org^
 ||fdns.uk^
+||fearpenguins.com^
 ||fedea.com.ar^
 ||feste-ip.net^
 ||fintech-llc.com^
@@ -657,6 +672,7 @@
 ||fuettertdasnetz.de^
 ||fxnxs.com^
 ||g2url.com^
+||gally.jp^
 ||game-host.org^
 ||game-server.cc^
 ||garenanow.com^
@@ -673,7 +689,9 @@
 ||ghostnation.org^
 ||gicp.net^
 ||gigaportal.pl^
+||giize.com^
 ||glddns.com^
+||gleeze.com^
 ||global-instr.us^
 ||gluebank.com^
 ||gnway.cc^
@@ -792,6 +810,7 @@
 ||iego.net^
 ||iego.org^
 ||ieserver.net^
+||ignorelist.com^
 ||iicp.net^
 ||iiiii.info^
 ||ilovecollege.info^
@@ -963,6 +982,7 @@
 ||knabrub.com^
 ||knowsitall.info^
 ||kompaniet.nu^
+||kozow.com^
 ||ksk-saratov.ru^
 ||kyrgyzstan.kg^
 ||l5.ca^
@@ -1005,6 +1025,7 @@
 ||logular.com^
 ||longmusic.com^
 ||loophole.site^
+||loseyourip.com^
 ||lospenitentes.com^
 ||lostgumball.com^
 ||lovethosetrains.com^
@@ -1044,6 +1065,7 @@
 ||mikecartwright.net^
 ||mil.nf^
 ||mindhackers.org^
+||mine.bz^
 ||mine.nu^
 ||minecraft.pe^
 ||minecraftpotato.com^
@@ -1133,6 +1155,7 @@
 ||mysecuritycamera.com^
 ||mysecuritycamera.net^
 ||myserver.org^
+||myvnc.com^
 ||mywebworld.info^
 ||mywibes.com^
 ||mywire.org^
@@ -1167,6 +1190,7 @@
 ||nevalain.ru^
 ||nhlfan.net^
 ||ninth.biz^
+||nip.io^
 ||no-domain.name^
 ||no-ip.be^
 ||no-ip.biz^
@@ -1217,6 +1241,7 @@
 ||oemdns.com^
 ||office-on-the.net^
 ||oganilirkab.go.id^
+||ohbah.com^
 ||ohi.tw^
 ||oicp.io^
 ||oicp.net^
@@ -1231,6 +1256,7 @@
 ||onmypc.net^
 ||onmypc.org^
 ||onmypc.us^
+||ooguy.com^
 ||opior.com^
 ||oray.com^
 ||oray.com.cn^
@@ -1301,6 +1327,7 @@
 ||pntl.tl^
 ||podzone.net^
 ||podzone.org^
+||point2this.com^
 ||pointto.us^
 ||poppop.com^
 ||port0.org^
@@ -1358,6 +1385,7 @@
 ||robot-armies.com^
 ||rockingwranchinc.com^
 ||root64.de^
+||roth.ca^
 ||roxa.org^
 ||rpz.su^
 ||rtam.net^
@@ -1396,7 +1424,10 @@
 ||serendipityshores.com^
 ||serprise.com^
 ||servebbs.com^
+||servebbs.net^
+||servebeer.com^
 ||serveblog.net^
+||servecounterstrike.com^
 ||serveexchange.com^
 ||serveftp.com^
 ||serveftp.net^
@@ -1489,6 +1520,8 @@
 ||strangled.net^
 ||stroyexpert.org^
 ||stuff-4-sale.org^
+||stuff-4-sale.us^
+||stufftoread.com^
 ||stughead.com^
 ||stuns.org^
 ||suka.se^
@@ -1500,6 +1533,7 @@
 ||surak.kz^
 ||surfnet.ca^
 ||sux.ms^
+||swtest.ru^
 ||syno-ds.de^
 ||synology-diskstation.de^
 ||synology-ds.de^
@@ -1507,6 +1541,7 @@
 ||sysadminetworks.com^
 ||system-ns.com^
 ||system-ns.net^
+||sytes.net^
 ||t28.net^
 ||tallison.com^
 ||tamaragibson.com^
@@ -1580,8 +1615,10 @@
 ||ultrapanel.us^
 ||undo.it^
 ||uni.cx^
+||unibutton.com^
 ||unitedhardwood.com^
 ||universalonline.com^
+||unusualperson.com^
 ||upperrealm.com^
 ||urown.cloud^
 ||us.to^
@@ -1640,6 +1677,7 @@
 ||wboxddns.com^
 ||webhop.biz^
 ||webhop.info^
+||webhop.net^
 ||webhop.org^
 ||webok.net^
 ||webredirect.org^

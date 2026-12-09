@@ -1,6 +1,6 @@
 ! TechRZN - POPUPS
-! Stand: 09.12.2026 18:13 UTC
-! Eintraege: 50
+! Stand: 09.12.2026 18:21 UTC
+! Eintraege: 49
 
 ||a.labadena.com^
 ||a.o333o.com^
@@ -41,7 +41,6 @@
 ||senditcloud.com^
 ||slabshookwasted.com^
 ||slotscity.g2afse.com^
-||sportstreams.xyz^
 ||sydneygfpink.com^
 ||t.vptbn.com^
 ||timesroadmapwed.com^

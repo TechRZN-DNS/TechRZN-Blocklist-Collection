@@ -12,7 +12,7 @@ Sicherheitsupdates werden ausschließlich für den aktuellen Stand im `main`-Bra
 ## Geltungsbereich & Abgrenzung
 
 * **Sicherheitsrelevant (bitte privat melden):** Schwachstellen in Build-Skripten (`scripts/`), GitHub Actions Workflows, Website-Code (`index.html`) oder Manipulationsmöglichkeiten an der Build-Pipeline.
-* **Nicht sicherheitsrelevant (bitte reguläres Issue nutzen):** Fehlalarme (*False Positives* – versehentlich blockierte Domains) oder Vorschläge für neue Filterregeln gehören nicht in die Security Advisories, sondern in die normalen **GitHub Issues**.
+* **Nicht sicherheitsrelevant (bitte reguläres Issue nutzen):** Fehlalarme (*False Positives* – versehentlich blockierte Domains) oder Vorschläge für neue Filterregeln gehören nicht in die Security Advisories, sondern in die regulären **GitHub Issues** über die Vorlagen **„Allowlist-Anfrage (False Positive melden)“** bzw. **„Denylist-Anfrage (Neue Domain melden)“**.
 
 ## Sicherheitslücken melden
 
@@ -41,7 +41,7 @@ Security updates are provided exclusively for the latest state of the `main` bra
 ## Scope & False Positives
 
 * **Security-relevant (report privately):** Vulnerabilities in build scripts (`scripts/`), GitHub Actions workflows, website code (`index.html`), or build pipeline integrity issues.
-* **Non-security reports (use standard Issues):** False positives (legitimate domains accidentally blocked) or filter requests should be submitted via regular **GitHub Issues**, not Security Advisories.
+* **Non-security reports (use standard Issues):** False positives (legitimate domains accidentally blocked) or filter requests should be submitted via regular **GitHub Issues** using the **“Allowlist-Anfrage (False Positive melden)”** or **“Denylist-Anfrage (Neue Domain melden)”** templates, not Security Advisories.
 
 ## Reporting a Vulnerability
 

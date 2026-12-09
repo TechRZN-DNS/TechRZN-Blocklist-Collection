@@ -56,7 +56,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 TechRZN-Bot/1.6"}
 
 # False = nur melden/zaehlen, wenn Domains in mehreren Kategorien auftauchen
 # True  = jede Domain nur in der ersten passenden Kategorie behalten
-DEDUPLICATE_ACROSS_CATEGORIES = False
+DEDUPLICATE_ACROSS_CATEGORIES = True
 
 MAX_DOMAIN_LEN = 253
 MAX_ENTRIES_PER_LIST = 1_500_000

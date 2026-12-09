@@ -168,6 +168,8 @@ def clean_domain(line: str, allow_tld: bool = False) -> str | None:
 
     line = line.replace("||", "").replace("^", "")
     line = line.removeprefix("*.")
+    if allow_tld and line.startswith("*."):
+        line = line[2:]
     line = line.replace("*", "")
 
     # Mehrfaches "www." am Anfang bereinigen (z. B. "www2." oder "www.www.")

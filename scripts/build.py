@@ -8,8 +8,8 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 # --- KONFIGURATION ---
-# WICHTIG: Die Keys bestimmen den Dateinamen "blocklists/techrzn_<KEY>.txt"
-# und sind hier 1:1 auf deine index.html abgestimmt!
+# Die Keys bestimmen den Dateinamen "blocklists/techrzn_<KEY>.txt"
+# und sind 1:1 auf deine index.htm abgestimmt!
 CATEGORIES = {
     "ads": "sources/ads.raw",
     "tracking": "sources/tracking.raw",
@@ -17,17 +17,17 @@ CATEGORIES = {
     "phishing": "sources/phishing.raw",
     "ransomware": "sources/ransomware.raw",
     "threat_intel": "sources/threat_intel.raw",
-    "fraud": "sources/fakeshops.raw",               # erzeugt techrzn_fraud.txt
+    "fraud": "sources/fakeshops.raw",               # erzeugt blocklists/techrzn_fraud.txt
     "gambling": "sources/gambling.raw",
     "crypto": "sources/techrzn-crypto.raw",
-    "dating": "sources/dating.raw",
+    "dating": "sources/dating.raw",                  # erzeugt blocklists/techrzn_dating.txt
     "spam": "sources/spam.raw",
     "spam_tlds": "sources/spam-tlds-adblock.raw",
     "fake_science": "sources/fake_science.raw",
     "bypass": "sources/bypass.raw",
-    "native_tracking": "sources/native_tracker.raw", # erzeugt techrzn_native_tracking.txt
+    "native_tracking": "sources/native_tracker.raw", # erzeugt blocklists/techrzn_native_tracking.txt
     "popups": "sources/popups.raw",
-    "squatting": "sources/domain_squatting.raw",     # erzeugt techrzn_squatting.txt
+    "squatting": "sources/domain_squatting.raw",     # erzeugt blocklists/techrzn_squatting.txt
     "jugendschutz": "sources/jugendschutz.raw",
     "nrd": "sources/newly_registered_domains.raw",
     "nsfw": "sources/nsfw.raw",
@@ -38,14 +38,14 @@ CATEGORIES = {
     "affiliate": "sources/affiliate.raw",
 }
 
-# IP-Listen werden im Repo-Hauptverzeichnis (./) als reine IP-/CIDR-Listen gespeichert
+# IP-Listen werden ebenfalls unter blocklists/ als reine IP-/CIDR-Listen gespeichert
 IP_CATEGORIES = {
-    "ips": "sources/ips.raw",           # erzeugt ./techrzn_ips.txt
-    "doh_ips": "sources/doh-ips.raw",   # erzeugt ./techrzn_doh_ips.txt
+    "ips": "sources/ips.raw",           # erzeugt blocklists/techrzn_ips.txt
+    "doh_ips": "sources/doh-ips.raw",   # erzeugt blocklists/techrzn_doh_ips.txt
 }
 
 OUTPUT_DIR = "blocklists"
-IP_OUTPUT_DIR = "."
+IP_OUTPUT_DIR = "blocklists"
 WL_DIR = "blocklists"
 LOCAL_WHITELIST = "sources/whitelist.raw"
 WHITELIST_OUTPUT_FILE = os.path.join(WL_DIR, "techrzn_whitelist.txt")
@@ -503,7 +503,7 @@ def main() -> None:
             else:
                 summary_stats.append((cat_name, 0, "Keine Domains"))
 
-        # 2. IP-Firewall-Listen (techrzn_ips.txt & techrzn_doh_ips.txt)
+        # 2. IP-Firewall-Listen (blocklists/techrzn_ips.txt & blocklists/techrzn_doh_ips.txt)
         for ip_cat, src_path in IP_CATEGORIES.items():
             if not os.path.exists(src_path):
                 print(f"⚠️ Überspringe IP-Liste {ip_cat} ({src_path} fehlt)")

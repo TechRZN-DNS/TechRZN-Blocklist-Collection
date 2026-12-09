@@ -28,8 +28,8 @@ Ein praktischer Leitfaden zur Funktionsweise der **TechRZN-Blocklists**, welche 
 Der schnellste Weg zu einem sauberen DNS-Schutz ohne lange Theorie:
 
 1. **System & Format bestimmen:** Nutzt du einen netzwerkweiten DNS-Blocker wie **AdGuard Home**, **Pi-hole** oder **TechnitiumDNS**, schützt du alle Geräte im Heimnetz gleichzeitig. Browser-Blocker wie **uBlock Origin** oder **Brave** schützen nur den jeweiligen Browser – die Kombination aus beidem bietet den besten Schutz.
-2. **Passende Liste wählen:** Starte für den Alltag mit einer der Kernlisten (z. B. Ads/Tracker) und ergänze bei Bedarf Spezialfilter wie **Threat Intelligence / Malware**, **Phishing**, **Smart-TV / Telemetry** oder **Family Safety** (siehe [Abschnitt 2](#whatshouldiuse)).
-3. **Link auf dem TechRZN Filter-Hub kopieren:** Öffne [techrzn.com](https://techrzn.com) oder das [GitHub-Repository](https://github.com/TechRZN-DNS/TechRZN-Blocklist-Collection), kopiere die Raw-URL der gewünschten Liste im passenden Format.
+2. **Passende Liste wählen:** Starte für den Alltag mit einer der Kernlisten (z. B. Ads/Tracker) und ergänze bei Bedarf Spezialfilter wie **Malware**, **Phishing**, **Ransomware**, **Native Tracking** oder **Jugendschutz** (siehe [Abschnitt 2](#whatshouldiuse) sowie [MY_BLOCKLIST.md](MY_BLOCKLIST.md)).
+3. **Link auf dem TechRZN Filter-Hub kopieren:** Öffne [techrzn.com](https://techrzn.com) oder das [GitHub-Repository](https://github.com/TechRZN-DNS/TechRZN-Blocklist-Collection) und kopiere die Raw-URL der gewünschten Liste.
 4. **In deinem DNS-Server eintragen:**
    - **AdGuard Home:** *Filter ➔ DNS-Sperrlisten ➔ Sperrliste hinzufügen ➔ Eigene Liste hinzufügen*, Namen vergeben, URL einfügen und speichern.
    - **Pi-hole:** *Group Management ➔ Lists*, URL unter *Address* einfügen, **Add blocklist** klicken und anschließend unter *Tools ➔ Update Gravity* auf **Update** klicken.
@@ -42,18 +42,18 @@ Der schnellste Weg zu einem sauberen DNS-Schutz ohne lange Theorie:
 
 ## <a name="whatshouldiuse"></a> 2. Welche TechRZN-Liste soll ich verwenden?
 
-Die **TechRZN-Blocklist-Collection** ist modular aufgebaut. Statt einer einzigen riesigen Liste kannst du gezielt die Kategorien aktivieren, die zu deinem Haushalt oder Netzwerk passen:
+Die **TechRZN-Blocklist-Collection** umfasst **27 spezialisierte Module** (1 Whitelist + 26 Blocklisten – vollständige Liste in [MY_BLOCKLIST.md](MY_BLOCKLIST.md)). Statt einer einzigen riesigen Liste kannst du gezielt die Kategorien aktivieren, die zu deinem Haushalt oder Netzwerk passen:
 
 | Kategorie | Empfohlen für | Risiko von Einschränkungen (False Positives) |
 |:---|:---|:---|
-| **Basis-Schutz (Ads & Tracker)** | Alle Setups – blockiert klassische Werbenetzwerke und Tracking-Dienste | Gering. Ideal für den unbetreuten Alltagsbetrieb |
-| **Security / Threat Intelligence** | Alle Setups – schützt vor Malware, Phishing, C2-Servern und Betrugsseiten | Sehr gering. Sollte in keinem Setup fehlen |
-| **Native Device / Smart-TV Telemetry** | Haushalte mit Smart-TVs (Samsung, LG, Philips), Windows-PCs und Smartphones | Gering bis moderat. Kann Telemetrie-Funktionen einschränken |
-| **Family Safety / Jugendschutz** | Familiennetzwerke und Kinder-Geräte | Moderat bis hoch (gewollt strikte Filterung) |
-| **High-Security / Aggressive Filter** | Erfahrene Admins, die bei Bedarf selbst Domains freigeben können | Moderat bis hoch. Kann Komfortfunktionen einzelner Apps blockieren |
+| **Basis-Schutz (Ads, Tracking, Popups)** | Alle Setups – blockiert klassische Werbenetzwerke, Tracking-Dienste und Layer-Popups | Gering. Ideal für den unbetreuten Alltagsbetrieb |
+| **Security (Malware, Ransomware, Phishing, Threat Intel, Fraud)** | Alle Setups – schützt vor Schadsoftware, Erpressungstrojanern, Phishing, Botnetzen und Fakeshops | Sehr gering. Sollte in keinem Setup fehlen |
+| **Native Tracking (Smart-TV & Geräte-Telemetrie)** | Haushalte mit Smart-TVs (Samsung, LG, Philips), Windows-PCs und Smartphones | Gering bis moderat. Kann Hersteller-Telemetrie einschränken |
+| **Jugendschutz & NSFW (Optional)** | Familiennetzwerke und Kinder-Geräte | Moderat bis hoch (gewollt strikte Filterung) |
+| **High-Security & Sonderfilter (NRD, Squatting, DynDNS, Bypass, Social, Piracy)** | Erfahrene Admins, die bei Bedarf selbst Domains freigeben können | Moderat bis hoch. Kann Komfortfunktionen oder bestimmte Plattformen blockieren |
 
 > [!TIP]
-> **Empfehlung für den Einstieg:** Kombiniere **Ads & Tracker** + **Security / Threat Intelligence** + **Native Device Telemetry**. Diese Kombination deckt über 95 % aller unerwünschten Verbindungen ab, ohne den Alltag im Heimnetz zu stören.
+> **Empfehlung für den Einstieg:** Kombiniere die **TechRZN Whitelist** (als Allowlist) mit **Ads**, **Tracking**, **Malware**, **Phishing**, **Fraud & Fakeshops** sowie **Native Tracking**. Diese Kombination deckt den Großteil unerwünschter Verbindungen ab, ohne den Alltag im Heimnetz zu stören.
 
 **[Nach oben](#inhaltsverzeichnis)**
 
@@ -61,7 +61,7 @@ Die **TechRZN-Blocklist-Collection** ist modular aufgebaut. Statt einer einzigen
 
 ## <a name="combining"></a> 3. Kann ich mehrere Listen gleichzeitig kombinieren?
 
-**Ja.** Die spezialisierten TechRZN-Listen sind genau dafür entwickelt worden, modular miteinander kombiniert zu werden (z. B. Werbung + Malware/Phishing + Smart-TV-Telemetrie).
+**Ja.** Die spezialisierten TechRZN-Listen sind genau dafür entwickelt worden, modular miteinander kombiniert zu werden (z. B. Ads + Tracking + Malware/Phishing + Native Tracking).
 
 **Worauf du achten solltest:**
 - **Keine doppelten Listen laden:** Lade nicht dieselbe Liste in zwei verschiedenen Formaten gleichzeitig.
@@ -73,13 +73,12 @@ Die **TechRZN-Blocklist-Collection** ist modular aufgebaut. Statt einer einzigen
 
 ## <a name="formats"></a> 4. Welches Format brauche ich für meinen DNS-Server oder Adblocker?
 
-Unterschiedliche DNS-Server und Blocker erwarten unterschiedliche Dateiformate. Der Inhalt (die blockierten Domains) ist identisch – nur die Schreibweise unterscheidet sich:
+Die TechRZN-Domainlisten werden standardmäßig in der kompakten **Adblock-Syntax** (`||example.com^`) ausgeliefert. Unsere IP-Liste (`techrzn_ips.txt`) nutzt reines IP-/CIDR-Format für Firewalls.
 
 | Format | Syntax-Beispiel | Geeignet für |
 |:---|:---|:---|
-| **Adblock-Syntax** | `\|\|example.com^` | AdGuard Home, Pi-hole (v6+), uBlock Origin, Brave Shields (Aggressiver Modus) |
-| **Domains / Wildcard** | `example.com` | TechnitiumDNS, FRITZ!Box (ab FRITZ!OS 8.40), DNSCrypt, PersonalDNSfilter |
-| **Hosts-Format** | `0.0.0.0 example.com` | Ältere Pi-hole-Versionen, AdAway, OpenSnitch, Linux `/etc/hosts` |
+| **Adblock-Syntax (Standard)** | `\|\|example.com^` | AdGuard Home, Pi-hole (v6+), uBlock Origin, Brave Shields |
+| **IP / CIDR (Firewall-Liste)** | `203.0.113.0/24` | OPNsense, pfSense, Router-Firewalls, IP-Sets |
 
 > [!NOTE]
 > **Hinweis zu Brave & Chrome:** Wenn du bereits **AdGuard Home** mit den TechRZN-Listen netzwerkweit einsetzt, musst du die Listen nicht zusätzlich im Browser abonnieren. Das vermeidet doppelte Prüfungen und spart Arbeitsspeicher.
@@ -90,13 +89,13 @@ Unterschiedliche DNS-Server und Blocker erwarten unterschiedliche Dateiformate. 
 
 ## <a name="pipeline"></a> 5. Wie funktioniert die automatische Bereinigung & Deduplizierung?
 
-Alle Listen der **TechRZN-Blocklist-Collection** werden vollautomatisiert über eine eigene Python-Build-Pipeline und **GitHub Actions** erzeugt und validiert:
+Alle Listen der **TechRZN-Blocklist-Collection** werden vollautomatisiert über unsere Python-Build-Pipeline (`scripts/build.py`) und **GitHub Actions** erzeugt und validiert:
 
-1. **Syntax-Normalisierung:** Unterschiedliche Quellformate (Hosts, Adblock, Plain-Domains) werden in ein einheitliches, sauberes Format überführt.
-2. **Strikte Validierung:** Ungültige Zeichen, Kommentare, IP-Adressen (in reinen Domain-Listen) sowie überlange Anomalien (Domains über 80 Zeichen) werden automatisch herausgefiltert.
+1. **Syntax-Normalisierung & IDNA:** Unterschiedliche Quellformate (Hosts, Adblock, Plain-Domains) werden in ein einheitliches Adblock-Format (`||domain.tld^`) überführt und Umlaut-Domains sauber in Punycode (IDNA) konvertiert.
+2. **Strikte Validierung:** Ungültige Zeichen, Kommentare, lokale/reservierte TLDs (`.local`, `.lan`, `.home` etc.), bekannte Tippfehler-TLDs (`.con`, `.cmo`, `.deu` etc.) sowie Domains über 253 Zeichen werden automatisch herausgefiltert.
 3. **Deduplizierung:** Doppelte Einträge innerhalb einer Liste werden restlos entfernt, um den RAM-Verbrauch auf deinem DNS-Server minimal zu halten.
-4. **Größen- und Stabilitätskontrolle:** Ein automatisches Hard-Limit schützt davor, dass fehlerhafte Upstream-Quellen eine Liste unkontrolliert aufblähen und schwächere Router oder DNS-Blocker zum Absturz bringen.
-5. **Whitelist-Abgleich:** Bekannte False Positives werden vor der Veröffentlichung automatisch gegen die TechRZN-Allowlist geprüft und entfernt.
+4. **Größen- und Stabilitätskontrolle:** Ein automatisches Hard-Limit von **1.200.000 Einträgen pro Liste** schützt davor, dass fehlerhafte Upstream-Quellen eine Liste unkontrolliert aufblähen und schwächere Router oder DNS-Blocker überlasten.
+5. **Whitelist-Abgleich:** Bekannte False Positives werden vor der Veröffentlichung automatisch gegen die globale TechRZN-Whitelist geprüft und entfernt.
 
 **[Nach oben](#inhaltsverzeichnis)**
 
@@ -130,7 +129,7 @@ Consent Management Platforms (CMPs wie *OneTrust*, *Cookiebot* oder *Usercentric
 
 ## <a name="updates"></a> 8. Wie aktuell sind die Listen und wie oft werden sie gebaut?
 
-Die Build-Pipeline läuft **automatisiert täglich über GitHub Actions**. Sobald ein Build abgeschlossen ist, stehen die aktualisierten Listen sofort im Repository und über den [TechRZN Filter-Hub](https://techrzn.com) bereit.
+Die Build-Pipeline läuft **automatisiert täglich über GitHub Actions**. Sobald ein Build abgeschlossen ist, stehen die aktualisierten Listen sofort im Repository, als GitHub Release und über den [TechRZN Filter-Hub](https://techrzn.com) bereit.
 
 - **Empfohlenes Update-Intervall in AdGuard Home / Pi-hole:** Stelle das Aktualisierungsintervall in deinem DNS-Server auf **12 bis 24 Stunden**. Häufigere Abfragen sind nicht nötig und schonen sowohl deine Bandbreite als auch die Server-Infrastruktur.
 
@@ -140,7 +139,7 @@ Die Build-Pipeline läuft **automatisiert täglich über GitHub Actions**. Sobal
 
 ## <a name="sources"></a> 9. Woher stammen die Daten?
 
-Die TechRZN-Listen kombinieren geprüfte, öffentlich zugängliche Open-Source-Threat-Feeds und Community-Filterlisten mit eigenen Analysen aus realen Netzwerk-Logs, Telemetrie-Auswertungen und Community-Meldungen.
+Die TechRZN-Listen kombinieren geprüfte, öffentlich zugängliche Open-Source-Threat-Feeds und Community-Filterlisten (u. a. **HaGeZi**, **RPList**, **AdGuard Team** und **Abuse.ch**) mit eigenen Analysen aus realen Netzwerk-Logs, Telemetrie-Auswertungen und Community-Meldungen. Eine vollständige Übersicht findest du in [SOURCES.md](SOURCES.md).
 
 Jede Quelle durchläuft vor der Veröffentlichung die TechRZN-Bereinigungs- und Validierungs-Pipeline (siehe [Abschnitt 5](#pipeline)), damit keine fehlerhaften Regeln oder bekannten False Positives ungeprüft übernommen werden.
 
@@ -165,11 +164,10 @@ Auch bei sorgfältiger Pflege kann es vorkommen, dass eine benötigte Subdomain 
 
 Du hast einen **False Positive** entdeckt oder eine aktive **Phishing-/Tracking-Domain** gefunden, die noch nicht blockiert wird?
 
-- **GitHub Issues:** Erstelle ein Ticket im [TechRZN-Blocklist-Collection Issue-Tracker](https://github.com/TechRZN-DNS/TechRZN-Blocklist-Collection/issues).
-- **Hilfreiche Angaben für schnelle Bearbeitung:**
-  1. Die genaue **Domain** (z. B. `api.beispiel.de`)
-  2. Der **Name der betroffenen TechRZN-Liste**
-  3. Eine kurze Beschreibung, **was genau nicht funktioniert** (z. B. „Login in App XY schlägt fehl“)
+- **GitHub Issues:** Öffne ein Ticket im [TechRZN-Blocklist-Collection Issue-Tracker](https://github.com/TechRZN-DNS/TechRZN-Blocklist-Collection/issues) und wähle die passende Vorlage:
+  - **„✅ Allowlist-Anfrage (False Positive melden)“** für fälschlicherweise blockierte Domains
+  - **„🛡️ Denylist-Anfrage (Neue Domain melden)“** für neue Werbe-, Tracking-, Phishing- oder Fakeshop-Domains
+- **Sicherheitslücken im Code/Workflow:** Bitte nicht öffentlich als Issue posten, sondern vertraulich über **Security ➔ Advisories** melden (siehe [SECURITY.md](SECURITY.md)).
 
 **[Nach oben](#inhaltsverzeichnis)**
 
@@ -181,15 +179,15 @@ Bei **TechRZN** gelten klare und strikt getrennte Regelungen für die offenen Bl
 
 ### <a name="gplusecases"></a> Was bedeutet die GPL-3.0 für die Blocklisten?
 
-Alle DNS-Blocklisten und Whitelists der **TechRZN-Blocklist-Collection** stehen unter der **GNU General Public License v3.0 (GPL-3.0)**:
+Alle DNS-Blocklisten, Whitelists und Build-Skripte der **TechRZN-Blocklist-Collection** stehen unter der **GNU General Public License v3.0 (GPL-3.0)** (siehe [LICENSE](LICENSE)):
 
 - **Freie Nutzung:** Du darfst die Listen privat und kommerziell kostenlos in deinem DNS-Server, Router oder Browser einsetzen.
 - **Weitergabe & Anpassung:** Du darfst die Listen teilen, forken und verändern – unter der Bedingung, dass abgeleitete Werke ebenfalls unter der **GPL-3.0** veröffentlicht werden, die Lizenz beiliegt und die Herkunft (**TechRZN**) transparent genannt wird.
 
 ### <a name="copyright"></a> Urheberrecht für Design & Infrastruktur (`techrzn.com`)
 
-Die **GPL-3.0 gilt ausschließlich für die Blocklist-Dateien** im Repository.
-Das visuelle Design, Layout, HTML/CSS/JS-Code, Grafiken, Logos sowie der Markenname **TechRZN** auf [techrzn.com](https://techrzn.com) unterliegen dem **Urheberrecht (All Rights Reserved)** von **TechRZN** und dürfen ohne ausdrückliche schriftliche Genehmigung nicht kopiert, geklont oder unter fremdem Namen veröffentlicht werden.
+Die **GPL-3.0 gilt ausschließlich für die Blocklist-Dateien und Skripte** im Repository.
+Das visuelle Design, Layout, HTML/CSS/JS-Code (`index.html`), Grafiken, Logos sowie der Markenname **TechRZN** auf [techrzn.com](https://techrzn.com) unterliegen dem **Urheberrecht (All Rights Reserved)** von **Jörg Berns (TechRZN)** und dürfen ohne ausdrückliche schriftliche Genehmigung nicht kopiert, geklont oder unter fremdem Namen veröffentlicht werden.
 
 ### <a name="liability"></a> Haftungsausschluss
 
@@ -211,7 +209,7 @@ Die Nutzung der Blocklisten erfolgt auf eigene Verantwortung. Die Listen werden 
 | **DNS (Domain Name System)** | Das „Telefonbuch des Internets“, das Domainnamen in IP-Adressen übersetzt. |
 | **DoH / DoT / DoQ** | Verschlüsselte DNS-Protokolle (*DNS-over-HTTPS*, *DNS-over-TLS*, *DNS-over-QUIC*), die DNS-Anfragen vor Mitlesen und Manipulation schützen. |
 | **False Positive** | Eine eigentlich harmlose oder benötigte Domain, die versehentlich durch eine Sperrliste blockiert wird. |
-| **GPL-3.0** | Offene Copyleft-Lizenz, unter der die TechRZN-Blocklisten veröffentlicht sind. |
+| **GPL-3.0** | Offene Copyleft-Lizenz, unter der die TechRZN-Blocklisten und Build-Skripte veröffentlicht sind. |
 | **Query-Log** | Anfrageprotokoll eines DNS-Servers, in dem alle erlaubten und blockierten Domain-Anfragen live eingesehen werden können. |
 | **TIF (Threat Intelligence Feeds)** | Sicherheitslisten mit aktiv gemeldeten Malware-, Phishing- und Command-and-Control-Domains. |
 

@@ -1,6 +1,6 @@
 ! TechRZN - ADS
-! Stand: 09.12.2026 18:21 UTC
-! Eintraege: 234339
+! Stand: 09.12.2026 18:40 UTC
+! Eintraege: 234337
 
 ||0--4.com^
 ||0--d.com^
@@ -6400,7 +6400,6 @@
 ||52qzf.com^
 ||52suyingtv.com^
 ||52tuandui.com^
-||52uo5k3t73ypjije.pop81.com^
 ||52xiyou.com^
 ||53.com.ssl.d2.sc.omtrdc.net^
 ||530.org^
@@ -54345,7 +54344,6 @@
 ||coreads.cambridge.org^
 ||coreads.pmdstatic.net^
 ||corebridgefinancial.com.data.adobedc.net^
-||corefitness.info^
 ||coreglpshop.fr^
 ||corehacks.com^
 ||coremotives.com^

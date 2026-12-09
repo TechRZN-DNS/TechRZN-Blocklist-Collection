@@ -1,6 +1,6 @@
 ! TechRZN - SPAM
-! Stand: 09.12.2026 18:21 UTC
-! Eintraege: 168058
+! Stand: 09.12.2026 18:54 UTC
+! Eintraege: 168059
 
 ||0-2spk-us.basecamp.app^
 ||0-amfauth.firebaseapp.com^
@@ -13728,6 +13728,7 @@
 ||avivgroup.net^
 ||avizor.info^
 ||avldh9shv2wdvfoefnqlgvm7tyk.qwo231sdx.club^
+||avlesbian.com^
 ||avma.avmaplit.com^
 ||avmatrix-me.com^
 ||avmconsultores.com.mx^

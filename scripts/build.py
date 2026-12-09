@@ -12,11 +12,6 @@ from urllib3.util.retry import Retry
 # --- KONFIGURATION ---
 # Die Keys bestimmen den Dateinamen "blocklists/techrzn_<KEY>.txt"
 # und sind 1:1 auf deine index.htm abgestimmt.
-# Reihenfolge bestimmt bei DEDUPLICATE_ACROSS_CATEGORIES = True die Prioritaet:
-# 1. Kritische Sicherheit & Bedrohungen
-# 2. Betrug, Taeuschung & Missbrauch
-# 3. Werbung, Tracking & Telemetrie
-# 4. Inhalts-, Netzwerk- & TLD-Filter
 CATEGORIES: dict[str, str | list[str]] = {
     "malware": "sources/malware.raw",
     "phishing": "sources/phishing.raw",
@@ -59,11 +54,11 @@ WHITELIST_OUTPUT_FILE = os.path.join(WL_DIR, "techrzn_whitelist.txt")
 REMOTE_WHITELIST_URLS: list[str] = [
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/whitelist-referral.txt",
 ]
-HEADERS = {"User-Agent": "Mozilla/5.0 TechRZN-Bot/1.7"}
+HEADERS = {"User-Agent": "Mozilla/5.0 TechRZN-Bot/1.8"}
 
-# False = nur melden/zaehlen, wenn Domains in mehreren Kategorien auftauchen
-# True  = jede Domain nur in der ersten passenden Kategorie behalten
-DEDUPLICATE_ACROSS_CATEGORIES = True
+# False = jede Liste behaelt ihren vollstaendigen Bestand (Ueberschneidungen werden nur gemeldet)
+# True  = jede Domain wird nur in der ersten passenden Kategorie behalten
+DEDUPLICATE_ACROSS_CATEGORIES = False
 
 MAX_DOMAIN_LEN = 253
 MAX_ENTRIES_PER_LIST = 1_500_000
@@ -116,9 +111,13 @@ TLD_ONLY_RE = re.compile(r"^(?:xn--[a-z0-9-]{2,59}|[a-z]{2,24})$")
 
 
 def create_session() -> requests.Session:
-    """Erstellt eine HTTP-Session mit Retry-Logik fuer transiente Netzwerk- und Serverfehler."""
+    """Erstellt eine HTTP-Session mit Retry-Logik und Cache-Umgehung fuer frische Upstream-Daten."""
     session = requests.Session()
-    session.headers.update(HEADERS)
+    session.headers.update({
+        **HEADERS,
+        "Cache-Control": "no-cache, no-store, must-revalidate",
+        "Pragma": "no-cache",
+    })
 
     retry = Retry(
         total=3,
@@ -517,7 +516,7 @@ def main() -> None:
                 cat_dups = len(category_domains & seen_domains)
                 if cat_dups > 0:
                     cross_category_duplicates += cat_dups
-                    print(f"🔁 {cat_name}: {cat_dups} Domain(s) bereits in anderen Kategorien vorhanden.")
+                    print(f"🔁 {cat_name}: {cat_dups} Domain(s) auch in anderen Kategorien vorhanden.")
 
                 if DEDUPLICATE_ACROSS_CATEGORIES:
                     category_domains -= seen_domains

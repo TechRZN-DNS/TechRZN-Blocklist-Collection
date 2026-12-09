@@ -1,1 +1,52 @@
+name: "🛡️ Denylist-Anfrage (Neue Domain melden)"
+description: Melde eine Werbe-, Tracking-, Malware-, Phishing- oder Fakeshop-Domain für die Aufnahme.
+title: "[Denylist]: "
+labels: ["denylist"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Mithilfe beim Ausbau der TechRZN Blocklists!
 
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategorie / Ziel-Liste
+      description: In welche Kategorie fällt die gemeldete Domain?
+      options:
+        - Werbung (techrzn_ads.txt)
+        - Tracking / Telemetrie (techrzn_tracking.txt)
+        - Malware / Schadcode (techrzn_malware.txt)
+        - Phishing / Betrug (techrzn_phishing.txt)
+        - Fakeshop (techrzn_fakeshops.txt)
+        - Domain-Squatting / Typosquatting (techrzn_domain_squatting.txt)
+    validations:
+      required: true
+
+  - type: textarea
+    id: domains
+    attributes:
+      label: Zu blockierende Domain(s)
+      description: Eine Domain pro Zeile, ohne `http://`, `https://` oder Pfade.
+      placeholder: |
+        tracker.example.com
+        fake-shop-beispiel.de
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Begründung / Nachweis
+      description: Wo tritt die Domain auf oder warum sollte sie blockiert werden? (Optional: Link zu VirusTotal, URLhaus oder Beschreibung des Fakeshops)
+      placeholder: Beispiel: Aggressive Pop-up-Werbung auf Seite XY / Fakeshop ohne gültiges Impressum.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Kurzer Check vorab
+      options:
+        - label: Ich habe geprüft, dass es sich nicht um eine notwendige Hauptdomain für normale Webseiten-Funktionen handelt.
+          required: true

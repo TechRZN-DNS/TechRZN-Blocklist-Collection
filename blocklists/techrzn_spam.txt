@@ -1,6 +1,6 @@
 ! TechRZN - SPAM
-! Stand: 09.12.2026 17:13 UTC
-! Eintraege: 174275
+! Stand: 09.12.2026 17:14 UTC
+! Eintraege: 174263
 
 ||0-2spk-us.basecamp.app^
 ||0-amfauth.firebaseapp.com^
@@ -38639,7 +38639,6 @@
 ||cc-url.info^
 ||cc-wireless-wc1.net.zooplus.it^
 ||cc.aboutnews.top^
-||cc.cd^
 ||cc.clearchannel.co.uk^
 ||cc.conforama.es^
 ||cc.cornesmotors.com^
@@ -49533,7 +49532,6 @@
 ||co-patner.net.daraz.com^
 ||co-postoffice.com^
 ||co.colnhubplus.com^
-||co.com^
 ||co.currituck.net.zooplus.com^
 ||co.destroyzing.my.id^
 ||co.gwhbzn.com^
@@ -77604,7 +77602,6 @@
 ||dpd-pk.top^
 ||dpdgroup.com^
 ||dpdlivraison.com^
-||dpdns.org^
 ||dpefsjkxvc.ctn.gts.multisan.ap.ap.gtr-dev.certsbridge.com^
 ||dph307.proplayguide.com^
 ||dphektiv.net^
@@ -79032,7 +79029,6 @@
 ||edsonildo.com^
 ||edu-baudimont.com^
 ||edu-demo.zpse.us^
-||edu.eu^
 ||edu.jm^
 ||edu.rut-miit.ru^
 ||edu.tattvum.com^
@@ -94220,7 +94216,6 @@
 ||hkz59.com^
 ||hl-arbeit.com^
 ||hl-gruppe.lt^
-||hl.cn^
 ||hl10502.com^
 ||hl25.ecandy.space^
 ||hl58.robustezltd.com^
@@ -133906,7 +133901,6 @@
 ||qzovarel-switzerland.com^
 ||qzq6sacf.us^
 ||qzsq147.com^
-||qzz.io^
 ||r-2217.budarmy.com^
 ||r-4870.laurabilotta.com^
 ||r-986.budarmy.com^
@@ -138549,7 +138543,6 @@
 ||sa-sign.com^
 ||sa-slots.com^
 ||sa.api.intl.miui.com^
-||sa.com^
 ||sa2015.iiasa.ac.at^
 ||sa2017site.com^
 ||sa442.rinkofglory.com^
@@ -158532,11 +158525,8 @@
 ||us-sea-1.linodeobjects.com^
 ||us-south1.run.app^
 ||us.cloud.acurable.com^
-||us.com^
 ||us.digitaldiary.app^
-||us.kg^
 ||us.khoros-mail.com^
-||us.org^
 ||us.sagepub.com.bdigitaluss.remotexs.co^
 ||us00.playtotriumph.com^
 ||us02.legendcups.com^
@@ -169088,7 +169078,6 @@
 ||xwwvwtdoxm.ufn.gts.multisan.ap.ap.gtr-dev.certsbridge.com^
 ||xx-porn.com^
 ||xx.jetzt^
-||xx.kg^
 ||xx18.winningwickets.com^
 ||xx20.co^
 ||xx467.gamewizen.com^
@@ -172356,7 +172345,6 @@
 ||z9f5n7f6.stackpathcdn.com^
 ||z9m4i4d9.stackpathcdn.com^
 ||z9qi8pluec.com^
-||za.com^
 ||za.heartgalleryusa.org^
 ||za052.mysearching.bond^
 ||za112.nextgf.website^

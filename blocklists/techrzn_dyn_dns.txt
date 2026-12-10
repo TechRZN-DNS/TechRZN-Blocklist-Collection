@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 10.12.2026 14:22 UTC
-! Eintraege: 1904
+! Stand: 10.12.2026 18:47 UTC
+! Eintraege: 1905
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -1629,6 +1629,7 @@
 ||spdyn.de^
 ||spectrumnet.bg^
 ||spelar.se^
+||spottt.com^
 ||spr.io^
 ||sql01.com^
 ||sqlconcepts.com^

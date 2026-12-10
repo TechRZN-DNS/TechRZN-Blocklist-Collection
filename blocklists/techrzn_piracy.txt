@@ -1,6 +1,6 @@
 ! TechRZN - PIRACY
-! Stand: 10.12.2026 14:22 UTC
-! Eintraege: 62041
+! Stand: 10.12.2026 18:47 UTC
+! Eintraege: 62042
 
 ||0-123movies.com^
 ||0-123movies.site^
@@ -296,7 +296,6 @@
 ||123movies-hd.net^
 ||123movies-hd.org^
 ||123movies-hd.pro^
-||123movies-hub.com^
 ||123movies-hub.net^
 ||123movies-hub.online^
 ||123movies-ii.com^
@@ -2218,7 +2217,6 @@
 ||67sports.net^
 ||6ahddutb1ucc3cp.ru^
 ||6box.me^
-||6ffc826b.yyv.co^
 ||6film-lordfilm.ru^
 ||6lordfilm.lat^
 ||6megakino.com^
@@ -5189,6 +5187,7 @@
 ||bingemaster.netlify.app^
 ||bingewatch.to^
 ||bingezove.com^
+||bingoportal.da.ru^
 ||bingr.one^
 ||binimoynet.com^
 ||binnews.in^
@@ -6533,7 +6532,6 @@
 ||cb01net.online^
 ||cb01net.pics^
 ||cb01net.sbs^
-||cb01net.skin^
 ||cb01net.today^
 ||cb01net.vip^
 ||cb01new.biz^
@@ -7080,6 +7078,7 @@
 ||chouchou.club^
 ||chouyouji.com^
 ||christianmovies.eu^
+||christmaxstreaming.com^
 ||christopheruntilpoint.com^
 ||chronicles-of-narnia-lordfilm.top^
 ||chronictracker.com^
@@ -10415,7 +10414,6 @@
 ||dontorrent.africa^
 ||dontorrent.baby^
 ||dontorrent.bargains^
-||dontorrent.bet^
 ||dontorrent.bond^
 ||dontorrent.casa^
 ||dontorrent.cfd^
@@ -14628,6 +14626,7 @@
 ||futemax.charity^
 ||futemax.cheap^
 ||futemax.church^
+||futemax.cl^
 ||futemax.cleaning^
 ||futemax.coach^
 ||futemax.coffee^
@@ -18616,6 +18615,7 @@
 ||iks-men-lordfilms.ru^
 ||ikusagami-lordfilm.lol^
 ||il-geniodellostreaming.beer^
+||il-geniodellostreaming.blog^
 ||il-geniodellostreaming.boats^
 ||il-geniodellostreaming.bond^
 ||il-geniodellostreaming.buzz^
@@ -23019,7 +23019,6 @@
 ||lordfilm-py101.icu^
 ||lordfilm-q51.icu^
 ||lordfilm-q81.icu^
-||lordfilm-qv.top^
 ||lordfilm-qw89.icu^
 ||lordfilm-qw89.lat^
 ||lordfilm-r79q.icu^
@@ -29214,6 +29213,8 @@
 ||lordfilmkino.net^
 ||lordfilmkino.top^
 ||lordfilmkino.xyz^
+||lordfilmkinoda.lat^
+||lordfilmkinohd.lat^
 ||lordfilmkip.study^
 ||lordfilmkipen.icu^
 ||lordfilmkiq.live^
@@ -35672,6 +35673,8 @@
 ||lordfilmykh.icu^
 ||lordfilmyki.lol^
 ||lordfilmykid.icu^
+||lordfilmykinoda.lat^
+||lordfilmykinohd.lat^
 ||lordfilmyklq.lol^
 ||lordfilmykoh.icu^
 ||lordfilmyks.lol^
@@ -51777,6 +51780,7 @@
 ||streamingcommunityz.men^
 ||streamingcommunityz.miami^
 ||streamingcommunityz.moe^
+||streamingcommunityz.money^
 ||streamingcommunityz.motorcycles^
 ||streamingcommunityz.mov^
 ||streamingcommunityz.my^
@@ -54999,7 +55003,6 @@
 ||torrentkittyhub.com^
 ||torrentkittyurl.com^
 ||torrentlabs-demo11.online^
-||torrentlandia.site^
 ||torrentlatino.xyz^
 ||torrentlayer.xyz^
 ||torrentle.boats^
@@ -60382,7 +60385,6 @@
 ||xmoviesneek.com^
 ||xmoviess.com^
 ||xn--80a4b.com^
-||xn--950bz4kqroyzjblb.com^
 ||xn--firstrowsport-8xe.eu^
 ||xn--thepratebay-fcb.com^
 ||xokum-lordfilm.cfd^
@@ -61865,7 +61867,6 @@
 ||zone-telechargement.website^
 ||zone-telechargement.win^
 ||zone-telechargement.wine^
-||zone-telechargement.work^
 ||zone-telechargement.ws^
 ||zone-telechargement.yachts^
 ||zone-telechargement1.com^

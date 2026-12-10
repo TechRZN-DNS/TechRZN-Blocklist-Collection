@@ -1,6 +1,6 @@
 ! TechRZN - AFFILIATE
-! Stand: 09.12.2026 19:07 UTC
-! Eintraege: 477
+! Stand: 10.12.2026 14:22 UTC
+! Eintraege: 473
 
 ||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
 ||aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com^
@@ -65,7 +65,6 @@
 ||adservice.google.fr^
 ||adservice.google.gr^
 ||adservice.google.hr^
-||adservice.google.hu^
 ||adservice.google.ie^
 ||adservice.google.it^
 ||adservice.google.lt^
@@ -121,7 +120,9 @@
 ||cdn-eu.piano.io^
 ||cdn.e-pfg.exponea.com^
 ||cdn.eu1.exponea.com^
+||cdn.ftspecialist.exponea.com^
 ||cdn.mie.exponea.com^
+||cdn.network.exponea.com^
 ||cdn.piano.io^
 ||cdn.uk.exponea.com^
 ||cdn.us1.exponea.com^
@@ -129,7 +130,6 @@
 ||cl.s10.exct.net^
 ||cl.s11.exct.net^
 ||cl.s12.exct.net^
-||cl.s13.exct.net^
 ||cl.s50.exct.net^
 ||cl.s51.exct.net^
 ||cl.s6.exct.net^
@@ -188,12 +188,14 @@
 ||imp.i319830.net^
 ||imp.i326929.net^
 ||imp.i346552.net^
+||imp.i366014.net^
 ||imp.i384100.net^
 ||khb-cdn.exponea.com^
 ||klclick.dollarshaveclub.com^
 ||klclick1.com^
 ||klclick2.com^
 ||klclick3.com^
+||m-3b5ue.custobar.com^
 ||m-4wovq.custobar.com^
 ||m-5fwyg.custobar.com^
 ||m-5gene.custobar.com^
@@ -201,7 +203,6 @@
 ||m-7uz3v.custobar.com^
 ||m-ax.custobar.com^
 ||m-b2o72.custobar.com^
-||m-bcta6.custobar.com^
 ||m-bzp7z.custobar.com^
 ||m-c5a3m.custobar.com^
 ||m-fi32s.custobar.com^
@@ -225,6 +226,7 @@
 ||m-tfe.custobar.com^
 ||m-tmsif.custobar.com^
 ||m-tp3tv.custobar.com^
+||m-vq63s.custobar.com^
 ||m-zwhsc.custobar.com^
 ||mkto-ab010150.com^
 ||mkto-ab010164.com^
@@ -237,10 +239,10 @@
 ||mkto-ab100192.com^
 ||mkto-ab120041.com^
 ||mkto-ab130147.com^
-||mkto-ab130188.com^
 ||mkto-ab150073.com^
-||mkto-ab170094.com^
 ||mkto-ab180024.com^
+||mkto-ab230114.com^
+||mkto-ab240112.com^
 ||mkto-ab250115.com^
 ||mkto-ab250167.com^
 ||mkto-ab300154.com^
@@ -248,14 +250,12 @@
 ||mkto-ab390037.com^
 ||mkto-ab410098.com^
 ||mkto-ab420198.com^
-||mkto-ab430076.com^
 ||mkto-ab430186.com^
 ||mkto-ab430187.com^
 ||mkto-ab440026.com^
 ||mkto-ab440036.com^
 ||mkto-ab450015.com^
 ||mkto-ab460165.com^
-||mkto-ab480200.com^
 ||mkto-ab550140.com^
 ||mkto-ab560068.com^
 ||mkto-ab570052.com^
@@ -270,17 +270,17 @@
 ||mkto-abj0022.com^
 ||mkto-cs0007.com^
 ||mkto-d0071.com^
+||mkto-h0163.com^
 ||mkto-lon020062.com^
 ||mkto-lon020336.com^
 ||mkto-lon030249.com^
 ||mkto-lon030291.com^
-||mkto-lon040102.com^
 ||mkto-lon050143.com^
 ||mkto-lon060131.com^
 ||mkto-lon070075.com^
 ||mkto-lon080059.com^
+||mkto-lon090040.com^
 ||mkto-lon090058.com^
-||mkto-lon100167.com^
 ||mkto-mlm10010008.com^
 ||mkto-mlm10030005.com^
 ||mkto-mlm10040018.com^
@@ -304,7 +304,6 @@
 ||mkto-sj140007.com^
 ||mkto-sj170174.com^
 ||mkto-sj180011.com^
-||mkto-sj190094.com^
 ||mkto-sj200201.com^
 ||mkto-sj210057.com^
 ||mkto-sj210111.com^
@@ -318,7 +317,7 @@
 ||mkto-sj320080.com^
 ||mkto-sj330006.com^
 ||mkto-sj360142.com^
-||mkto-sj400023.com^
+||mkto-sjg0030.com^
 ||mkto-sjh0178.com^
 ||mkto-sji0183.com^
 ||mkto-sjo0288.com^
@@ -359,7 +358,6 @@
 ||redirect684.tagcommander.com^
 ||redirect837.tagcommander.com^
 ||ri-cdn.exponea.com^
-||rozetka-cdn.exponea.com^
 ||rxnpit6ab.cc.rs6.net^
 ||s1.exacttarget.com^
 ||s1.qa1.exacttarget.com^
@@ -389,7 +387,6 @@
 ||sites.hscoscdn-ap1.net^
 ||sites.hscoscdn-eu1.net^
 ||sites.hscoscdn-na2.net^
-||sites.hscoscdn-na3.net^
 ||sites.hscoscdn00.net^
 ||sites.hscoscdn10.net^
 ||sites.hscoscdn20.net^
@@ -471,7 +468,6 @@
 ||track2.sendcloud.net^
 ||track34102166105.effiliation.com^
 ||track34102167160.effiliation.com^
-||track35201101145.effiliation.com^
 ||trk-eu.customer.io^
 ||trk2.genieshopping.com^
 ||ts.tradetracker.net^

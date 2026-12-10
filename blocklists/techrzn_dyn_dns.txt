@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 09.12.2026 19:07 UTC
-! Eintraege: 1905
+! Stand: 10.12.2026 14:22 UTC
+! Eintraege: 1904
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -1185,7 +1185,6 @@
 ||mrface.com^
 ||mrnorris.com^
 ||mrslove.com^
-||msof.us^
 ||mtrstore.com^
 ||mudchute.com^
 ||musterihizmetleri.com^

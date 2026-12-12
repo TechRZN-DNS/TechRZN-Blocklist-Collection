@@ -1,6 +1,6 @@
 ! TechRZN - NATIVE_TRACKING
-! Stand: 10.12.2026 14:22 UTC
-! Eintraege: 3514
+! Stand: 12.12.2026 18:48 UTC
+! Eintraege: 3438
 
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -119,7 +119,6 @@
 ||acr-us-prd.samsungcloud.tv^
 ||acr.roku.com^
 ||acr0.samsungcloudsolution.com^
-||activity.browser.intl.miui.com^
 ||activity.hybrid.xiaomi.com^
 ||activity.windows.com^
 ||ad-drcn.media.dbankcloud.cn^
@@ -171,12 +170,7 @@
 ||ad.tiktokv.us^
 ||ad.xiaomi.com^
 ||ad.xiaomi.com.mgslb.com^
-||adeng-identity-prod3.bdp.roku.com^
-||adeng-looker-bi-oneview-prod-1001.bdp.roku.com^
-||adeng-looker-dev-1001.bdp.roku.com^
-||adeng-looker-dev-1003.bdp.roku.com^
 ||adevents.msn.com^
-||adi-airflow.bdp.roku.com^
 ||adinstantpage16-normal-useastred.tiktokv.eu^
 ||adinstantpage16-normal-useastred.tiktokv.eu.edgesuite.net^
 ||adlog.vivo.com^
@@ -242,6 +236,7 @@
 ||ads.tiktok.com^
 ||ads.tiktok.in^
 ||ads.tiktok.tv^
+||ads.trafficmanager.net^
 ||ads.us.tiktok.com^
 ||ads.z.data.roku.com^
 ||ads1.msn.com^
@@ -407,7 +402,6 @@
 ||analytics-v6.tiktok.com.edgesuite.net^
 ||analytics-v6.tiktok.com.ttdns2.com^
 ||analytics.bigdata.samsung.com^
-||analytics.ff.avast.sec.miui.com^
 ||analytics.live.com^
 ||analytics.mpay.samsung.com^
 ||analytics.msn.com^
@@ -445,7 +439,6 @@
 ||ao-info-lgsmartad-com.aws-prd.net^
 ||ao-rdx2-lgtvsdp-com.aws-prd.net^
 ||api-adservices.apple.com^
-||api-analytics-qa.samsungknox.com^
 ||api-cn.cdo.heytapmobi.com^
 ||api-gl.cdo.heytapmobi.com^
 ||api-id.game.heytapmobi.com^
@@ -454,13 +447,10 @@
 ||api-id.theme.heytapmobi.com^
 ||api-id.theme.heytapmobile.com^
 ||api-rec.stellar.intl.miui.com^
-||api-samsung.swypeconnect.com^
 ||api.accelerator.intl.miui.com^
-||api.account.preview.n.xiaomi.net^
 ||api.ads.xiaomi.com^
 ||api.aurogon.intl.miui.com^
 ||api.bbs.miui.com^
-||api.browser.intl.miui.com^
 ||api.brs.intl.miui.com^
 ||api.calendar.intl.miui.com^
 ||api.collect.data.intl.miui.com^
@@ -490,7 +480,6 @@
 ||api.xmpush.global.xiaomi.com^
 ||api.xmpush.xiaomi.com^
 ||apisnd.heytapmobi.com^
-||apkrep.ff.avast.sec.miui.com^
 ||apm-ap.yun.hihonor.com^
 ||apm-eu.yun.hihonor.com^
 ||apm-fr.yun.hihonor.com^
@@ -595,12 +584,10 @@
 ||au-ort-stsdk.vivoglobal.com^
 ||au-pnrt-stsdk.vivoglobal.com^
 ||au-rdx2-lgtvsdp-com.aws-prd.net^
-||au.ff.avast.sec.miui.com^
 ||au.tv.global.mi.com^
 ||auc-visio-telemetry.officeapps.live.com^
 ||auth.api.gitv.tv^
 ||auth.be.sec.miui.com^
-||auth.ff.avast.sec.miui.com^
 ||authbe.sec.intl.miui.com^
 ||aviary.amazon.co.jp^
 ||aviary.amazon.com^
@@ -704,7 +691,6 @@
 ||bsp-di-us.heytapmobile.com^
 ||bsp.sasdc.pandora.xiaomi.com^
 ||bss.pandora.xiaomi.com^
-||bugreport.pt.xiaomi.com^
 ||bugreport.xiaomi.net^
 ||bugs.firebat.prime-video.amazon.dev^
 ||business-api.tiktok.com^
@@ -1005,7 +991,6 @@
 ||connect-drru.dbankcloud.cn^
 ||connect-drru.hispace.dbankcloud.cn^
 ||connect-drru.hispace.dbankcloud.ru^
-||console.admin.xmpush.xiaomi.com^
 ||controller.india.xiaomi.com^
 ||cota-service-sg.allawnos.com^
 ||cpu.samsungelectronics.com^
@@ -1070,7 +1055,6 @@
 ||dev-apigw.samsungdmroute.com^
 ||dev.api.zhuti.n.xiaomi.com^
 ||dev.market.n.xiaomi.com^
-||dev.staging.api.developer.n.xiaomi.com^
 ||device-metrics-us-2.amazon.com^
 ||device-metrics-us-ud.amazon.com^
 ||device-metrics-us.amazon.com^
@@ -1128,7 +1112,6 @@
 ||dt.hicloud.com^
 ||dt.hihonorcloud.com^
 ||dual-s-ring.msedge.net^
-||dvb.pandora.xiaomi.com^
 ||dvb.pre.pandora.xiaomi.com^
 ||dz-ad-lgsmartad-com.aws-prd.net^
 ||dz-info-lgsmartad-com.aws-prd.net^
@@ -1142,7 +1125,6 @@
 ||ec-ad-lgsmartad-com.aws-prd.net^
 ||ec-info-lgsmartad-com.aws-prd.net^
 ||ec-rdx2-lgtvsdp-com.aws-prd.net^
-||ecs.nel.measure.office.net.homeonair.net^
 ||ee-ad-lgsmartad-com.aws-prd.net^
 ||ee-info-lgsmartad-com.aws-prd.net^
 ||ee-rdx2-lgtvsdp-com.aws-prd.net^
@@ -1231,23 +1213,15 @@
 ||ex-romsp-unifyconfig.vivoglobal.com^
 ||excel-telemetry.officeapps.live.com^
 ||excel-telemetry.wac.trafficmanager.net^
-||excelonline.nel.measure.office.net.homeonair.net^
 ||experiments.apple.com^
 ||experiments.apple.com.edgekey.net^
 ||extlog.snssdk.com^
 ||extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com^
 ||extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com^
-||extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com^
 ||extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com^
 ||extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com^
 ||extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com^
-||extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com^
 ||extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com^
-||extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com^
-||extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com^
-||extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com^
-||extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com^
-||extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com^
 ||fast.samsungsingapore.demdex.net^
 ||fbs.smoot.apple.com^
 ||fe.ono.axp.amazon-adsystem.com^
@@ -1346,7 +1320,6 @@
 ||gh-ad-lgsmartad-com.aws-prd.net^
 ||gh-info-lgsmartad-com.aws-prd.net^
 ||ghochv3eng.trafficmanager.net^
-||giga.logs.staging.roku.com^
 ||glance-analytics.trafficmanager.net^
 ||gld.samsungosp.com^
 ||global-ad-extranet-pri-azams.alb.xiaomi.com^
@@ -1521,7 +1494,6 @@
 ||id.push.heytapmobi.com^
 ||id.tv.global.mi.com^
 ||identity.browserapps.amazon.de^
-||identity.nel.measure.office.net.intern.schreinereistumpf.de^
 ||idiagnostics-mdn1.apple.com^
 ||idiagnostics.apple.com^
 ||idiagnostics.apple.com.akadns.net^
@@ -1620,11 +1592,9 @@
 ||insights.video.a2z.com^
 ||internalcheck.apple.com^
 ||intl.up.w.xk.miui.com^
-||intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com^
 ||invitation.samsungiotcloud.com^
 ||invoice.netroam.mihome.xiaomi.net^
 ||iot-earbuds-cn.heytapmobi.com^
-||ip-info.ff.avast.sec.miui.com^
 ||ip.ptqy.gitv.tv^
 ||iphonesubmissions-old.apple.com^
 ||iphonesubmissions.apple.com^
@@ -1693,6 +1663,7 @@
 ||kg-ad-lgsmartad-com.aws-prd.net^
 ||kg-info-lgsmartad-com.aws-prd.net^
 ||kg-legacy-analytics.servicebus.windows.net^
+||kg-rdx2-lgtvsdp-com.aws-prd.net^
 ||kh-ad-lgsmartad-com.aws-prd.net^
 ||kh-info-lgsmartad-com.aws-prd.net^
 ||kh-rdx2-lgtvsdp-com.aws-prd.net^
@@ -1731,7 +1702,6 @@
 ||launch.apple.com^
 ||lb-ad-lgsmartad-com.aws-prd.net^
 ||lb-info-lgsmartad-com.aws-prd.net^
-||lbs-samsung.swypeconnect.com^
 ||legacywatson.trafficmanager.net^
 ||lg-bgp-misc.pandora.xiaomi.com^
 ||lgads.adsmeasurement.com^
@@ -1753,11 +1723,11 @@
 ||lk-info-lgsmartad-com.aws-prd.net^
 ||ln-ring-fallback.msedge.net^
 ||ln-ring.msedge.net^
+||location-i18n.tiktok.com^
 ||location-i18n.tiktokv.com^
 ||location-ie.tiktokv.eu^
 ||location-microsoft-com.b-0005.b-msedge.net^
 ||location-sg.tiktokv.com^
-||location-ttp2.tiktokv.eu^
 ||location-ttp2.tiktokv.us^
 ||location-ttp2.tiktokw.eu^
 ||location-ttp2.tiktokw.us^
@@ -1809,14 +1779,12 @@
 ||log-ru.tiktokv.com^
 ||log-sg.capcutapi.com^
 ||log-snssdk.tiktokv-us.com^
-||log-tiktok.byteoversea.net^
 ||log-v2-boot.capcutapi.com^
 ||log-va-useast2a.tiktokv.com^
 ||log-va.capcutapi.com^
 ||log-va.tiktokv.com^
 ||log.byteoversea.com^
 ||log.capcutapi.us^
-||log.pt.xiaomi.com^
 ||log.snssdk.com^
 ||log.tiktokv.com^
 ||log.tiktokv.eu^
@@ -1846,6 +1814,7 @@
 ||log19-applog-useast2a.tiktokv.com^
 ||log19-applog-useast5.us.tiktokv.com^
 ||log19-normal-alisg.tiktokv.com^
+||log19-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||log19-normal-no1a.tiktokv.eu^
 ||log19-normal-useast1a.tiktokv.com^
 ||log19-normal-useast2a.tiktokv.com^
@@ -1865,10 +1834,6 @@
 ||log22-normal-zr.tiktokv.com^
 ||log22-normal.capcutapi.com^
 ||log22-normal.tiktokv.com^
-||log3-normal-c-alisg.tiktokv.com^
-||log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com^
-||log3-normal-c-useast1a.tiktokv.com^
-||log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com^
 ||log31-normal-alisg.tiktokv.com^
 ||log31-normal-no1a.tiktokv.eu^
 ||log31-normal-sg.capcutapi.com^
@@ -1909,11 +1874,9 @@
 ||logbk.tiktokv.com^
 ||logforward.browser.heytapmobi.com^
 ||logs.appsource.microsoft.com^
-||logs.dev.sr.roku.com^
-||logs.n.xiaomi.com^
 ||logs.prod.ap.int.roku.com^
 ||logs.roku.com^
-||logs.sr.roku.com^
+||logs.staging.roku.com^
 ||logservice-dra.platform.hicloud.com^
 ||logservice-dre.platform.dbankcloud.cn^
 ||logservice-dre.platform.hicloud.com^
@@ -1942,7 +1905,6 @@
 ||ly-info-lgsmartad-com.aws-prd.net^
 ||ly-rdx2-lgtvsdp-com.aws-prd.net^
 ||m.beehive.in.intl.miui.com^
-||m365cdn.nel.measure.office.net.homeonair.net^
 ||ma-ad-lgsmartad-com.aws-prd.net^
 ||ma-info-lgsmartad-com.aws-prd.net^
 ||ma-rdx2-lgtvsdp-com.aws-prd.net^
@@ -1973,7 +1935,6 @@
 ||mcs-ie.tiktokw.eu^
 ||mcs-ie2.tiktokw.eu^
 ||mcs-normal-sg.capcutapi.com^
-||mcs-tiktok.byteoversea.net^
 ||mcs-ttp2.tiktokv.us^
 ||mcs-ttp2.us.tiktok.com^
 ||mcs-v2-boot.capcutapi.com^
@@ -2097,10 +2058,11 @@
 ||measure.office.com.akamaized.net^
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
+||measure.office.net.homeonair.net^
+||measure.office.net.intern.schreinereistumpf.de^
 ||media.pre.pandora.xiaomi.com^
 ||mercury-sdk.snssdk.com^
 ||metok.sys.miui.com^
-||metric.account-samsung.com^
 ||metric.appex-rf.msn.com^
 ||metrics-dra.dt.dbankcloud.cn^
 ||metrics-dra.dt.dbankcloud.com^
@@ -2130,9 +2092,7 @@
 ||mibi.api.xiaomi.com^
 ||mibi.stat.pt.xiaomi.com^
 ||mibi.xiaomi.com^
-||micloudevents.preview.n.xiaomi.com^
 ||migc.g.mi.com^
-||milink.pandora.xiaomi.com^
 ||minerva.devices.a2z.com^
 ||mis.g.mi.com^
 ||misc.pandora.xiaomi.com^
@@ -2193,7 +2153,6 @@
 ||mon.be.xiaomi.com^
 ||mon.byteoversea.com^
 ||mon.capcutapi.us^
-||mon.n.xiaomi.com^
 ||mon.snssdk.com^
 ||mon.tiktokv.com^
 ||mon.tiktokv.eu^
@@ -2216,9 +2175,7 @@
 ||mon32-normal-zr-useast1a.tiktokv.com^
 ||mon32-normal.capcutapi.com^
 ||monbk.tiktokv.com^
-||monitor-stsdk.vivoglobal.com^
 ||monitor.pt.ai.xiaomi.com^
-||monitor.scf.pt.xiaomi.com^
 ||mqs-log.miui.com^
 ||mr-ad-lgsmartad-com.aws-prd.net^
 ||msads.net^
@@ -2276,7 +2233,6 @@
 ||mz-info-lgsmartad-com.aws-prd.net^
 ||na-ad-lgsmartad-com.aws-prd.net^
 ||na-info-lgsmartad-com.aws-prd.net^
-||nav.sec.miui.com^
 ||ne-rdx2-lgtvsdp-com.aws-prd.net^
 ||nebula-collector.huawei.com^
 ||netcheck.pandora.xiaomi.com^
@@ -2380,8 +2336,6 @@
 ||omes-sec.heytapmobi.com^
 ||omes-sec.heytapmobile.com^
 ||oms-analytics.trafficmanager.net^
-||onenoteonline.nel.measure.office.net.homeonair.net^
-||onrt-stsdk.vivoglobal.com^
 ||oop-installer-gl.heytapmobile.com^
 ||opay.heytapmobile.com^
 ||open.snssdk.com^
@@ -2395,7 +2349,6 @@
 ||origin-sq-tungsten-ts.amazon-adsystem.com^
 ||orsdls.di.runestone.samsung.com^
 ||orsfs.di.runestone.samsung.com^
-||ort-stsdk.vivoglobal.com^
 ||os-mon.snssdk.com^
 ||osb-krsvc.samsungqbe.com^
 ||osb.samsungqbe.com^
@@ -2423,7 +2376,6 @@
 ||partiality.itunes-apple.com.akadns.net^
 ||partiality.itunes.apple.com^
 ||partiality.itunes.apple.com.edgekey.net^
-||partnerfraudevents.trafficmanager.net^
 ||pb.bi.gitv.tv^
 ||pc-mon-boot.capcutapi.com^
 ||pc-mon-normal-sg.capcutapi.com^
@@ -2505,8 +2457,6 @@
 ||pl-rdx2-lgtvsdp-com.aws-prd.net^
 ||pl.tv.global.mi.com^
 ||plbusiness.samsung.com^
-||pmir.sec.miui.com^
-||pnrt-stsdk.vivoglobal.com^
 ||popup.msn.com^
 ||port.sec.intl.miui.com^
 ||port.sec.miui.com^
@@ -2545,13 +2495,11 @@
 ||prod-eventhub-analytics.servicebus.windows.net^
 ||prod-iwork-events.v.aaplimg.com^
 ||prod-news-notification-events.v.aaplimg.com^
-||prod.editor.ads.trafficmanager.net^
 ||production-jobactivity-analytics.servicebus.windows.net^
 ||protect.dev.sec.intl.miui.com^
 ||protect.dev.sec.miui.com^
 ||proxy-skadnetwork.apple.com^
 ||proxy.sec.miui.com^
-||prt-stsdk.vivoglobal.com^
 ||ps-ad-lgsmartad-com.aws-prd.net^
 ||ps-eu.amazon-adsystem.com^
 ||ps-fe.amazon-adsystem.com^
@@ -2575,7 +2523,6 @@
 ||qwapi.com^
 ||r.browser.intl.miui.com^
 ||r.msn.com^
-||r.sg.sec.miui.com^
 ||rad.live.com^
 ||rad.microsoft.com^
 ||radarsubmissions.apple.com^
@@ -2627,7 +2574,6 @@
 ||remoteconfig-uat-drcn.platform.hihonorcloud.com^
 ||report.diagnostic.networking.aws.dev^
 ||report.gras.samsungdm.com^
-||report.n.xiaomi.com^
 ||resolver.gslb.mi-idc.com^
 ||resolver.mi.xiaomi.com^
 ||resolver.msg.global.xiaomi.net^
@@ -2837,7 +2783,6 @@
 ||samsungads.com^
 ||samsungafrica.demdex.net^
 ||samsungafrica.tt.omtrdc.net^
-||samsungallstore.com^
 ||samsungau.api.useinsider.com^
 ||samsungau.demdex.net^
 ||samsungbenelux.tt.omtrdc.net^
@@ -2939,7 +2884,6 @@
 ||searchads.apple.com^
 ||searchads.apple.com.edgesuite.net^
 ||searchads.lb-apple.com.akadns.net^
-||sec-cdn.static.intl.xiaomi.net^
 ||sec-cdn.static.xiaomi.net^
 ||sec.resource.xiaomi.net^
 ||secure.report.iss.xiaomi.com^
@@ -2950,10 +2894,8 @@
 ||securemvt.apple.com^
 ||securemvt.v.aaplimg.com^
 ||self-events-data.trafficmanager.net^
-||sentry.be.xiaomi.com^
 ||sentry.pay.xiaomi.com^
 ||sentry.pt.xiaomi.com^
-||sentry.sec.miui.com^
 ||sf16-telemetry-proxy-oci.tiktokcdn-us.com^
 ||sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net^
 ||sg-ad-lgsmartad-com.aws-prd.net^
@@ -3003,7 +2945,6 @@
 ||sn-info-lgsmartad-com.aws-prd.net^
 ||sn-rdx2-lgtvsdp-com.aws-prd.net^
 ||sonar.prime-video.amazon.dev^
-||spo.nel.measure.office.net.homeonair.net^
 ||sponsored-ads-eu-south-2.amazon-adsystem.com^
 ||sponsored-ads-eu.amazon-adsystem.com^
 ||sponsored-ads-eu.amazon.ae^
@@ -3038,11 +2979,7 @@
 ||st-ads-jssdk.vivo.com.cn^
 ||st-sl.vivoglobal.com^
 ||st.amazon-adsystem.com^
-||staging-analyze.pt.xiaomi.com^
-||staging.api.zhuti.n.xiaomi.com^
-||staging.appapi.n.xiaomi.com^
 ||staging.market.n.xiaomi.com^
-||staging.stat.pt.xiaomi.com^
 ||stat.browser.heytapmobi.com^
 ||stat.miui.com^
 ||stat.pandora.xiaomi.com^
@@ -3066,7 +3003,6 @@
 ||storedl4f.nearme.com.cn^
 ||storedl5f.nearme.com.cn^
 ||stream.snssdk.com^
-||streamback.ff.avast.sec.miui.com^
 ||stsdk.vivoglobal.com^
 ||supportmetrics.apple.com^
 ||supportmetrics.v.aaplimg.com^
@@ -3097,7 +3033,6 @@
 ||tbm.snssdk.com^
 ||td-rdx2-lgtvsdp-com.aws-prd.net^
 ||teams-events-data.trafficmanager.net^
-||teams.nel.measure.office.net.homeonair.net^
 ||telecommandsvc.microsoft.com^
 ||telem-edge.smartscreen.microsoft.com^
 ||telemetry-lcp.trafficmanager.net^
@@ -3108,7 +3043,6 @@
 ||telemetry.visualstudio.microsoft.com^
 ||telemetrycollector.microsoft.com^
 ||temai.snssdk.com^
-||test.admin.xmpush.xiaomi.com^
 ||test.samsungrm.net^
 ||testit.miui.com^
 ||tg-ad-lgsmartad-com.aws-prd.net^
@@ -3125,16 +3059,7 @@
 ||thm.market.xiaomi.com^
 ||time.video.ptqy.gitv.tv^
 ||tj-rdx2-lgtvsdp-com.aws-prd.net^
-||tj1-new.scf.pt.xiaomi.com^
-||tj1.master.pt.xiaomi.com^
-||tj1.payment.pt.xiaomi.com^
-||tj1.scf.pt.xiaomi.com^
-||tj1.staging.ins.pt.xiaomi.com^
-||tj1.staging.mifi.pt.xiaomi.com^
-||tj1.staging.nfcpay.xiaomi.com^
-||tj1.staging.pay.xiaomi.com^
 ||tj1.stagingouter.pay.xiaomi.com^
-||tj1.test.pay.xiaomi.com^
 ||tk-beta.amazon-adsystem.com^
 ||tk-eu.amazon-adsystem.com^
 ||tk-gamma.amazon-adsystem.com^
@@ -3380,7 +3305,6 @@
 ||vfwm.amazon-adsystem.com^
 ||vfws.amazon-adsystem.com^
 ||vhs.wwstat.com^
-||vhs.wwstat.com.ctdns.cn^
 ||vhs.wwstat.com.eo.dnse0.com^
 ||vhs.wwstat.com.eo.unicomcdn.com.cn^
 ||video-ads.a2z.com^

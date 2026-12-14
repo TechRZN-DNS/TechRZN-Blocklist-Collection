@@ -1,6 +1,6 @@
 ! TechRZN - SPAM
-! Stand: 13.12.2026 18:17 UTC
-! Eintraege: 174855
+! Stand: 14.12.2026 19:56 UTC
+! Eintraege: 174854
 
 ||0-2spk-us.basecamp.app^
 ||0-amfauth.firebaseapp.com^
@@ -153167,7 +153167,6 @@
 ||tf.com^
 ||tf90.match3funs.com^
 ||tf969.shirtsneeded.com^
-||tfbank.de^
 ||tfbqq.shop^
 ||tfc0b3te.com^
 ||tfcdn.org^

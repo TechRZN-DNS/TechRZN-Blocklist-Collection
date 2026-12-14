@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 10.12.2026 18:47 UTC
-! Eintraege: 1905
+! Stand: 14.12.2026 19:56 UTC
+! Eintraege: 1902
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -9,7 +9,6 @@
 ||0x.no^
 ||100mountain.com^
 ||10dv.com^
-||10x.es^
 ||120v.ac^
 ||123ddns.com^
 ||1337.cx^
@@ -1497,7 +1496,6 @@
 ||ro.lt^
 ||robinhud.com^
 ||robot-armies.com^
-||rockingwranchinc.com^
 ||ron.si^
 ||root.sx^
 ||root64.de^
@@ -1739,7 +1737,6 @@
 ||ucvradio.cl^
 ||udp64.de^
 ||ufcfan.org^
-||ufodns.com^
 ||ugo.si^
 ||uicp.cn^
 ||uicp.fun^

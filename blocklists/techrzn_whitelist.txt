@@ -1,6 +1,6 @@
 ! TechRZN - WHITELIST
-! Stand: 09.12.2026 15:31 UTC
-! Eintraege: 945
+! Stand: 15.12.2026 23:42 UTC
+! Eintraege: 946
 
 ||1-aclk.net^
 ||1aurl.io^
@@ -889,6 +889,7 @@
 ||tradetracker.com^
 ||trck.easy-m.de^
 ||trck.fttrck.net^
+||trck.linkster.co^
 ||trck.wargaming.net^
 ||trk.affapp.io^
 ||trk.affattr.com^

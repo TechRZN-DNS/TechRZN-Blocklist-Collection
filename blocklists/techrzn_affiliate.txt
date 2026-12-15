@@ -1,6 +1,6 @@
 ! TechRZN - AFFILIATE
-! Stand: 14.12.2026 19:56 UTC
-! Eintraege: 450
+! Stand: 15.12.2026 23:42 UTC
+! Eintraege: 456
 
 ||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
 ||aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com^
@@ -74,7 +74,6 @@
 ||adservice.google.no^
 ||adservice.google.pl^
 ||adservice.google.ro^
-||adservice.google.rs^
 ||adservice.google.ru^
 ||adservice.google.se^
 ||adservice.google.sk^
@@ -94,13 +93,18 @@
 ||app.tr.adjust.com^
 ||app.us.adjust.com^
 ||app1a.gateway.portal.outreach.io^
+||app1a.outreach.io^
+||app1c.gateway.portal.outreach.io^
 ||app1c.outreach.io^
 ||app1e.gateway.portal.outreach.io^
 ||app1e.outreach.io^
+||app1f.gateway.portal.outreach.io^
+||app1f.outreach.io^
 ||app2.salesmanago.pl^
 ||app2a.gateway.portal.outreach.io^
 ||app2a.outreach.io^
 ||app2c.gateway.portal.outreach.io^
+||app2c.outreach.io^
 ||app3.salesmanago.pl^
 ||bapi-02.moengage.com^
 ||bapi-04.moengage.com^
@@ -115,6 +119,7 @@
 ||cdn-eu.piano.io^
 ||cdn.e-pfg.exponea.com^
 ||cdn.eu1.exponea.com^
+||cdn.ftspecialist.exponea.com^
 ||cdn.mie.exponea.com^
 ||cdn.network.exponea.com^
 ||cdn.piano.io^
@@ -124,6 +129,7 @@
 ||cl.s10.exct.net^
 ||cl.s11.exct.net^
 ||cl.s12.exct.net^
+||cl.s13.exct.net^
 ||cl.s50.exct.net^
 ||cl.s51.exct.net^
 ||cl.s6.exct.net^
@@ -131,6 +137,7 @@
 ||click.e.usa.experian.com^
 ||click.email.microsoftemail.com^
 ||click.s91.exacttarget.com^
+||click.simba.taobao.com^
 ||click.virt.s2525.exacttarget.com^
 ||click.world.taobao.com^
 ||cloudmail17.netcore.co.in^
@@ -146,7 +153,6 @@
 ||csd.dotomi.com^
 ||ctagm.tchibo.de^
 ||dgl-cdn.exponea.com^
-||dvr-cdn.exponea.com^
 ||e-eu.customeriomail.com^
 ||e-trk-eu.customeriomail.com^
 ||e-trk.customeriomail.com^
@@ -171,6 +177,7 @@
 ||imp.i104546.net^
 ||imp.i116503.net^
 ||imp.i154272.net^
+||imp.i215020.net^
 ||imp.i254217.net^
 ||imp.i305175.net^
 ||imp.i310051.net^
@@ -207,7 +214,6 @@
 ||m-szy.custobar.com^
 ||m-tfe.custobar.com^
 ||m-tmsif.custobar.com^
-||m-tp3tv.custobar.com^
 ||m-vq63s.custobar.com^
 ||m-zwhsc.custobar.com^
 ||mkto-ab010150.com^
@@ -237,6 +243,7 @@
 ||mkto-ab440036.com^
 ||mkto-ab450015.com^
 ||mkto-ab460165.com^
+||mkto-ab530057.com^
 ||mkto-ab550184.com^
 ||mkto-ab560068.com^
 ||mkto-ab570052.com^
@@ -250,7 +257,6 @@
 ||mkto-h0163.com^
 ||mkto-lon020062.com^
 ||mkto-lon020336.com^
-||mkto-lon030249.com^
 ||mkto-lon030291.com^
 ||mkto-lon040102.com^
 ||mkto-lon050143.com^
@@ -269,6 +275,8 @@
 ||mkto-nld1020221.com^
 ||mkto-nld1030007.com^
 ||mkto-nld1050103.com^
+||mkto-nld1050130.com^
+||mkto-nld1050162.com^
 ||mkto-sj010104.com^
 ||mkto-sj010128.com^
 ||mkto-sj010203.com^
@@ -291,13 +299,13 @@
 ||mkto-sj310061.com^
 ||mkto-sj320080.com^
 ||mkto-sj330006.com^
-||mkto-sj360142.com^
 ||mkto-sj380103.com^
 ||mkto-sjg0030.com^
 ||mkto-sjh0178.com^
 ||mkto-sji0183.com^
 ||mkto-sjo0288.com^
 ||mkto-sn020063.com^
+||mkto-sn040166.com^
 ||mkto-test.com^
 ||mkto-trk.cisco.com^
 ||pan-cdn.exponea.com^
@@ -372,6 +380,7 @@
 ||static-eu.cleverpush.com^
 ||static-mobile.cleverpush.com^
 ||suite1-cf.emarsys.net^
+||suite1.emarsys.net^
 ||suite10.emarsys.net^
 ||suite11.emarsys.net^
 ||suite12.emarsys.net^
@@ -418,11 +427,9 @@
 ||suite58-cf.emarsys.net^
 ||suite58.emarsys.net^
 ||suite59.emarsys.net^
-||suite6-cf.emarsys.net^
 ||suite6.emarsys.net^
 ||suite60.emarsys.net^
 ||suite63.emarsys.net^
-||suite67-cf.emarsys.net^
 ||suite7-cf.emarsys.net^
 ||suite7.emarsys.net^
 ||suite8.emarsys.net^
@@ -440,7 +447,6 @@
 ||track-sdk.customer.io^
 ||track.m2.sendlayer.net^
 ||track01.engagelab.email^
-||track02.engagelab.email^
 ||track2.sendcloud.net^
 ||track34102166105.effiliation.com^
 ||track34102167160.effiliation.com^

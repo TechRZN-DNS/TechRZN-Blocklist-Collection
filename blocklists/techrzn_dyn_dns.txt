@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 14.12.2026 19:56 UTC
-! Eintraege: 1902
+! Stand: 15.12.2026 23:42 UTC
+! Eintraege: 1887
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -125,7 +125,6 @@
 ||at-band-camp.net^
 ||ath.cx^
 ||atholdinginc.com^
-||atlantatruckdrivingschool.us^
 ||auraria.org^
 ||authorizeddns.net^
 ||authorizeddns.org^
@@ -265,7 +264,6 @@
 ||conditsis.com^
 ||contepsa.com^
 ||coolpage.biz^
-||coplien.org^
 ||corbina.ru^
 ||coreytech.com^
 ||couchpotatofries.org^
@@ -425,7 +423,6 @@
 ||drayddns.com^
 ||draydns.de^
 ||dream.org.il^
-||dropfiles.net^
 ||drunkensailor.org^
 ||dsmtp.com^
 ||dtdns.com^
@@ -578,7 +575,6 @@
 ||epac.to^
 ||epicgamer.org^
 ||epicmilk.com^
-||eptechguys.com^
 ||esmtp.biz^
 ||essentialventure.com^
 ||essexregional.org^
@@ -634,7 +630,6 @@
 ||flashserv.net^
 ||flat4free.com^
 ||flazzard.com^
-||fleetmanagement.biz^
 ||flexiblegeeks.com^
 ||flick2.me^
 ||flick2.net^
@@ -794,7 +789,6 @@
 ||ham.gd^
 ||hamshack.info^
 ||happyforever.com^
-||hatenboer.org^
 ||hbmc.net^
 ||health-carereform.com^
 ||her.name^
@@ -860,7 +854,6 @@
 ||humboldtoils.com^
 ||humorvisite.eu^
 ||hunnur.com^
-||hyperhost.icu^
 ||iamallama.com^
 ||iamgr.com^
 ||iask.in^
@@ -1362,7 +1355,6 @@
 ||onthewifi.com^
 ||ooguy.com^
 ||opik.net^
-||opior.com^
 ||oray.com^
 ||oray.com.cn^
 ||oray.in^
@@ -1487,7 +1479,6 @@
 ||recyclesolutionsllc.com^
 ||redirectme.net^
 ||redundantdns.com^
-||reijn.org^
 ||remoteaccess.me^
 ||remotecam.nu^
 ||remotewire.net^
@@ -1542,7 +1533,6 @@
 ||seo.id.lv^
 ||sequoiapartners.com^
 ||serendipityshores.com^
-||serprise.com^
 ||servebbs.com^
 ||servebbs.net^
 ||servebbs.org^
@@ -1689,18 +1679,15 @@
 ||tempors.com^
 ||texasdollies.com^
 ||tftpd.net^
-||tgssys.com^
 ||thatip.com^
 ||thddns.net^
 ||the-button.com^
 ||thehomeserver.net^
-||themcmillans.org^
 ||thenest.org^
 ||thenme.net^
 ||theoceanforest.com^
 ||thesemmels.com^
 ||theworkpc.com^
-||thingsnewandused.com^
 ||thruhere.net^
 ||ticp.net^
 ||ticp.vip^
@@ -1751,7 +1738,6 @@
 ||uni.cx^
 ||unibutton.com^
 ||unitedhardwood.com^
-||universalonline.com^
 ||unusualperson.com^
 ||updatecache.net^
 ||upperrealm.com^
@@ -1873,7 +1859,6 @@
 ||ydns.io^
 ||ygto.com^
 ||yi.org^
-||yiannamarie.com^
 ||yicp.fun^
 ||yiff.fi^
 ||yn.lt^

@@ -1,6 +1,6 @@
 ! TechRZN - TRACKING
-! Stand: 16.12.2026 14:46 UTC
-! Eintraege: 134753
+! Stand: 17.12.2026 10:22 UTC
+! Eintraege: 134748
 
 ||000.bar^
 ||01009.wikihoster.de^
@@ -21989,7 +21989,6 @@
 ||board.de^
 ||boavista.ondec.com.br^
 ||bob.budgetthing.nl^
-||bob.dmpxs.com^
 ||bobcat.pronounce.technology^
 ||bobcat.snapshooter.io^
 ||bobcat.wdng-fotograf.de^
@@ -112142,8 +112141,6 @@
 ||starget.beneplace.com^
 ||starget.bestoforlando.com^
 ||starget.bestofvegas.com^
-||starget.dev15plumbenefits.ebgaffiliates.com^
-||starget.dev8plumbenefits.ebgaffiliates.com^
 ||starget.huntington.com^
 ||starget.ladbrokes.be^
 ||starget.latrobe.edu.au^
@@ -123362,7 +123359,6 @@
 ||t066.anwb.nl^
 ||t0wrp0ob.com^
 ||t1.edm.greencrossvets.com.au^
-||t1.gstatic.com^
 ||t1.tacdn.com^
 ||t1.wodboard.com^
 ||t11.identity.aikyam.com^
@@ -123388,7 +123384,6 @@
 ||t13.upworthy.com^
 ||t13.venturebeat.com^
 ||t133.sun-sentinel.com^
-||t2.gstatic.com^
 ||t2.hulu.com^
 ||t2.huluim.com^
 ||t2.plino.ai^

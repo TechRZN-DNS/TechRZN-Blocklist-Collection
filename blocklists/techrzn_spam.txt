@@ -1,6 +1,6 @@
 ! TechRZN - SPAM
-! Stand: 14.12.2026 19:56 UTC
-! Eintraege: 174854
+! Stand: 17.12.2026 10:22 UTC
+! Eintraege: 174851
 
 ||0-2spk-us.basecamp.app^
 ||0-amfauth.firebaseapp.com^
@@ -75799,7 +75799,6 @@
 ||deutsche.kundenregel.club^
 ||deutsche.meinelbb.com^
 ||deutschealgorex.net^
-||deutschebahn.com^
 ||deutschebahn.great-site.net^
 ||deutschebahn1.ddns.net^
 ||deutschebahnn.com^
@@ -76094,7 +76093,6 @@
 ||develitary.com^
 ||develop-goldcarrot-spk-schedule.devgc.ru^
 ||developed.guru^
-||developer-docs.deutschebahn.com^
 ||developer.beneficiofacil.com^
 ||developer.billy.com.co^
 ||developer.bisoprololrezeptfrei.space^
@@ -76103,7 +76101,6 @@
 ||developer.pornomilf.site^
 ||developer.spotfire.com^
 ||developer.tibco.com^
-||developers.deutschebahn.com^
 ||developers.epidemicsound.com^
 ||development.bi.medikamenterezeptfrei.biz^
 ||development.mxvue.com^

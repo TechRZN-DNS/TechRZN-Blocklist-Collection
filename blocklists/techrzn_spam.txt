@@ -1,5 +1,5 @@
 ! TechRZN - SPAM
-! Stand: 17.12.2026 10:22 UTC
+! Stand: 18.12.2026 09:58 UTC
 ! Eintraege: 174851
 
 ||0-2spk-us.basecamp.app^
@@ -47643,7 +47643,6 @@
 ||clat4huudlunokrpu3ay9c9c.qwo231sdx.club^
 ||clatana-sklep.pl^
 ||clau.de^
-||claude.dev^
 ||claudedmpq.space^
 ||claudeprofit20.com^
 ||claudfx.win^
@@ -167791,6 +167790,7 @@
 ||ww53.apothekerezeptfrei.net^
 ||ww53.colchicinrezeptfrei.com^
 ||ww54.germert.com^
+||ww547.eu-rezeptfrei.net^
 ||ww5gowatchseries.co^
 ||ww7.apotheke-rezeptfreie.com^
 ||ww7.bisoprololrezeptfrei.space^

@@ -1,6 +1,6 @@
 ! TechRZN - FRAUD
-! Stand: 18.12.2026 09:58 UTC
-! Eintraege: 9626
+! Stand: 19.12.2026 09:35 UTC
+! Eintraege: 9634
 
 ||01crypto.com^
 ||0dgwn.bemobtrcks.com^
@@ -500,7 +500,6 @@
 ||aradia.com.br^
 ||arbeit-zuhause.com^
 ||arbeitjetzt.com^
-||arbeitsanzuge24.com^
 ||arbeitskleidung-shop.net^
 ||arbitics.com^
 ||arbitrage-solar.de^
@@ -730,6 +729,7 @@
 ||bachmann-handel.de^
 ||bacigalupo-autoteile.de^
 ||back-dani.shop^
+||backen-shop.com^
 ||backenundsuben.com^
 ||badartikelsupply.com^
 ||badeanzugtreff.de^
@@ -745,6 +745,7 @@
 ||bahnhof-apotheke-hersbruck.de^
 ||bahntechnik-garten.de^
 ||baillin-serge.com^
+||bake-store.com^
 ||bakerrabatt.de^
 ||bakta8.myshopify.com^
 ||bakuronel-ai.net^
@@ -1119,6 +1120,7 @@
 ||bioapoteka.store^
 ||bioen-tech.de^
 ||bioenergielogistik.de^
+||bioherby.de^
 ||bioholzpellets.de^
 ||biologischeshop.com^
 ||biologischestation.de^
@@ -3105,6 +3107,7 @@
 ||friedrich-betz.de^
 ||friluftsbillig.com^
 ||friluftsshopde.com^
+||friluftsverkauf.com^
 ||friluftswear.com^
 ||frisch-versand.de^
 ||fritz-container-gmbh.de^
@@ -3159,7 +3162,6 @@
 ||gaiabeautyproducts.com^
 ||gain-deals.de^
 ||gainexo.com^
-||gainful-markets.com^
 ||gaingeneratorpro.de^
 ||galabau-brennholz.com^
 ||galaxygroup.io^
@@ -3218,6 +3220,7 @@
 ||garten-unser.de^
 ||garten-werkzeugshop.com^
 ||garten66.ch^
+||gartenaccessoiresshop.com^
 ||gartenbarriere.com^
 ||gartenbau-service.de^
 ||gartenbaurheinruhr.de^
@@ -4278,7 +4281,6 @@
 ||immediategranimator.io^
 ||immediateproair.com^
 ||immersiveaudiotheaters.com^
-||immobilien-verwaltung-walter.de^
 ||immortaltop.de^
 ||immotecta.de^
 ||imo-energie.com^
@@ -4382,6 +4384,7 @@
 ||iptv-kaufen-germany.shop^
 ||iptvanbieter.at^
 ||iptvkaufen24.shop^
+||ipuroangebote.com^
 ||iq-measure.com^
 ||iqcheckup.com^
 ||ique-robot.de^
@@ -4469,7 +4472,6 @@
 ||jewelrynovashop.com^
 ||jfajhkpq.shop^
 ||jhagriconseil.com^
-||jiajo.com^
 ||jimboo.de^
 ||jinbeideutschland.shop^
 ||jivligcm.shop^
@@ -4649,6 +4651,7 @@
 ||kamagraprodej.com^
 ||kamagrashop.online^
 ||kamagrashop.sk^
+||kamagrastore.cz^
 ||kamagratablets.com^
 ||kamagratrade.cc^
 ||kamagratrade.com^
@@ -4737,6 +4740,7 @@
 ||keepass.com.au^
 ||keepassdb.com^
 ||keepasssync.com^
+||keepassxc.cn^
 ||keilwerth-shop.com^
 ||keinerlei-holz.de^
 ||keksa.de^
@@ -4754,6 +4758,7 @@
 ||kfz-ersatzteile-schuster.de^
 ||kfzonlineabmelden.de^
 ||kfzteileverkaufen.com^
+||kg-finances.com^
 ||kgfghij.com^
 ||khandokerrestaurantonline.com^
 ||khujo.shop^
@@ -6474,7 +6479,9 @@
 ||orbitdealsflowtoday.online^
 ||orca-slicerr.com^
 ||orca.in.net^
+||orcaslicer.ai^
 ||orcaslicer.in.net^
+||orcaslicers.co^
 ||orchidblazebeauty.com^
 ||orchidnailpooler.com^
 ||ordercarecenter.shop^
@@ -6813,6 +6820,7 @@
 ||pokerstars-online.com^
 ||pokestores.com^
 ||polenboeller-deutschland.com^
+||polencapital-aml.mzgw.cc^
 ||polenegermany.de^
 ||poleneoutlet.de^
 ||poleneparis.at^
@@ -6829,7 +6837,6 @@
 ||poolcleaningfortmyersfl.com^
 ||pooldayshop.shop^
 ||pooldealsus.com^
-||poolgearclearance.com^
 ||poolheaterpump.com^
 ||poollogin.com^
 ||poolsaunasupply.com^
@@ -6980,7 +6987,6 @@
 ||pursure.com^
 ||pusheen.de-imex.de^
 ||pvenergie24.de^
-||pw-express.com^
 ||pyro-effects.com^
 ||pyro-expression.com^
 ||pzierxic.shop^
@@ -7009,6 +7015,7 @@
 ||quantx-group.com^
 ||quartier97.shop^
 ||quatclub.com^
+||quatrepellets.com^
 ||quayocchiali.it^
 ||quaysideliverpool.com^
 ||quaysouthafrica.net^
@@ -7858,7 +7865,6 @@
 ||sogoinvest.com^
 ||sohigmbh.com^
 ||sohlenlos.com^
-||soideverteilung.com^
 ||sojakerzen.com^
 ||solacebeauty.shop^
 ||solagoshop.de^
@@ -8751,6 +8757,7 @@
 ||true-ph.com^
 ||true-pp.com^
 ||true-weightlose.com^
+||truecrypt71a.com^
 ||truenorthoptions.com^
 ||trueph24.com^
 ||truevaluepro.com^
@@ -9517,6 +9524,7 @@
 ||yourshoppingkart.com^
 ||yoursolarfuture.com^
 ||youtradefx.com^
+||youyeshop.com^
 ||youzuu.de^
 ||ypeaiyad.shop^
 ||ypohkgvp.shop^

@@ -1,6 +1,6 @@
 ! TechRZN - TRACKING
-! Stand: 17.12.2026 10:22 UTC
-! Eintraege: 134748
+! Stand: 19.12.2026 09:35 UTC
+! Eintraege: 134751
 
 ||000.bar^
 ||01009.wikihoster.de^
@@ -92310,6 +92310,7 @@
 ||sev.seevilla.at^
 ||seva.sevasatkar.com^
 ||seven.com^
+||sevenlytics.com^
 ||sever.clodoaldopinho.com.br^
 ||sever.shilpomoy.com^
 ||severspate.jhonizini.com.br^
@@ -128101,6 +128102,7 @@
 ||tracking.psychicoz.com^
 ||tracking.puglia.network^
 ||tracking.pulsehealth.tech^
+||tracking.punt.com^
 ||tracking.puredigitalmarketing.com^
 ||tracking.rabbits.world^
 ||tracking.rainrebel.de^
@@ -133437,6 +133439,7 @@
 ||wowoffers24.com^
 ||wowpromo.pl^
 ||wowpromo24.com^
+||wowtraffic.pl^
 ||wowtrendy.pl^
 ||wowxmedia.com^
 ||wowzi.co^

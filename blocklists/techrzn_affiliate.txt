@@ -1,9 +1,8 @@
 ! TechRZN - AFFILIATE
-! Stand: 18.12.2026 09:58 UTC
-! Eintraege: 458
+! Stand: 19.12.2026 09:35 UTC
+! Eintraege: 454
 
 ||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
-||aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com^
 ||aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com^
 ||aax-events-cell01-cf.eu-south.ono.axp.amazon-adsystem.com^
 ||aax-events-cell01-cf.eu-west.aps.axp.amazon-adsystem.com^
@@ -78,6 +77,7 @@
 ||adservice.google.se^
 ||adservice.google.sk^
 ||adservice.google.vg^
+||alx-cdn.exponea.com^
 ||analytics-eu.trustyou.com^
 ||api-02.moengage.com^
 ||api-03.moengage.com^
@@ -118,9 +118,7 @@
 ||cdn-ap.piano.io^
 ||cdn-au.piano.io^
 ||cdn-eu.piano.io^
-||cdn.e-pfg.exponea.com^
 ||cdn.eu1.exponea.com^
-||cdn.ftspecialist.exponea.com^
 ||cdn.mie.exponea.com^
 ||cdn.network.exponea.com^
 ||cdn.piano.io^
@@ -130,13 +128,13 @@
 ||cl.s10.exct.net^
 ||cl.s11.exct.net^
 ||cl.s12.exct.net^
+||cl.s13.exct.net^
 ||cl.s50.exct.net^
 ||cl.s51.exct.net^
 ||cl.s6.exct.net^
 ||cl.s7.exct.net^
 ||click.e.usa.experian.com^
 ||click.s91.exacttarget.com^
-||click.simba.taobao.com^
 ||click.virt.s2525.exacttarget.com^
 ||click.world.taobao.com^
 ||cloudmail17.netcore.co.in^
@@ -250,7 +248,6 @@
 ||mkto-ab630042.com^
 ||mkto-ab680085.com^
 ||mkto-ab690132.com^
-||mkto-abm0229.com^
 ||mkto-cs0007.com^
 ||mkto-d0071.com^
 ||mkto-h0163.com^
@@ -293,7 +290,6 @@
 ||mkto-sj210111.com^
 ||mkto-sj210170.com^
 ||mkto-sj240021.com^
-||mkto-sj250062.com^
 ||mkto-sj270080.com^
 ||mkto-sj290040.com^
 ||mkto-sj290167.com^

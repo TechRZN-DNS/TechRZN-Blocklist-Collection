@@ -1,6 +1,6 @@
 ! TechRZN - ADS
-! Stand: 19.12.2026 10:09 UTC
-! Eintraege: 248016
+! Stand: 19.12.2026 10:14 UTC
+! Eintraege: 248021
 
 ||0--4.com^
 ||0--d.com^
@@ -68548,6 +68548,7 @@
 ||crunchyroll.com^
 ||crunchysheathstruck.com^
 ||crunkdemur.rest^
+||crunkwallaby.com^
 ||crusaders.co.nz.data.adobedc.net^
 ||crusado-fr.fr^
 ||crusdezalgozq.space^
@@ -154054,6 +154055,7 @@
 ||nickessence.com^
 ||nickhel.com^
 ||nickhelps.com.data.adobedc.net^
+||nickiemoolschester.cyou^
 ||nickiepithier.qpon^
 ||nicking-unding.com^
 ||nickjoshua.com^
@@ -178201,6 +178203,7 @@
 ||reefclubcasino.com^
 ||reefierblibe.qpon^
 ||reefsetupaccidentally.com^
+||reefspt.com^
 ||reefunderage.com^
 ||reejectdoaty.click^
 ||reekonefoldonefoldslang.com^
@@ -184460,6 +184463,7 @@
 ||sapmgtkvtoulm.space^
 ||sapnamalhotra.com^
 ||sapnest.com^
+||sapolendu.com^
 ||sapotasmatzahs.com^
 ||sapotatruth.com^
 ||sappedbebled.com^
@@ -208647,6 +208651,7 @@
 ||stisoehfehdlnv.com^
 ||stitcherads.com^
 ||stitches08.com^
+||stithbasso.com^
 ||stivco-analytics.vercel.app^
 ||stiwa-test-de-cddc.at-o.net^
 ||stjjp.msn.com^

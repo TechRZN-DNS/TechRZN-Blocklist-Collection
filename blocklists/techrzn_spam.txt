@@ -1,6 +1,6 @@
 ! TechRZN - SPAM
-! Stand: 19.12.2026 09:35 UTC
-! Eintraege: 174875
+! Stand: 20.12.2026 09:41 UTC
+! Eintraege: 174874
 
 ||0-2spk-us.basecamp.app^
 ||0-amfauth.firebaseapp.com^
@@ -166595,7 +166595,6 @@
 ||wiki.rezeptfreie-schlaftabletten.com^
 ||wikiancers.com^
 ||wikiapk.co^
-||wikidata.org^
 ||wikidofusgames.game.blog^
 ||wikimould.com^
 ||wikipekia.com^

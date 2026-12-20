@@ -1,6 +1,6 @@
 ! TechRZN - NATIVE_TRACKING
-! Stand: 19.12.2026 09:35 UTC
-! Eintraege: 3435
+! Stand: 20.12.2026 09:41 UTC
+! Eintraege: 3436
 
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -2263,6 +2263,7 @@
 ||notes-analytics-events.apple.com^
 ||notice.game.xiaomi.com^
 ||np-rdx2-lgtvsdp-com.aws-prd.net^
+||nr.mi.com^
 ||nsp-logservice-hiview-p01-drru.obs.ru-northwest-2.myhuaweicloud.ru^
 ||nsp-logservice-hiview-p05-dra.obs.ap-southeast-3.myhuaweicloud.com^
 ||nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com^

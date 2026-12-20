@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 15.12.2026 23:42 UTC
-! Eintraege: 1887
+! Stand: 20.12.2026 09:41 UTC
+! Eintraege: 1889
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -259,6 +259,7 @@
 ||compuinter.com^
 ||computersforpeace.net^
 ||compy.ca^
+||comsui.com^
 ||comxa.com^
 ||con-ip.com^
 ||conditsis.com^
@@ -1416,6 +1417,7 @@
 ||pihpc.net^
 ||pihq.net^
 ||pii.at^
+||piii.net^
 ||piroge.com^
 ||pishell.com^
 ||pishell.net^

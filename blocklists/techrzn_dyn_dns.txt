@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 20.12.2026 09:41 UTC
-! Eintraege: 1889
+! Stand: 21.12.2026 11:04 UTC
+! Eintraege: 1892
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -235,6 +235,7 @@
 ||cloudns.cc^
 ||cloudns.ch^
 ||cloudns.cl^
+||cloudns.club^
 ||cloudns.cx^
 ||cloudns.eu^
 ||cloudns.in^
@@ -243,6 +244,8 @@
 ||cloudns.org^
 ||cloudns.ph^
 ||cloudns.pro^
+||cloudns.pw^
+||cloudns.us^
 ||cloudwatch.net^
 ||cloudxns.net^
 ||cmirg.com^
@@ -533,7 +536,6 @@
 ||dynu.systems^
 ||dynuddns.com^
 ||dynuddns.net^
-||dynup.net^
 ||dynv4.net^
 ||dynv6.com^
 ||dynv6.net^
@@ -890,6 +892,7 @@
 ||inc.gs^
 ||independentonline.ro^
 ||indevs.in^
+||inet2.org^
 ||inflict.us^
 ||info.tm^
 ||inkcat.net^

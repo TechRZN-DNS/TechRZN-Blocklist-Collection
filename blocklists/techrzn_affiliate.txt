@@ -1,5 +1,5 @@
 ! TechRZN - AFFILIATE
-! Stand: 20.12.2026 09:41 UTC
+! Stand: 21.12.2026 11:04 UTC
 ! Eintraege: 450
 
 ||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
@@ -125,7 +125,6 @@
 ||cl.s10.exct.net^
 ||cl.s11.exct.net^
 ||cl.s12.exct.net^
-||cl.s13.exct.net^
 ||cl.s50.exct.net^
 ||cl.s51.exct.net^
 ||cl.s6.exct.net^
@@ -261,6 +260,7 @@
 ||mkto-mlm10010008.com^
 ||mkto-mlm10030005.com^
 ||mkto-mlm10040018.com^
+||mkto-mlm20020026.com^
 ||mkto-nld1010057.com^
 ||mkto-nld1020084.com^
 ||mkto-nld1020138.com^

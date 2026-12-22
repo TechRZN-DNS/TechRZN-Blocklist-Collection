@@ -1,6 +1,6 @@
 ! TechRZN - TRACKING
-! Stand: 20.12.2026 09:41 UTC
-! Eintraege: 134753
+! Stand: 22.12.2026 10:41 UTC
+! Eintraege: 134752
 
 ||000.bar^
 ||01009.wikihoster.de^
@@ -23391,7 +23391,6 @@
 ||carteiro.altashabilidadesesuperdotacao.com^
 ||cartkitten.com^
 ||cartlytics.co^
-||carto.com^
 ||cartodb.com^
 ||cartrocket.com^
 ||carts.guru^

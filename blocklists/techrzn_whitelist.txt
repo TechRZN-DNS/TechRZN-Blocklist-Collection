@@ -1,6 +1,6 @@
 ! TechRZN - WHITELIST
-! Stand: 15.12.2026 23:42 UTC
-! Eintraege: 946
+! Stand: 22.12.2026 10:41 UTC
+! Eintraege: 947
 
 ||1-aclk.net^
 ||1aurl.io^
@@ -499,6 +499,7 @@
 ||l.klarna.com^
 ||l.lefigaro.fr^
 ||l.neqty.net^
+||l.ouest-france.fr^
 ||lddy.no^
 ||leadfoxcloud.com^
 ||learning.school^

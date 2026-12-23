@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 21.12.2026 11:04 UTC
-! Eintraege: 1892
+! Stand: 23.12.2026 10:42 UTC
+! Eintraege: 1890
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -1324,7 +1324,6 @@
 ||now-dns.net^
 ||now-dns.org^
 ||nowddns.com^
-||ns01.biz^
 ||ns01.info^
 ||ns01.us^
 ||ns02.biz^
@@ -1875,7 +1874,6 @@
 ||yoursupport.biz^
 ||yourtrap.com^
 ||z0d.eu^
-||z86.ru^
 ||zaibar.ro^
 ||zanity.net^
 ||zapto.live^

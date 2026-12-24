@@ -1,5 +1,5 @@
 ! TechRZN - DYN_DNS
-! Stand: 23.12.2026 10:42 UTC
+! Stand: 24.12.2026 10:50 UTC
 ! Eintraege: 1890
 
 ||0000000000000000000000.com^
@@ -61,7 +61,6 @@
 ||688.org^
 ||6bc.us^
 ||7766.org^
-||77uam.com^
 ||7dns.org^
 ||8005566.com^
 ||8005566.net^
@@ -402,7 +401,6 @@
 ||dnsoray.cn^
 ||dnsoray.com^
 ||dnsoray.net^
-||dnspod.cn^
 ||dnsrd.com^
 ||dnsup.net^
 ||dnsupdate.info^
@@ -894,10 +892,12 @@
 ||indevs.in^
 ||inet2.org^
 ||inflict.us^
+||info.gf^
 ||info.tm^
 ||inkcat.net^
 ||innograph.com^
 ||inovasi.co.id^
+||insidedns.com^
 ||instanthq.com^
 ||invitee.net^
 ||iok.la^
@@ -1328,6 +1328,7 @@
 ||ns01.us^
 ||ns02.biz^
 ||ns02.info^
+||ns02.us^
 ||ns1.name^
 ||ns2.name^
 ||ns3.name^
@@ -1480,7 +1481,6 @@
 ||reason.org.nz^
 ||rebatesrule.net^
 ||recruitment7.com^
-||recyclesolutionsllc.com^
 ||redirectme.net^
 ||redundantdns.com^
 ||remoteaccess.me^

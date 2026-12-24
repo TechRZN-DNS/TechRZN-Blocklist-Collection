@@ -1,6 +1,6 @@
 ! TechRZN - WHITELIST
-! Stand: 22.12.2026 10:41 UTC
-! Eintraege: 947
+! Stand: 24.12.2026 10:50 UTC
+! Eintraege: 964
 
 ||1-aclk.net^
 ||1aurl.io^
@@ -126,6 +126,7 @@
 ||analytics.trustyou.com^
 ||analytics.twitter.com^
 ||anrdoezrs.net^
+||aonetrk.com^
 ||api.bam-x.com^
 ||api.cleverpush.com^
 ||api.elasticemail.com^
@@ -238,6 +239,7 @@
 ||clck.yandex.ru^
 ||clckptrl.com^
 ||clcktrck.com^
+||click-sap.sfmc-marketing.com^
 ||click-tracking.klarna.net^
 ||click-trk.com^
 ||click.adora-ai.com^
@@ -266,6 +268,7 @@
 ||click.esky.com^
 ||click.fidelityinvestments.com^
 ||click.figma.com^
+||click.grammarly.com^
 ||click.holidayinnclubemail.com^
 ||click.icptrack.com^
 ||click.instantink.hpsmart.com^
@@ -288,6 +291,7 @@
 ||click.redditmail.com^
 ||click.royalcaribbeanmarketing.com^
 ||click.s.kohls.com^
+||click.sbisec.co.jp^
 ||click.singoo.cc^
 ||click.snapshat.com^
 ||click.taobao.com^
@@ -302,10 +306,14 @@
 ||clickfrauddefender.com^
 ||clickiocdn.com^
 ||clickpatrol.com^
+||clicks.asia-news.birkenstock.com^
 ||clicks.aweber.com^
+||clicks.e-charleskeith.com^
+||clicks.mail.flixbus.com^
 ||clicks.pipaffiliates.com^
 ||clicks.trx-hub.com^
 ||clicksbuster.com^
+||clicksemail.thefork.com^
 ||clickserv.sitescout.com^
 ||clickserve.dartsearch.net^
 ||clicktale.net^
@@ -401,6 +409,7 @@
 ||eulerian.net^
 ||eultech.fnac.com^
 ||events.release.narrativ.com^
+||everestengagement.com^
 ||evyy.net^
 ||ew3.io^
 ||fcd.autoads.asia^
@@ -495,7 +504,9 @@
 ||kqzyfj.com^
 ||l.1mp.ru^
 ||l.betrad.com^
+||l.e.jetstar.com^
 ||l.facebook.com^
+||l.instagram.com^
 ||l.klarna.com^
 ||l.lefigaro.fr^
 ||l.neqty.net^
@@ -509,6 +520,7 @@
 ||link.digitaladvisor.dk^
 ||link.epicgames.com^
 ||link.freshmail.mx^
+||link.mail.dazn.com^
 ||link.mobupps.com^
 ||link.springer.com^
 ||link.swa.info^
@@ -521,6 +533,7 @@
 ||links.afterpay.com^
 ||links.email.crunchbase.com^
 ||links.iterable.com^
+||links.klook.com^
 ||links.mkt.net^
 ||linksaffiliate.com^
 ||linksmail.geosolinc.com^
@@ -561,6 +574,7 @@
 ||micpn.com^
 ||mjt.lu^
 ||mktoweb.com^
+||ml.urban-research.com^
 ||mmtro.com^
 ||mobiothd.com^
 ||mobiotsd.com^
@@ -622,6 +636,7 @@
 ||pntrac.com^
 ||pntrack.com^
 ||post.spmailtechno.com^
+||post.spmailtechnolo.com^
 ||postaffiliatepro.com^
 ||postsign.docusign.com^
 ||ppcprotect.com^
@@ -776,6 +791,7 @@
 ||t.mmtrkr.com^
 ||t.myvisualiq.net^
 ||t.neory-tm.net^
+||t.peatix.com^
 ||t.sidekickopen.com^
 ||t.tradetracker.net^
 ||t.xfin.me^
@@ -910,6 +926,7 @@
 ||trk.mg.aadvantageeshopping.com^
 ||trk.musvccustom.net^
 ||trk.nomadzdigital.com^
+||trk.novitadanonperdere.com^
 ||trk.outbizz.com^
 ||trk.rdrclp.com^
 ||trk.specialized.com^

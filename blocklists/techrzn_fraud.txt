@@ -1,12 +1,11 @@
 ! TechRZN - FRAUD
-! Stand: 24.12.2026 10:50 UTC
-! Eintraege: 9667
+! Stand: 25.12.2026 10:59 UTC
+! Eintraege: 9658
 
 ||01crypto.com^
 ||0dgwn.bemobtrcks.com^
 ||0el-preiswert-kaufen.de^
 ||0hyzxx-rc.myshopify.com^
-||1-rx-shop.com^
 ||10xdealership.com^
 ||123kamagra.cz^
 ||123kamagra.net^
@@ -46,7 +45,6 @@
 ||365tageedelmetall.de^
 ||3863dgpcpb.vuudoa.shop^
 ||3beauty-gym.com^
-||3racingparts.com^
 ||3sixteenonline.org^
 ||4bike.net^
 ||4dmarkt.de^
@@ -106,7 +104,6 @@
 ||ad.toygzv.shop^
 ||addedtechnology.com^
 ||addicted2.at^
-||addinno-kauf.de^
 ||adidas-spezial.at^
 ||adidas.us.com^
 ||adidasbrasil.net^
@@ -618,6 +615,7 @@
 ||aurorastocks.com^
 ||aurorastore.pro^
 ||aurudium.com^
+||aurum-foundation.com^
 ||aurum.foundation^
 ||aussiecarsupplies.com^
 ||australiannewstoday.com^
@@ -718,7 +716,6 @@
 ||babyglueck.shop^
 ||babynippon.com^
 ||babyschlafsack-abc.de^
-||babywarepromo.com^
 ||bacharmohamed.com^
 ||bachmann-handel.de^
 ||bacigalupo-autoteile.de^
@@ -1309,7 +1306,6 @@
 ||brennholzhochwald-de.com^
 ||brennholzhof-marktzeuln.de^
 ||brennholzkamin.de^
-||brennholzkontorscharf.de^
 ||brennholzmeister.de^
 ||brennholzmuscheid.com^
 ||brennholzrupp.de^
@@ -1355,7 +1351,6 @@
 ||brooksshoesuk.com^
 ||brotbackenshop.com^
 ||browningforsale.com^
-||brunateschuhewerksverkauf.de^
 ||brunnercampen.com^
 ||brunoberg.com^
 ||brunsohnbrennholz.de^
@@ -2615,7 +2610,6 @@
 ||ergo-brennholz.de^
 ||erinnersegel.com^
 ||erix9.myshopify.com^
-||erjteroerp.xyz^
 ||erleseneweine24.com^
 ||ermatransport.com^
 ||ernaehrungundenergie.de^
@@ -2732,7 +2726,6 @@
 ||evolgrafix.de^
 ||evoqueebikeshop.shop^
 ||evoragaming.com^
-||ewigerbund.org^
 ||ewzmvasz.shop^
 ||exakubusinessclub.com^
 ||excelia.net^
@@ -4546,7 +4539,6 @@
 ||jufahotels.de^
 ||juicycouturedeutschland.de^
 ||juliapostunternehmensberatung.de^
-||julielektronik.de^
 ||juma-finanzen.de^
 ||jumaartshop.de^
 ||jungbauermodellbau.de^
@@ -5230,7 +5222,6 @@
 ||livemintnewstoday.com^
 ||liverpoolgear.shop^
 ||livewithoutwars.org^
-||liviele.com^
 ||living-smarter24.com^
 ||livinghome-shop.de^
 ||livingpartsstore.com^
@@ -5249,7 +5240,6 @@
 ||ll-sheins.com^
 ||ller.net^
 ||lloydschuhesale.de^
-||lmfmotoculture.com^
 ||loadbike.com^
 ||lobrecht.net^
 ||locajardin.com^
@@ -5332,6 +5322,7 @@
 ||lucyloopshop.com^
 ||lukasplazapauls.shop^
 ||lukeshoe.com^
+||luladiffusion.com^
 ||lululemonrabatt.de^
 ||lumerabeautyclub.com^
 ||lumetrix-ai.com^
@@ -5515,7 +5506,6 @@
 ||masculputernic.com^
 ||masogrodo.com^
 ||masonlinda.com^
-||massen.shop^
 ||masterbaushop.de^
 ||masters-dipl-kfm.de^
 ||masti.store^
@@ -6276,6 +6266,7 @@
 ||nurioso.com^
 ||nusalemqjxy.click^
 ||nutzholz.com^
+||nuubu.com^
 ||nuvessafit.com^
 ||nuxxu.de^
 ||nvcxa.com^
@@ -7422,6 +7413,7 @@
 ||safefin.org^
 ||safenordicsolutions.com^
 ||safewayus.com^
+||sagemaster.io^
 ||sagewerkdumler.com^
 ||sahibimnden.com^
 ||saia-maschinen.com^
@@ -7484,6 +7476,7 @@
 ||sanitaerfreude.com^
 ||sanitaetshausshop.com^
 ||sante360plus.com^
+||santorinicasa.com^
 ||sanuk-philippines.com^
 ||sanukdublin.com^
 ||sanuknz.com^
@@ -8291,7 +8284,6 @@
 ||swedishwild.shop^
 ||sweet-dealz.com^
 ||swissalpha.io^
-||swissborg.com-prime.app^
 ||swisscorummanagement.com^
 ||swisslosonline.com^
 ||swissmain.com^
@@ -8453,7 +8445,6 @@
 ||thailives.com^
 ||thaisawadee.de^
 ||thanesar.com^
-||the-bitcoin-bank.com^
 ||the-ethereumcode-pro.com^
 ||the-garden-pavilions-of-sobranie-russian.eshop.t-online.de^
 ||the-immediateconnect.com^
@@ -8949,6 +8940,7 @@
 ||vanea-barfussschuhe.com^
 ||vanguarddetailco.com^
 ||vanofashion.de^
+||vanss.de^
 ||vantagetrades.com^
 ||vapegunstig.de^
 ||vapekitprime.com^
@@ -9465,7 +9457,6 @@
 ||wufundmiau.de^
 ||wunderzeit-baby.de^
 ||wv-langen.de^
-||wwmode.de^
 ||wwwhamsterkiste.de^
 ||wyrmkinsolar.shop^
 ||x-clarity.com^

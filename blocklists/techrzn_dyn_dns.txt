@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 24.12.2026 10:50 UTC
-! Eintraege: 1890
+! Stand: 25.12.2026 10:59 UTC
+! Eintraege: 1892
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -206,6 +206,7 @@
 ||changeip.co^
 ||changeip.co.uk^
 ||changeip.com^
+||changeip.me^
 ||changeip.name^
 ||changeip.net^
 ||changeip.org^
@@ -1171,6 +1172,7 @@
 ||mnode.net^
 ||mobie.in^
 ||moneyhome.biz^
+||monitorip.com^
 ||monopolepower.com^
 ||moonangel.com^
 ||mooo.com^

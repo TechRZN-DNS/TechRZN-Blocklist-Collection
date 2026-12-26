@@ -1,6 +1,6 @@
 ! TechRZN - NATIVE_TRACKING
-! Stand: 20.12.2026 09:41 UTC
-! Eintraege: 3436
+! Stand: 26.12.2026 10:31 UTC
+! Eintraege: 3431
 
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -567,7 +567,6 @@
 ||assoc-msdk-eu.amazon-adsystem.com^
 ||assoc-msdk-us.amazon-adsystem.com^
 ||at-ad-lgsmartad-com.aws-prd.net^
-||at-beta.amazon-adsystem.com^
 ||at-gamma-us-east.amazon-adsystem.com^
 ||at-info-lgsmartad-com.aws-prd.net^
 ||at-rdx2-lgtvsdp-com.aws-prd.net^
@@ -2056,7 +2055,6 @@
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
-||measure.office.net.intern.schreinereistumpf.de^
 ||measure.office.net.wifi.microdoc.com^
 ||media.pre.pandora.xiaomi.com^
 ||mercury-sdk.snssdk.com^
@@ -2279,7 +2277,6 @@
 ||nz-rdx2-lgtvsdp-com.aws-prd.net^
 ||o.xbox.com^
 ||o2o.api.xiaomi.com^
-||o365diagtelemetry.trafficmanager.net^
 ||obus-cn.dc.heytapmobi.com^
 ||obus-conf-cn.heytapmobi.com^
 ||obus-conf-fr.heytapmobile.com^
@@ -2360,7 +2357,6 @@
 ||outlookads.live.com^
 ||oversea-nebula-in.heytapmobi.com^
 ||oversea-nebula-sg.heytapmobi.com^
-||p.sec.miui.com^
 ||p.www.xiaomi.com^
 ||p16-ad.byteoversea.com^
 ||p19-tiktok-ads-sg.tiktokcdn.com^
@@ -2626,7 +2622,6 @@
 ||rtlog16-normal-useast8.tiktokv.us^
 ||rtlog16-normal-useast8.us.tiktokv.com^
 ||rtlog16-normal-useastred.tiktokv.eu^
-||rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de^
 ||rtlog16-normal-zr-alisg.tiktokv.com^
 ||rtlog16-normal-zr-useast1a.tiktokv.com^
 ||rtlog16-normal-zr.tiktokv.com^

@@ -1,5 +1,5 @@
 ! TechRZN - DYN_DNS
-! Stand: 25.12.2026 10:59 UTC
+! Stand: 26.12.2026 10:31 UTC
 ! Eintraege: 1892
 
 ||0000000000000000000000.com^
@@ -66,7 +66,6 @@
 ||8005566.net^
 ||8800.org^
 ||8866.org^
-||88zkt.com^
 ||911domain.com^
 ||9966.org^
 ||aa.am^
@@ -100,6 +99,7 @@
 ||aneisa.com^
 ||angelcamddns.com^
 ||anondns.net^
+||antongorbunov.com^
 ||any64.de^
 ||anyitsolution.com^
 ||api64.de^

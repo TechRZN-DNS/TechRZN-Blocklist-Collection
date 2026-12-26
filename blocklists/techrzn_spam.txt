@@ -1,6 +1,6 @@
 ! TechRZN - SPAM
-! Stand: 25.12.2026 10:59 UTC
-! Eintraege: 174875
+! Stand: 26.12.2026 10:31 UTC
+! Eintraege: 174876
 
 ||0-2spk-us.basecamp.app^
 ||0-amfauth.firebaseapp.com^
@@ -13945,6 +13945,7 @@
 ||assets.kamagrarezeptfrei.de^
 ||assets.klick.com^
 ||assets.kurecka.cz^
+||assets.medikamente-rezeptfrei.com^
 ||assets.medikamenterezeptfrei.biz^
 ||assets.parceldns.com^
 ||assets.rezeptfrei.info^

@@ -1,6 +1,6 @@
 ! TechRZN - WHITELIST
-! Stand: 24.12.2026 10:50 UTC
-! Eintraege: 964
+! Stand: 27.12.2026 10:40 UTC
+! Eintraege: 975
 
 ||1-aclk.net^
 ||1aurl.io^
@@ -233,6 +233,7 @@
 ||ck.hdm3.in^
 ||cl.adosiz.net^
 ||cl.exct.net^
+||cl.rakuten-bank.co.jp^
 ||clc.wargaming.net^
 ||clck.ru^
 ||clck.wargaming.net^
@@ -309,6 +310,7 @@
 ||clicks.asia-news.birkenstock.com^
 ||clicks.aweber.com^
 ||clicks.e-charleskeith.com^
+||clicks.emails.n26.com^
 ||clicks.mail.flixbus.com^
 ||clicks.pipaffiliates.com^
 ||clicks.trx-hub.com^
@@ -413,6 +415,7 @@
 ||evyy.net^
 ||ew3.io^
 ||fcd.autoads.asia^
+||fes.rakuten-bank.co.jp^
 ||fff.com.vn^
 ||findschools.ca^
 ||fr135.net^
@@ -518,6 +521,7 @@
 ||link.betclic.com^
 ||link.dana.id^
 ||link.digitaladvisor.dk^
+||link.emails.povo.jp^
 ||link.epicgames.com^
 ||link.freshmail.mx^
 ||link.mail.dazn.com^
@@ -660,11 +664,13 @@
 ||qksrv.net^
 ||r.akipam.com^
 ||r.audible.de^
+||r.email.myghs.com^
 ||r.jakuli.com^
 ||r.lafamo.com^
 ||r.linksprf.com^
 ||r.niwepa.com^
 ||r.powuta.com^
+||r.rakuten.co.jp^
 ||r.rs6.net^
 ||r.srvtrck.com^
 ||rads.stackoverflow.com^
@@ -736,6 +742,7 @@
 ||smart.link^
 ||smartclkdms.com^
 ||smartmailboost.com^
+||smp.ne.jp^
 ||smrtlnk.com^
 ||solution.weborama.fr^
 ||sp-trk.com^
@@ -764,6 +771,7 @@
 ||static.cleverpush.com^
 ||staticiv.com^
 ||stendia.co.uk^
+||stn.mb.softbank.jp^
 ||stvkr.com^
 ||suite.emarsys.net^
 ||superpages.com^
@@ -945,8 +953,11 @@
 ||uinterbox.com^
 ||uintertool.com^
 ||ulink.adjust.com^
+||ums.jejuair.net^
 ||unilever.demdex.net^
 ||uns.apsis.one^
+||url.adress.love^
+||url.mail.anthropic.com^
 ||us-serve.nrich.ai^
 ||userlinx.com^
 ||usrlnx.com^

@@ -1,6 +1,6 @@
 ! TechRZN - DYN_DNS
-! Stand: 26.12.2026 10:31 UTC
-! Eintraege: 1892
+! Stand: 28.12.2026 12:12 UTC
+! Eintraege: 1894
 
 ||0000000000000000000000.com^
 ||0000004.xyz^
@@ -1442,6 +1442,7 @@
 ||portchecktool.com^
 ||portfwd.com^
 ||portmap.host^
+||portrelay.com^
 ||possessed.us^
 ||prettyweak.com^
 ||priamaakcia.sk^
@@ -1822,6 +1823,7 @@
 ||whyi.org^
 ||wicp.net^
 ||wicp.vip^
+||wificam.org^
 ||wifizone.org^
 ||wikaba.com^
 ||wiki.gd^

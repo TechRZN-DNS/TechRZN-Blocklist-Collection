@@ -1,6 +1,6 @@
 ! TechRZN - FRAUD
-! Stand: 28.12.2026 12:12 UTC
-! Eintraege: 9675
+! Stand: 29.12.2026 11:30 UTC
+! Eintraege: 9673
 
 ||01crypto.com^
 ||0dgwn.bemobtrcks.com^
@@ -85,6 +85,7 @@
 ||accbulk.com^
 ||accessories-world.club^
 ||accessorieschildren.com^
+||accompro.com^
 ||accsmarket.net^
 ||acdc-strom.de^
 ||acheterdubitcoin.com^
@@ -607,7 +608,6 @@
 ||aupills.net^
 ||aura-epargne.com^
 ||auraboutique-shop.com^
-||auradeals.shop^
 ||aurenbridge.com^
 ||aurendal.com^
 ||aureoncorevix-fr.com^
@@ -638,7 +638,6 @@
 ||autohaus-wustenberg.de^
 ||autohauselsdorf.de^
 ||autohausfuerst.de^
-||autohausvacha.de^
 ||autoinnendesign.com^
 ||autokaelte.com^
 ||automatacompare.com^
@@ -889,7 +888,6 @@
 ||benjamin-scheuer.de^
 ||bennet-bock.de^
 ||benzinkanistertrichter.com^
-||beratify.de^
 ||bergcycle.com^
 ||berger-seidle-shop.de^
 ||bergexperten.de^
@@ -1446,7 +1444,6 @@
 ||campenwelt.com^
 ||camping-bewegung.com^
 ||campingdebarf.com^
-||campingkuche.de^
 ||campinglagea.com^
 ||campinglagern.com^
 ||campingpas.de^
@@ -2084,7 +2081,6 @@
 ||denuvostore.com^
 ||depierone.com^
 ||depot-official-store.com^
-||depot-sale.top^
 ||depoz.company^
 ||der-einblick.de^
 ||der-reiseexperte.de^
@@ -2294,7 +2290,6 @@
 ||drelkuvizen.co.at^
 ||drelkuvizen.com^
 ||drelkuvizen.net^
-||dreodeutschland-de.com^
 ||dreodeutschland.com^
 ||dresdem.com^
 ||drexlerbreholz.de^
@@ -2542,6 +2537,7 @@
 ||elffreundeshop.de^
 ||elipolyse.de^
 ||eliteautosalesia.com^
+||elitesafetrading.com^
 ||ellameyer.de^
 ||ellevory.com^
 ||ellisaluna-handel24.de^
@@ -3471,6 +3467,7 @@
 ||globalmat-maschinen.com^
 ||globalmetal.fr^
 ||globalpartners-ltd.com^
+||globalpharmacystore.com^
 ||globalsmokehub.com^
 ||globetrotteroutlet.de^
 ||globuscapitallimited.com^
@@ -3551,7 +3548,6 @@
 ||good-pills.com^
 ||good-whiskey.com^
 ||goodensolarenergylimited.com^
-||goodersatzteileshop.com^
 ||goodguanvs.click^
 ||goodideatrade.com^
 ||goodotisnop.click^
@@ -4126,7 +4122,6 @@
 ||homeglownest.com^
 ||homegymsupply.co.uk^
 ||homehavnz.com^
-||homekitchensupplymart.com^
 ||homeloomnest.com^
 ||homemerchpro.com^
 ||homenestlyauralab.com^
@@ -4336,7 +4331,6 @@
 ||info-shop-online.com^
 ||infodir.net^
 ||infoscrypto.com^
-||infox24.de^
 ||infraredsaunaspot.com^
 ||ingbroker.com^
 ||inglobaltrade.com^
@@ -4478,7 +4472,6 @@
 ||jeinn.com^
 ||jelvruvozan-ie.com^
 ||jerseyneu.com^
-||jerseyteamss.com^
 ||jerusalem-project.org^
 ||jetprofund.net^
 ||jette-handel.de^
@@ -4714,7 +4707,6 @@
 ||karaffen-de.com^
 ||karawane-handel24.de^
 ||karedeutschland.com^
-||karger-agentur.de^
 ||karhuskor.com^
 ||karismalabel.de^
 ||karlgarten.com^
@@ -4815,6 +4807,7 @@
 ||kitomagazine.com^
 ||kittwst.com^
 ||kittykaiser.de^
+||kiwidrug.com^
 ||kiwifunk.com^
 ||kizaro.de^
 ||kjbeautysalon.com^
@@ -5231,7 +5224,6 @@
 ||lion-universe.com^
 ||lippenrot.com^
 ||liqourdeals.online^
-||liquiddeathosterreich.at^
 ||liquidpoolservice.com^
 ||litflare.de^
 ||littletikesdiscounts.com^
@@ -5368,7 +5360,6 @@
 ||luxeshelf.com^
 ||luxevibehub.com^
 ||luxosmart.de^
-||luxtious.com^
 ||luxurioserstil.com^
 ||luxury-shop.at^
 ||luxurydupes.co.uk^
@@ -5408,6 +5399,8 @@
 ||magiluxe-store.com^
 ||magischepfoten.de^
 ||magischesparfum.de^
+||magiskapk.net^
+||magiskzip.com^
 ||magtechnik.de^
 ||mahershop24.com^
 ||mahertech24.com^
@@ -5472,7 +5465,6 @@
 ||mariela-beauty-studio.com^
 ||mariemero-salestore.shop^
 ||marien-apotheke-elstra.de^
-||marievonmallwitzverlag.de^
 ||marinepartdepots.com^
 ||marinerproworks.com^
 ||marinesafetygear.com^
@@ -5763,7 +5755,6 @@
 ||mirellavilla.com^
 ||mirtarbeiterangebote.de^
 ||miscota.de^
-||missmodaberlin.de^
 ||misterhaushalt.de^
 ||mitarbeiiterangebote.de^
 ||mitchellandness-de.com^
@@ -5979,6 +5970,7 @@
 ||msw-handel.de^
 ||mt4invest.com^
 ||mtbandroad.com^
+||mtbcapitals.com^
 ||mto-service.com^
 ||muckbootdanmark.com^
 ||muckbootsosterreich.at^
@@ -6404,7 +6396,6 @@
 ||onestopdrip.shop^
 ||onetteches.de^
 ||onetwotrade.com^
-||onex-trade.com^
 ||onfinery.com^
 ||ongrowth.de^
 ||onitech.de^
@@ -6512,7 +6503,6 @@
 ||orchidblazebeauty.com^
 ||orchidnailpooler.com^
 ||ordercarecenter.shop^
-||orderrxstore.com^
 ||orderumbrella.com^
 ||ordinarybarbershop.com^
 ||oreahome.de^
@@ -6990,7 +6980,6 @@
 ||proveri.de^
 ||provise24.com^
 ||proxtrend.com^
-||prozess-profi.de^
 ||pruefautomation.de^
 ||ps-tools-deals.shop^
 ||psicoelenicebonato.com^
@@ -7185,6 +7174,7 @@
 ||regional-events.de^
 ||regional.events^
 ||rehaubrandstore.com^
+||reichwahl.de^
 ||reifen-dreyer.com^
 ||reifenaro.com^
 ||reifencheck.net^
@@ -7392,7 +7382,6 @@
 ||rpebike.online^
 ||rpgmerchstore.com^
 ||rqhtyztv.shop^
-||rs-remorque.com^
 ||rtieej.buzz^
 ||rtkgfggl.shop^
 ||rubberweekly.com^
@@ -7455,6 +7444,7 @@
 ||saleelectrical.com^
 ||saleemrizwan.com^
 ||salehasafdarglobalconsulting.com^
+||salehokasports.com^
 ||salejcb.de^
 ||salelcov.click^
 ||salemeds24.com^
@@ -7693,6 +7683,7 @@
 ||shop-kaminholz.de^
 ||shop-pecuni.at^
 ||shop-pharmacie-france.com^
+||shop-pharmacie-france.net^
 ||shop-pierce.com^
 ||shop-vergleicher.de^
 ||shop.asfinag.llc^
@@ -7785,6 +7776,7 @@
 ||shujuwang.de^
 ||shutterlans.myshopify.com^
 ||sicama.eu^
+||sideinstaller.com^
 ||sidiaustria.com^
 ||sieker-versand.de^
 ||sieundihn.de^
@@ -8262,6 +8254,7 @@
 ||sunkosmetikschule.de^
 ||sunny-kids.de^
 ||sunpaym1.world^
+||sunplux.com^
 ||sunpowerprofi.de^
 ||sunrisefundlimited.com^
 ||sunshinedecorllc.com^
@@ -8356,6 +8349,7 @@
 ||talvurieks.org^
 ||tamarisdanmark.com^
 ||tangobonn.de^
+||tanner-shoes.com^
 ||tapetenweltde.com^
 ||tapex-tapes.de^
 ||tara-energy.de^
@@ -8409,6 +8403,7 @@
 ||techno-x.de^
 ||technologykr.com^
 ||technopers.com^
+||techsupportchat.de^
 ||techswap.de^
 ||techtraum.com^
 ||techviy.com^
@@ -8487,6 +8482,7 @@
 ||thegoels.net^
 ||thehealthyrituals.shop^
 ||theheraldnewstoday.com^
+||thehickorygolfer.com^
 ||theindependentnewstoday.com^
 ||theirishtimestoday.com^
 ||thejbweld.com^
@@ -8581,7 +8577,6 @@
 ||tl-treuhand.de^
 ||tlapka.cz^
 ||tldecor.com^
-||tln-transport.de^
 ||tmeama.com^
 ||tmeamb.com^
 ||tmeamc.com^
@@ -8618,7 +8613,6 @@
 ||tondratex.com^
 ||tonedo.de^
 ||toni-greif.de^
-||tonies-de.com^
 ||toniesrabattde.com^
 ||toniesspielzeug.com^
 ||tonmann.net^
@@ -8740,7 +8734,6 @@
 ||traktorheld.de^
 ||traktorwerk.ch^
 ||transfertrain.de^
-||transfsermarkt.de^
 ||transparenzregisterportal.de^
 ||transportangatahy.com^
 ||transportes-angel-salinas.com^
@@ -8804,6 +8797,7 @@
 ||trumanschuhe.com^
 ||trumerholz-store.shop^
 ||trupharmacbd.com^
+||trusted-online-generic.com^
 ||trustedcroatian.com^
 ||trustedmedstore24.com^
 ||trustedrxsolutions.com^
@@ -8914,6 +8908,7 @@
 ||unternehmenstegister.de^
 ||unzerfinanzpro.de^
 ||up2sales.de^
+||upap-papu.post^
 ||upysztxb.shop^
 ||uqhpcgsq.shop^
 ||urbanfurnicraft.com^
@@ -8937,6 +8932,7 @@
 ||uspickleballpaddle.com^
 ||ustennisaccessories.com^
 ||uswestnews.com^
+||uttpforum.st^
 ||utubechannelsforsale.com^
 ||uvives.de^
 ||uwb-beratung.com^
@@ -9219,6 +9215,7 @@
 ||warmeholze.de^
 ||warmeholzhaus.com^
 ||warmeluxe.com^
+||warmthota.com^
 ||warmwolle.com^
 ||wascheparfume.de^
 ||waschmaschinen-spezialist.de^
@@ -9289,6 +9286,7 @@
 ||weinekaufen.com^
 ||weinemotionen.de^
 ||weinesprituosen.com^
+||weinfreunoutlet.com^
 ||weinfrisch.com^
 ||weingartenamrotweinwanderweg.de^
 ||weinlandhub.com^
@@ -9380,7 +9378,6 @@
 ||wiesndress.com^
 ||wika-shop.de^
 ||wikebygb.shop^
-||wikfinal.shop^
 ||wilax.de^
 ||wildlingschuh.com^
 ||wildlingschuhe.com^
@@ -9548,6 +9545,7 @@
 ||yeti-southafrica.co.za^
 ||yeti.com.de^
 ||yguxodod.shop^
+||yinga-vital.de^
 ||yinzmkt-sales.com^
 ||yiqixiuba.com^
 ||yiyang-solar.com^

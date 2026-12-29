@@ -1,6 +1,6 @@
 ! TechRZN - NATIVE_TRACKING
-! Stand: 26.12.2026 10:31 UTC
-! Eintraege: 3431
+! Stand: 29.12.2026 11:30 UTC
+! Eintraege: 3440
 
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -357,6 +357,7 @@
 ||alt1-3ps.amazon-adsystem.com^
 ||am-ad-lgsmartad-com.aws-prd.net^
 ||am-rdx2-lgtvsdp-com.aws-prd.net^
+||ams-howl.api.intl.miui.com^
 ||analytics-api.samsunghealthcn.com^
 ||analytics-attribution-va.tiktok.com^
 ||analytics-attribution-va.tiktok.com.edgekey.net^
@@ -445,6 +446,7 @@
 ||api-id.play.heytapmobile.com^
 ||api-id.theme.heytapmobi.com^
 ||api-id.theme.heytapmobile.com^
+||api-partners.kindred.co^
 ||api-rec.stellar.intl.miui.com^
 ||api.accelerator.intl.miui.com^
 ||api.ads.xiaomi.com^
@@ -470,6 +472,7 @@
 ||api.mintbrs.intl.miui.com^
 ||api.miui.security.xiaomi.com^
 ||api.muc.intl.miui.com^
+||api.newsfeed.intl.miui.com^
 ||api.runestone.samsung.com^
 ||api.sec.miui.com^
 ||api.setting.intl.miui.com^
@@ -1203,6 +1206,7 @@
 ||events.data.msn.com^
 ||events.data.trafficmanager.net^
 ||events.miui.com^
+||events.viuing.io^
 ||eventservice.trafficmanager.net^
 ||ex-adreq-asia.vivoglobal.com^
 ||ex-adreq-in.vivoglobal.com^
@@ -1575,6 +1579,7 @@
 ||in.applicationinsights.azure.us^
 ||in.tv.global.mi.com^
 ||inc-visio-telemetry.officeapps.live.com^
+||ind-howl.api.intl.miui.com^
 ||india.miui.com^
 ||inf.miui.com^
 ||inference-app-gateway.eastus2.cloudapp.azure.com^
@@ -1653,6 +1658,8 @@
 ||jupiter.sys.miui.com^
 ||k-ring-fallback.msedge.net^
 ||k-ring.msedge.net^
+||kaikai-now.eu.cosmose.co^
+||kaikai-now.sg.cosmose.co^
 ||ke-ad-lgsmartad-com.aws-prd.net^
 ||ke-info-lgsmartad-com.aws-prd.net^
 ||ke-rdx2-lgtvsdp-com.aws-prd.net^
@@ -1780,6 +1787,7 @@
 ||log-va.tiktokv.com^
 ||log.byteoversea.com^
 ||log.capcutapi.us^
+||log.lscreenc.com^
 ||log.snssdk.com^
 ||log.tiktokv.com^
 ||log.tiktokv.eu^
@@ -2106,8 +2114,6 @@
 ||mistat.xiaomi.com^
 ||mistat.xiaomi.com.download.ks-cdn.com^
 ||mistat.xiaomi.com.mgslb.com^
-||miui-l7-data-other-c3.pt.miui.com^
-||miui-l7-data-other.pt.miui.com^
 ||miui.net^
 ||mk-ad-lgsmartad-com.aws-prd.net^
 ||mk-info-lgsmartad-com.aws-prd.net^
@@ -2172,6 +2178,7 @@
 ||mon32-normal.capcutapi.com^
 ||monbk.tiktokv.com^
 ||monitor.pt.ai.xiaomi.com^
+||mos-howl.api.intl.miui.com^
 ||mqs-log.miui.com^
 ||mr-ad-lgsmartad-com.aws-prd.net^
 ||msads.net^
@@ -2902,6 +2909,7 @@
 ||sgee-log.byteoversea.com^
 ||sgee-mcs.byteoversea.com^
 ||sgp-api.xmpush.global.xiaomi.com^
+||sgp-howl.api.intl.miui.com^
 ||sgtus1-excel-telemetry-vip.officeapps.live.com^
 ||sgtus1-powerpoint-telemetry-vip.officeapps.live.com^
 ||sgtus1-word-telemetry-vip.officeapps.live.com^
@@ -2996,6 +3004,7 @@
 ||storedl3f.nearme.com.cn^
 ||storedl4f.nearme.com.cn^
 ||storedl5f.nearme.com.cn^
+||stream.feedcoopapi.com^
 ||stream.snssdk.com^
 ||stsdk.vivoglobal.com^
 ||supportmetrics.apple.com^

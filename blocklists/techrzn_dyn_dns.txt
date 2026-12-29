@@ -1,5 +1,5 @@
 ! TechRZN - DYN_DNS
-! Stand: 28.12.2026 12:12 UTC
+! Stand: 29.12.2026 11:30 UTC
 ! Eintraege: 1894
 
 ||0000000000000000000000.com^
@@ -721,7 +721,6 @@
 ||from-wi.com^
 ||from-wv.com^
 ||from-wy.com^
-||ftp.sh^
 ||ftp1.biz^
 ||ftpaccess.cc^
 ||ftpserver.biz^
@@ -1339,6 +1338,7 @@
 ||nufszone.com^
 ||o-r.kr^
 ||ocry.com^
+||ods.org^
 ||oemdns.com^
 ||office-on-the.net^
 ||oganilirkab.go.id^

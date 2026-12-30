@@ -1,6 +1,6 @@
 ! TechRZN - TRACKING
-! Stand: 24.12.2026 10:50 UTC
-! Eintraege: 134761
+! Stand: 30.12.2026 11:09 UTC
+! Eintraege: 134732
 
 ||000.bar^
 ||01009.wikihoster.de^
@@ -4236,8 +4236,6 @@
 ||als.manuelfritschi.ch^
 ||alt-tags.accessiblyapp.com^
 ||alt.proskillsbasketball.com^
-||alt1-safebrowsing.google.com^
-||alt2-safebrowsing.google.com^
 ||alt2026.supxyz.cfd^
 ||altabold1.com^
 ||altebruecke.de^
@@ -18231,7 +18229,6 @@
 ||andre.clpfacil.com.br^
 ||android-beacons.xumo.com^
 ||android-context-data.googleapis.com^
-||android-safebrowsing.google.com^
 ||android-tv-beacons.xumo.com^
 ||android-us-crashsight.iegcom.com^
 ||android.bugly.qq.com^
@@ -23924,6 +23921,7 @@
 ||census.zorinos.com^
 ||centaurihs.com^
 ||centerfield.com^
+||centinelanalytica.com^
 ||centipede.davimug.com^
 ||central-core-7.com^
 ||central.avsi.symantec.com^
@@ -40519,7 +40517,6 @@
 ||goodolddaysmagazine-news.com^
 ||google-analytics.com^
 ||google-cloud-api.com^
-||google-ohttp-relay-safebrowsing.fastly-edge.com^
 ||google.asuntosdigitales.com^
 ||google.bawakeerschools.com^
 ||google.istanatopup.com^
@@ -49730,22 +49727,6 @@
 ||ksmfk.catandogs.shop^
 ||ksmobile.com^
 ||ksmobile.net^
-||ksn-a-stat-geo.kaspersky-labs.com^
-||ksn-cinfo-geo.kas-labs.com^
-||ksn-cinfo-geo.kaspersky-labs.com^
-||ksn-crypto-info-geo.kas-labs.com^
-||ksn-crypto-stat-geo.kas-labs.com^
-||ksn-crypto-stat-geo.kaspersky-labs.com^
-||ksn-crypto-url-geo.kaspersky-labs.com^
-||ksn-crypto-wifiplus-geo.kas-labs.com^
-||ksn-file-geo.kaspersky-labs.com^
-||ksn-fr-geo.kas-labs.com^
-||ksn-fr-geo.kaspersky-labs.com^
-||ksn-info-geo.kaspersky-labs.com^
-||ksn-stat-geo.kaspersky-labs.com^
-||ksn-stat-install.kaspersky-labs.com^
-||ksn-url-geo.kaspersky-labs.com^
-||ksn-verdict-geo.kaspersky-labs.com^
 ||kssld.nustone.co.uk^
 ||kssst.intecular.com^
 ||kstk.pt^
@@ -74729,8 +74710,6 @@
 ||ohmystats.com^
 ||ohprz.theperfectjean.nyc^
 ||ohrec.shiticoolers.com^
-||ohttp-relay-safebrowsing-android.google.fastly-edge.com^
-||ohttp-relay-safebrowsing-chrome.google.fastly-edge.com^
 ||ohzvu.uhp.com^
 ||oi.consulte-se.com^
 ||oimg.login.cnbc.com^
@@ -87580,14 +87559,7 @@
 ||saegebandc.saegeband.com^
 ||safe-tracking.com^
 ||safe.joinmosaic.com^
-||safebrowsing-cache.google.com^
 ||safebrowsing.apple^
-||safebrowsing.brave.com^
-||safebrowsing.cache.l.google.com^
-||safebrowsing.google.com^
-||safebrowsing.googleapis.com^
-||safebrowsing.googleusercontent.com^
-||safebrowsingohttpgateway.googleapis.com^
 ||safecount.net^
 ||safegraph.com^
 ||safehub.ru^
@@ -121915,7 +121887,6 @@
 ||superwebbuild.com^
 ||supista.com^
 ||supiz.dosaze.com^
-||supl.google.com^
 ||suplari.com^
 ||supname.com^
 ||support.canstockphoto.com^

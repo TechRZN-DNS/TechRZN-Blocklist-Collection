@@ -1,5 +1,5 @@
 ! TechRZN - DYN_DNS
-! Stand: 29.12.2026 11:30 UTC
+! Stand: 30.12.2026 11:09 UTC
 ! Eintraege: 1894
 
 ||0000000000000000000000.com^
@@ -1515,6 +1515,7 @@
 ||sannon-stamm.com^
 ||saves-the-whales.com^
 ||scay.net^
+||schrottspiele.de^
 ||scieron.com^
 ||scottlewisonline.com^
 ||scottstreit.com^
@@ -1567,7 +1568,6 @@
 ||serverpit.com^
 ||serverthuis.com^
 ||servesarcasm.com^
-||serveto.me^
 ||serveuser.com^
 ||serveusers.com^
 ||servevent.com^

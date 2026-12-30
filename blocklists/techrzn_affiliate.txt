@@ -1,6 +1,6 @@
 ! TechRZN - AFFILIATE
-! Stand: 29.12.2026 11:30 UTC
-! Eintraege: 422
+! Stand: 30.12.2026 11:09 UTC
+! Eintraege: 425
 
 ||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
 ||aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com^
@@ -41,6 +41,7 @@
 ||adservice.google.co.in^
 ||adservice.google.co.jp^
 ||adservice.google.co.kr^
+||adservice.google.co.th^
 ||adservice.google.co.uk^
 ||adservice.google.co.za^
 ||adservice.google.com^
@@ -126,7 +127,7 @@
 ||cl.s10.exct.net^
 ||cl.s11.exct.net^
 ||cl.s12.exct.net^
-||cl.s13.exct.net^
+||cl.s4.exct.net^
 ||cl.s50.exct.net^
 ||cl.s51.exct.net^
 ||cl.s6.exct.net^
@@ -180,8 +181,8 @@
 ||klclick1.com^
 ||klclick2.com^
 ||klclick3.com^
+||m-5fwyg.custobar.com^
 ||m-6pyms.custobar.com^
-||m-7uz3v.custobar.com^
 ||m-ax.custobar.com^
 ||m-b2o72.custobar.com^
 ||m-dsrbu.custobar.com^
@@ -193,12 +194,15 @@
 ||m-kpz.custobar.com^
 ||m-lka.custobar.com^
 ||m-mmasd.custobar.com^
+||m-nxt.custobar.com^
 ||m-oszhr.custobar.com^
 ||m-s6iau.custobar.com^
 ||m-sdcm5.custobar.com^
 ||m-sgd5h.custobar.com^
 ||m-szy.custobar.com^
+||m-tfe.custobar.com^
 ||m-tmsif.custobar.com^
+||m-tp3tv.custobar.com^
 ||m-vq63s.custobar.com^
 ||mkto-ab040081.com^
 ||mkto-ab060144.com^
@@ -225,7 +229,6 @@
 ||mkto-ab570052.com^
 ||mkto-ab570128.com^
 ||mkto-ab580004.com^
-||mkto-abm0229.com^
 ||mkto-cs0007.com^
 ||mkto-d0071.com^
 ||mkto-lon020062.com^
@@ -253,10 +256,8 @@
 ||mkto-sj010128.com^
 ||mkto-sj010203.com^
 ||mkto-sj020254.com^
-||mkto-sj050202.com^
 ||mkto-sj070214.com^
 ||mkto-sj080251.com^
-||mkto-sj090132.com^
 ||mkto-sj130243.com^
 ||mkto-sj170174.com^
 ||mkto-sj180011.com^
@@ -268,6 +269,7 @@
 ||mkto-sj290040.com^
 ||mkto-sj310061.com^
 ||mkto-sj320080.com^
+||mkto-sjh0084.com^
 ||mkto-sji0183.com^
 ||mkto-sjo0288.com^
 ||mkto-sn020063.com^
@@ -335,8 +337,10 @@
 ||sazka-cdn.exponea.com^
 ||seu1.cleverreach.com^
 ||seu2.cleverreach.com^
+||sites.hscoscdn-ap1.net^
 ||sites.hscoscdn-eu1.net^
 ||sites.hscoscdn-na2.net^
+||sites.hscoscdn-na3.net^
 ||sites.hscoscdn00.net^
 ||sites.hscoscdn10.net^
 ||sites.hscoscdn20.net^
@@ -398,7 +402,6 @@
 ||suite6.emarsys.net^
 ||suite60.emarsys.net^
 ||suite63.emarsys.net^
-||suite67-cf.emarsys.net^
 ||suite7.emarsys.net^
 ||suite8.emarsys.net^
 ||suite9.emarsys.net^

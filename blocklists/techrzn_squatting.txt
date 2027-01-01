@@ -1,5 +1,5 @@
 ! TechRZN - SQUATTING
-! Stand: 31.12.2026 11:27 UTC
+! Stand: 01.01.2027 11:42 UTC
 ! Eintraege: 1200000
 
 ||0-applepay.t-access.com^
@@ -30403,7 +30403,6 @@
 ||amazon-validations.com.ph^
 ||amazon-validierung.de^
 ||amazon-vall.workers.dev^
-||amazon-value-service.com^
 ||amazon-valuers.pages.dev^
 ||amazon-vape-pen.mil.ph^
 ||amazon-vape.co.uk^
@@ -1200002,3 +1200001,4 @@
 ||xn--inmalzahlungdrehundert-9oh81e.de^
 ||xn--inmalzahlungdrehundert-9oh83l.de^
 ||xn--inmalzahlungdrehundert-9si12f.de^
+||xn--inmalzahlungdrehundert-9si1826o.de^

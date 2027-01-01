@@ -1,6 +1,6 @@
 ! TechRZN - CRYPTO
-! Stand: 31.12.2026 11:27 UTC
-! Eintraege: 76512
+! Stand: 01.01.2027 11:42 UTC
+! Eintraege: 76507
 
 ||0-ico.com^
 ||0.0.0.0adminer.com^
@@ -5540,12 +5540,10 @@
 ||ad.adwo.com^
 ||ad.antpool.com^
 ||ad.api.moji.com^
-||ad.atdmt.com^
 ||ad.caiyunapp.com^
 ||ad.cdn.sex^
 ||ad.cn.doubleclick.net^
 ||ad.dev.360.cn^
-||ad.doubleclick.net^
 ||ad.dqwjzm.com^
 ||ad.duapps.com^
 ||ad.flurry.com^
@@ -16816,7 +16814,6 @@
 ||google-analytics.com^
 ||google.com.tokensale.ws^
 ||googleads.g.doubleclick.net^
-||googleadservices.com^
 ||googleadsserving.cn^
 ||googleanalytcs.com^
 ||googlecommerce.com^
@@ -67125,7 +67122,6 @@
 ||refereum-ico.eu^
 ||refereum-token.com^
 ||refereum.com.erc-20.claims^
-||referrer.disqus.com^
 ||refresh-js.bitbucket.io^
 ||refreshnerer27.info^
 ||refreshnerer27rb.info^
@@ -70215,7 +70211,6 @@
 ||syn.suprnova.cc^
 ||synagogalasjmabda.download^
 ||sync-dsp.ad-m.asia^
-||sync-tm.everesttech.net^
 ||sync.1rx.io^
 ||sync.adaptv.advertising.com^
 ||sync.adotmob.com^

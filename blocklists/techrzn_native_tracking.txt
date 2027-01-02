@@ -1,6 +1,6 @@
 ! TechRZN - NATIVE_TRACKING
-! Stand: 29.12.2026 11:30 UTC
-! Eintraege: 3440
+! Stand: 02.01.2027 10:44 UTC
+! Eintraege: 3437
 
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -570,10 +570,8 @@
 ||assoc-msdk-eu.amazon-adsystem.com^
 ||assoc-msdk-us.amazon-adsystem.com^
 ||at-ad-lgsmartad-com.aws-prd.net^
-||at-gamma-us-east.amazon-adsystem.com^
 ||at-info-lgsmartad-com.aws-prd.net^
 ||at-rdx2-lgtvsdp-com.aws-prd.net^
-||at-us-east.amazon-adsystem.com^
 ||at.tv.global.mi.com^
 ||atfe.amazon-adsystem.com^
 ||atue.amazon-adsystem.com^
@@ -1817,7 +1815,6 @@
 ||log19-applog-useast2a.tiktokv.com^
 ||log19-applog-useast5.us.tiktokv.com^
 ||log19-normal-alisg.tiktokv.com^
-||log19-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||log19-normal-no1a.tiktokv.eu^
 ||log19-normal-useast1a.tiktokv.com^
 ||log19-normal-useast2a.tiktokv.com^
